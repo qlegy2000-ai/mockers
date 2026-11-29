@@ -5,9 +5,9 @@
   card opens it full screen with arrows / swipe to move between stories.
   Upload screenshots of the "Reviews" highlight from @mockers in the theme editor.
 
-  HIDDEN UNTIL APPROVED: this section is only used by templates/page.reviews.json,
-  which is attached to an UNPUBLISHED page. Nothing shows on the storefront until the
-  page is published or the section is added to another template in the theme editor.
+  Used on the homepage (templates/index.json, after the winter collection) and on every
+  product page (templates/product.json, right under the buy box). Card shape is a setting:
+  9:16 for story screenshots, 4:5 for DM screenshots.
 {%- endcomment -%}
 
 {%- liquid
@@ -20,7 +20,7 @@
 <div
   class="mk-sr"
   id="mk-sr-{{ sid }}"
-  style="--mk-sr-bg: {{ bg }}; --mk-sr-fg: {{ fg }}; --mk-sr-accent: {{ accent }}; --mk-sr-pt: {{ section.settings.padding_top }}px; --mk-sr-pb: {{ section.settings.padding_bottom }}px;"
+  style="--mk-sr-bg: {{ bg }}; --mk-sr-fg: {{ fg }}; --mk-sr-accent: {{ accent }}; --mk-sr-pt: {{ section.settings.padding_top }}px; --mk-sr-pb: {{ section.settings.padding_bottom }}px; --mk-sr-ratio: {{ section.settings.card_ratio | default: '9 / 16' }};"
 >
   <div class="mk-sr__head">
     {%- if section.settings.eyebrow != blank -%}<p class="mk-sr__eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
@@ -75,7 +75,7 @@
   #mk-sr-{{ sid }} .mk-sr__track { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 16px 14px; scrollbar-width: thin; -webkit-overflow-scrolling: touch; }
   @media (min-width: 990px) { #mk-sr-{{ sid }} .mk-sr__track { justify-content: safe center; } }
   #mk-sr-{{ sid }} .mk-sr__card { flex: 0 0 62vw; max-width: 240px; margin: 0; scroll-snap-align: center; }
-  #mk-sr-{{ sid }} .mk-sr__open { display: block; width: 100%; aspect-ratio: 9 / 16; padding: 0; border: 2px solid var(--mk-sr-accent); border-radius: 14px; overflow: hidden; background: #1a1a1a; cursor: zoom-in; }
+  #mk-sr-{{ sid }} .mk-sr__open { display: block; width: 100%; aspect-ratio: var(--mk-sr-ratio); padding: 0; border: 2px solid var(--mk-sr-accent); border-radius: 14px; overflow: hidden; background: #1a1a1a; cursor: zoom-in; }
   #mk-sr-{{ sid }} .mk-sr__img { width: 100%; height: 100%; object-fit: cover; display: block; }
   #mk-sr-{{ sid }} .mk-sr__placeholder { display: flex; align-items: center; justify-content: center; height: 100%; padding: 16px; color: #888; font-size: 13px; text-align: center; }
   #mk-sr-{{ sid }} .mk-sr__cap { display: flex; flex-direction: column; gap: 2px; padding: 8px 2px 0; font-size: 13px; }
@@ -86,7 +86,7 @@
   #mk-sr-{{ sid }} .mk-sr__btn { display: inline-block; padding: 13px 26px; border-radius: 999px; background: var(--mk-sr-accent); color: #000; font-weight: 700; text-decoration: none; text-transform: uppercase; letter-spacing: .06em; font-size: 14px; }
   #mk-sr-{{ sid }} .mk-sr__lb { position: fixed; inset: 0; z-index: 2147483000; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.92); }
   #mk-sr-{{ sid }} .mk-sr__lb[hidden] { display: none; }
-  #mk-sr-{{ sid }} .mk-sr__lb-stage img { max-height: 90vh; max-width: min(92vw, 506px); aspect-ratio: 9 / 16; object-fit: contain; border-radius: 12px; display: block; }
+  #mk-sr-{{ sid }} .mk-sr__lb-stage img { max-height: 90vh; max-width: min(92vw, 640px); aspect-ratio: var(--mk-sr-ratio); object-fit: contain; border-radius: 12px; display: block; }
   #mk-sr-{{ sid }} .mk-sr__lb-x { position: absolute; top: 12px; right: 16px; background: none; border: 0; color: #fff; font-size: 36px; line-height: 1; cursor: pointer; }
   #mk-sr-{{ sid }} .mk-sr__lb-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255,255,255,.14); color: #fff; font-size: 30px; line-height: 1; cursor: pointer; }
   #mk-sr-{{ sid }} .mk-sr__lb-prev { left: 12px; }
@@ -137,6 +137,7 @@
     { "type": "text", "id": "subheading", "label": "Subheading", "default": "Straight from our Instagram DMs and stories." },
     { "type": "text", "id": "button_text", "label": "Button text", "default": "See more on Instagram" },
     { "type": "url", "id": "button_link", "label": "Button link" },
+    { "type": "select", "id": "card_ratio", "label": "Card shape", "options": [ { "value": "9 / 16", "label": "Story (9:16)" }, { "value": "4 / 5", "label": "Portrait (4:5)" } ], "default": "9 / 16" },
     { "type": "color", "id": "bg_color", "label": "Background", "default": "#000000" },
     { "type": "color", "id": "text_color", "label": "Text", "default": "#ffffff" },
     { "type": "color", "id": "accent_color", "label": "Accent", "default": "#fbcd06" },

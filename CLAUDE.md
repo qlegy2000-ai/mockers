@@ -35,7 +35,8 @@ Egyptian sarcastic-slogan apparel brand. Shopify store + catalogue scripts + gro
 
 ## Status (26 Nov 2026)
 - Last 60 days: 42 orders, EGP 70k, AOV 1,676, 74% COD, 76% Cairo, 29% repeat, Instagram is the top source. No orders since 13 Nov.
-- Desktop checkout tested to the payment step: works. Two card options shown (possible duplication).
+- Desktop checkout tested to the payment step: works.
+- Customer reviews (5 Instagram DM screenshots, owner said no blurring) live 29 Nov: section mk-story-reviews (4:5 cards, tap to open) on every product page right under the buy box (templates/product.json mk_reviews_pdp) and on the homepage after the winter collection (mk_story_reviews). Images in Files: mockers-review-1..5.jpg. Add more by uploading and adding Story blocks. Two card options shown (possible duplication).
 - Goal: EGP 500k orders in 3 weeks. See `GROWTH_PLAN.md` for maths, fixes, the 3-campaign Meta structure and kill/scale rules.
 - **Orders stopped 13 Nov: diagnosis (26 Nov).** Checkout is NOT broken: mobile EG checkout tested (Cairo shipping EGP 80, card/Paymob/COD load) and a real COD test order #2418 (Waleed) went through, then was cancelled (no notify). Cause is demand: Egypt sessions -23% and add-to-cart rate 5.5% to 3.2% (30 Oct-12 Nov vs 13-26 Nov). Extra US/BR/CO traffic is mostly bots/tests. 12 Nov changes: international markets opened (Gulf, Europe, Pakistan active) + theme snippets mk-market-test / mk-currency-hint / mk-intl-cod-notice (non-EG only). WhatsApp chat app embed is disabled on live. Open questions to owner: did ads/IG posting slow ~10-13 Nov, did prices/product pages change.
 - **Meta Ads connector is connected** (claude.ai connector "Meta Ads"). Ad account in use: "Business Monkeys - Mockers Insights" (3483104991977055, EGP). Other two accounts (21584166, The Monkey Temple) had no spend.
