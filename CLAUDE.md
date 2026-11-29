@@ -27,7 +27,7 @@ Egyptian sarcastic-slogan apparel brand. Shopify store + catalogue scripts + gro
 - Hoodie colours: Black, Purple, Aegean Blue, Iron Grey, Offwhite.
 - Print on demand: variants untracked + CONTINUE policy, so everything shows as in stock. `close_hoodie_2xl.py` closes 2XL; it is NOT applied on live (all sizes sellable as of 26 Nov 2026).
 - In stock (owner, Nov 2026): hoodies, sweatshirts, oversized tees, regular tees, black thermal flask (199), bucket hats (12 total). Beach towels, duffle bags and sweatpants are live but not on the stock list.
-- Product titles renamed 29 Nov 2026: "<DESIGN> Oversized Hoodie" / "<DESIGN> Oversized Sweatshirt" (160 products; product type, handles, collections unchanged; script rename_oversized.py). Menus still say "Hoodies" / "Sweatshirts".
+- Product titles renamed 29 Nov 2026: "<DESIGN> Oversized Hoodie" / "<DESIGN> Oversized Sweatshirt" (160 products; product type, handles, collections unchanged; script rename_oversized.py). Display names: snippet mk-garment-name maps Hoodie→Oversized Hoodie, Sweatshirt→Oversized Sweatshirt; collections hoodie/sweatshirt/hoodies/hoodies-26 titled "Oversized …"; main-menu + quick-shop say Oversized Hoodies/Sweatshirts; tags "Oversized Hoodie"/"Oversized Sweatshirt" added. Note: the owner browsing from a non-Egypt market sees +25% prices (market uplift), Egypt sees 1,599/1,499.
 - Draft test product "Waleed" (15 variants, 100 EGP) was created on live 26 Nov 2026.
 - New designs BOOOOOBS! + NICE TRY CHINA! (hoodie + sweatshirt) PUBLISHED 29 Nov (Online Store, POS, FB & IG, TikTok). NICE TRY CHINA has all 5 colours (Offwhite uses the owner's dark artwork); BOOOOOBS Offwhite is off sale until a dark version exists.
 
