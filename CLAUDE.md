@@ -23,7 +23,7 @@ Egyptian sarcastic-slogan apparel brand. Shopify store + catalogue scripts + gro
 - Customer data: never commit to the repo.
 
 ## Catalogue facts
-- Product types: Hoodie (1,599 EGP), Sweatshirt (1,499), Oversized Heavy Premium (930, compare-at 1,100), Oversized Light-Soft (778, compare-at 1,100), Regular Fit T-Shirt (679, compare-at 800). Options: `Color`, `Size` (XS–2XL).
+- Product types: Hoodie (1,599 EGP, compare-at 2,150 since 29 Nov), Sweatshirt (1,499, compare-at 1,999 since 29 Nov), Oversized Heavy Premium (930, compare-at 1,100), Oversized Light-Soft (778, compare-at 1,100), Regular Fit T-Shirt (679, compare-at 800). Options: `Color`, `Size` (XS–2XL).
 - Hoodie colours: Black, Purple, Aegean Blue, Iron Grey, Offwhite.
 - Print on demand: variants untracked + CONTINUE policy, so everything shows as in stock. `close_hoodie_2xl.py` closes 2XL; it is NOT applied on live (all sizes sellable as of 26 Nov 2026).
 - In stock (owner, Nov 2026): hoodies, sweatshirts, oversized tees, regular tees, black thermal flask (199), bucket hats (12 total). Beach towels, duffle bags and sweatpants are live but not on the stock list.
