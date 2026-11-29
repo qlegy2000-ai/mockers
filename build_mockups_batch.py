@@ -58,7 +58,7 @@ for h,o in sorted(st.items()):
             art=clean(pg)
         lc=lowcontrast(art,col); asp=aspect(art)
         key=f"{d}_{style}_{col}"
-        if d=="try-me" and col!="Offwhite": report[key]="SKIP dark-red ink: Offwhite only"; continue
+        # try-me: owner 29 Nov, available on ALL colours (no skip)
         force = d=="shit" and col!="Offwhite"   # owner already sells it on dark garments (blue logo, white outline)
         if lc>0.35 and not force: report[f"{d}_{style}_{col}"]=f"SKIP contrast {lc:.0%} of ink too close to garment"; continue
         own=refratios(d,style,asp); other=refratios(d,"Sweatshirt" if style=="Hoodie" else "Hoodie",asp)
