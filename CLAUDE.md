@@ -29,6 +29,7 @@ Egyptian sarcastic-slogan apparel brand. Shopify store + catalogue scripts + gro
 - In stock (owner, Nov 2026): hoodies, sweatshirts, oversized tees, regular tees, black thermal flask (199), bucket hats (12 total). Beach towels, duffle bags and sweatpants are live but not on the stock list.
 - Pending rename: Hoodie → "Oversized HOODIE", Sweatshirt → "Oversized SWEATSHIRT" (awaiting approval).
 - Draft test product "Waleed" (15 variants, 100 EGP) was created on live 26 Nov 2026.
+- New designs BOOOOOBS! + NICE TRY CHINA! (hoodie + sweatshirt) PUBLISHED 29 Nov (Online Store, POS, FB & IG, TikTok). NICE TRY CHINA has all 5 colours (Offwhite uses the owner's dark artwork); BOOOOOBS Offwhite is off sale until a dark version exists.
 
 ## Status (26 Nov 2026)
 - Last 60 days: 42 orders, EGP 70k, AOV 1,676, 74% COD, 76% Cairo, 29% repeat, Instagram is the top source. No orders since 13 Nov.
