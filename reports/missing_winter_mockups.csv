@@ -59,9 +59,9 @@ DEVIL INSIDE,devil-inside-hoodie,Hoodie,Offwhite,OK
 DEVIL INSIDE,devil-inside-hoodie,Hoodie,Purple,PARTIAL
 DEVIL INSIDE,devil-inside-hoodie,Hoodie,Aegean Blue,OK
 DEVIL INSIDE,devil-inside-hoodie,Hoodie,Iron Grey,OK
-DIET JOKE,diet-joke-hoodie,Hoodie,Black,OK
+DIET JOKE,diet-joke-hoodie,Hoodie,Black,MISSING
 DIET JOKE,diet-joke-hoodie,Hoodie,Offwhite,OK
-DIET JOKE,diet-joke-hoodie,Hoodie,Purple,OK
+DIET JOKE,diet-joke-hoodie,Hoodie,Purple,MISSING
 DIET JOKE,diet-joke-hoodie,Hoodie,Aegean Blue,OK
 DIET JOKE,diet-joke-hoodie,Hoodie,Iron Grey,OK
 DISAPPOINTED BUT NOT SURPRISED,disappointed-but-not-surprised-hoodie,Hoodie,Black,OK
@@ -389,6 +389,26 @@ WTF,wtf-hoodie,Hoodie,Offwhite,MISSING
 WTF,wtf-hoodie,Hoodie,Purple,OK
 WTF,wtf-hoodie,Hoodie,Aegean Blue,OK
 WTF,wtf-hoodie,Hoodie,Iron Grey,OK
+BOOOOOBS!,booooobs-hoodie,Hoodie,Black,OK
+BOOOOOBS!,booooobs-hoodie,Hoodie,Offwhite,MISSING
+BOOOOOBS!,booooobs-hoodie,Hoodie,Purple,OK
+BOOOOOBS!,booooobs-hoodie,Hoodie,Aegean Blue,OK
+BOOOOOBS!,booooobs-hoodie,Hoodie,Iron Grey,OK
+NICE TRY CHINA!,nice-try-china-hoodie,Hoodie,Black,OK
+NICE TRY CHINA!,nice-try-china-hoodie,Hoodie,Offwhite,OK
+NICE TRY CHINA!,nice-try-china-hoodie,Hoodie,Purple,OK
+NICE TRY CHINA!,nice-try-china-hoodie,Hoodie,Aegean Blue,OK
+NICE TRY CHINA!,nice-try-china-hoodie,Hoodie,Iron Grey,OK
+AMERICAN IDIOT,american-idiot-hoodie,Hoodie,Black,OK
+AMERICAN IDIOT,american-idiot-hoodie,Hoodie,Offwhite,OK
+AMERICAN IDIOT,american-idiot-hoodie,Hoodie,Purple,OK
+AMERICAN IDIOT,american-idiot-hoodie,Hoodie,Aegean Blue,OK
+AMERICAN IDIOT,american-idiot-hoodie,Hoodie,Iron Grey,OK
+SAME SHIT DIFFERENT YEAR,same-shit-hoodie,Hoodie,Black,OK
+SAME SHIT DIFFERENT YEAR,same-shit-hoodie,Hoodie,Offwhite,OK
+SAME SHIT DIFFERENT YEAR,same-shit-hoodie,Hoodie,Purple,OK
+SAME SHIT DIFFERENT YEAR,same-shit-hoodie,Hoodie,Aegean Blue,OK
+SAME SHIT DIFFERENT YEAR,same-shit-hoodie,Hoodie,Iron Grey,OK
 ADHD,adhd-sweatshirt,Sweatshirt,Black,MISSING
 ADHD,adhd-sweatshirt,Sweatshirt,Offwhite,OK
 ADHD,adhd-sweatshirt,Sweatshirt,Dark Green,MISSING
@@ -449,11 +469,11 @@ DEVIL INSIDE,devil-inside-sweatshirt,Sweatshirt,Offwhite,OK
 DEVIL INSIDE,devil-inside-sweatshirt,Sweatshirt,Dark Green,OK
 DEVIL INSIDE,devil-inside-sweatshirt,Sweatshirt,Dark Blue,OK
 DEVIL INSIDE,devil-inside-sweatshirt,Sweatshirt,Beetroot Purple,PARTIAL
-DIET JOKE,diet-joke-sweatshirt,Sweatshirt,Black,OK
+DIET JOKE,diet-joke-sweatshirt,Sweatshirt,Black,MISSING
 DIET JOKE,diet-joke-sweatshirt,Sweatshirt,Offwhite,OK
 DIET JOKE,diet-joke-sweatshirt,Sweatshirt,Dark Green,OK
-DIET JOKE,diet-joke-sweatshirt,Sweatshirt,Dark Blue,OK
-DIET JOKE,diet-joke-sweatshirt,Sweatshirt,Beetroot Purple,OK
+DIET JOKE,diet-joke-sweatshirt,Sweatshirt,Dark Blue,MISSING
+DIET JOKE,diet-joke-sweatshirt,Sweatshirt,Beetroot Purple,MISSING
 DISAPPOINTED BUT NOT SURPRISED,disappointed-but-not-surprised-sweatshirt,Sweatshirt,Black,PARTIAL
 DISAPPOINTED BUT NOT SURPRISED,disappointed-but-not-surprised-sweatshirt,Sweatshirt,Offwhite,OK
 DISAPPOINTED BUT NOT SURPRISED,disappointed-but-not-surprised-sweatshirt,Sweatshirt,Dark Green,OK
@@ -779,3 +799,23 @@ WTF,wtf-sweatshirt,Sweatshirt,Offwhite,OK
 WTF,wtf-sweatshirt,Sweatshirt,Dark Green,OK
 WTF,wtf-sweatshirt,Sweatshirt,Dark Blue,OK
 WTF,wtf-sweatshirt,Sweatshirt,Beetroot Purple,OK
+BOOOOOBS!,booooobs-sweatshirt,Sweatshirt,Black,OK
+BOOOOOBS!,booooobs-sweatshirt,Sweatshirt,Offwhite,MISSING
+BOOOOOBS!,booooobs-sweatshirt,Sweatshirt,Dark Green,OK
+BOOOOOBS!,booooobs-sweatshirt,Sweatshirt,Dark Blue,OK
+BOOOOOBS!,booooobs-sweatshirt,Sweatshirt,Beetroot Purple,OK
+NICE TRY CHINA!,nice-try-china-sweatshirt,Sweatshirt,Black,OK
+NICE TRY CHINA!,nice-try-china-sweatshirt,Sweatshirt,Offwhite,OK
+NICE TRY CHINA!,nice-try-china-sweatshirt,Sweatshirt,Dark Green,OK
+NICE TRY CHINA!,nice-try-china-sweatshirt,Sweatshirt,Dark Blue,OK
+NICE TRY CHINA!,nice-try-china-sweatshirt,Sweatshirt,Beetroot Purple,OK
+AMERICAN IDIOT,american-idiot-sweatshirt,Sweatshirt,Black,OK
+AMERICAN IDIOT,american-idiot-sweatshirt,Sweatshirt,Offwhite,OK
+AMERICAN IDIOT,american-idiot-sweatshirt,Sweatshirt,Dark Green,OK
+AMERICAN IDIOT,american-idiot-sweatshirt,Sweatshirt,Dark Blue,OK
+AMERICAN IDIOT,american-idiot-sweatshirt,Sweatshirt,Beetroot Purple,OK
+SAME SHIT DIFFERENT YEAR,same-shit-sweatshirt,Sweatshirt,Black,OK
+SAME SHIT DIFFERENT YEAR,same-shit-sweatshirt,Sweatshirt,Offwhite,OK
+SAME SHIT DIFFERENT YEAR,same-shit-sweatshirt,Sweatshirt,Dark Green,OK
+SAME SHIT DIFFERENT YEAR,same-shit-sweatshirt,Sweatshirt,Dark Blue,OK
+SAME SHIT DIFFERENT YEAR,same-shit-sweatshirt,Sweatshirt,Beetroot Purple,OK
