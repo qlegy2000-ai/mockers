@@ -30,6 +30,7 @@ Egyptian sarcastic-slogan apparel brand. Shopify store + catalogue scripts + gro
 - Product titles renamed 29 Nov 2026: "<DESIGN> Oversized Hoodie" / "<DESIGN> Oversized Sweatshirt" (160 products; product type, handles, collections unchanged; script rename_oversized.py). Display names: snippet mk-garment-name maps Hoodie→Oversized Hoodie, Sweatshirt→Oversized Sweatshirt; collections hoodie/sweatshirt/hoodies/hoodies-26 titled "Oversized …"; main-menu + quick-shop say Oversized Hoodies/Sweatshirts; tags "Oversized Hoodie"/"Oversized Sweatshirt" added. Note: the owner browsing from a non-Egypt market sees +25% prices (market uplift), Egypt sees 1,599/1,499.
 - Draft test product "Waleed" (15 variants, 100 EGP) was created on live 26 Nov 2026.
 - New designs BOOOOOBS! + NICE TRY CHINA! (hoodie + sweatshirt) PUBLISHED 29 Nov (Online Store, POS, FB & IG, TikTok). NICE TRY CHINA has all 5 colours (Offwhite uses the owner's dark artwork); BOOOOOBS Offwhite is off sale until a dark version exists.
+- New designs AMERICAN IDIOT (slide 10, all colours) + SAME SHIT DIFFERENT YEAR (slide 11 black ink on Offwhite, slide 12 sage ink on darks) created as DRAFT 29 Nov (hoodie + sweatshirt, 20 mockups, covers = slides 10/11). PRICE_BOOK now carries compare-at 2150/1999.
 
 ## Status (26 Nov 2026)
 - Last 60 days: 42 orders, EGP 70k, AOV 1,676, 74% COD, 76% Cairo, 29% repeat, Instagram is the top source. No orders since 13 Nov.

@@ -90,8 +90,8 @@ COLOR_HEX = {
 
 # canonical price book (price, compare_at) in EGP, taken from the dominant values in the export
 PRICE_BOOK = {
-    "Hoodie":                  ("1599.00", None),
-    "Sweatshirt":              ("1499.00", None),
+    "Hoodie":                  ("1599.00", "2150.00"),
+    "Sweatshirt":              ("1499.00", "1999.00"),
     "Regular Fit T-Shirt":     ("679.00",  "800.00"),
     "Oversized Heavy Premium": ("930.00",  "1100.00"),
     "Oversized Light-Soft":    ("778.00",  "1100.00"),

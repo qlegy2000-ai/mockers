@@ -19,8 +19,9 @@ DRY = "--run" not in sys.argv
 
 # design_id -> design title (as printed). Approved by the owner 27 Nov 2026.
 DESIGNS = {
-    "booooobs":       "BOOOOOBS!",
-    "nice-try-china": "NICE TRY CHINA!",
+    # 27 Nov: "booooobs": "BOOOOOBS!", "nice-try-china": "NICE TRY CHINA!" (created, published 29 Nov)
+    "american-idiot": "AMERICAN IDIOT",
+    "same-shit":      "SAME SHIT DIFFERENT YEAR",
 }
 STYLES = ["Hoodie", "Sweatshirt"]
 STYLE_ABBR = {"Hoodie": "HOD", "Sweatshirt": "SWT"}
@@ -53,7 +54,7 @@ for did, dtitle in DESIGNS.items():
         if exists:
             print("already exists, skipping:", handle); continue
         plan.append({"design": did, "dtitle": dtitle, "style": st, "handle": handle,
-                     "title": f"{dtitle} {st}", "colours": WINTER_RANGE[st], "sizes": GARMENT_SIZES[st]})
+                     "title": f"{dtitle} Oversized {st}", "colours": WINTER_RANGE[st], "sizes": GARMENT_SIZES[st]})
 
 for p in plan:
     price, cmp_ = PRICE_BOOK[p["style"]]
@@ -73,7 +74,7 @@ created = []
 for p in plan:
     price, cmp_ = PRICE_BOOK[p["style"]]
     tags = sorted({f"design:{p['design']}", p["style"].lower(), p["dtitle"].lower(),
-                   "season:winter", f"style:{p['style'].lower()}"})
+                   "season:winter", f"style:{p['style'].lower()}", f"Oversized {p['style']}"})
     r = gql(M_CREATE, {"product": {
         "handle": p["handle"], "title": p["title"], "descriptionHtml": BODY, "vendor": "Mockers",
         "productType": p["style"], "tags": tags, "status": "DRAFT",
