@@ -23,7 +23,7 @@ COLOUR = {"Black": "Black", "Offwhite": "Offwhite", "BeetrootPurple": "Beetroot 
           "DarkBlue": "Dark Blue", "Purple": "Purple", "IronGrey": "Iron Grey", "AegeanBlue": "Aegean Blue"}
 
 Q = """query($h:String!){ productByHandle(handle:$h){ id title
-  variants(first:100){ nodes{ id selectedOptions{name value} image{ id } } } } }"""
+  variants(first:100){ nodes{ id selectedOptions{name value} image{ id } media(first:5){ nodes{ id } } } } } }"""
 
 plan = []
 for path in sorted(glob.glob(os.path.join(folder, "*.jpg")) + glob.glob(os.path.join(folder, "*.png"))):
@@ -41,14 +41,15 @@ for path in sorted(glob.glob(os.path.join(folder, "*.jpg")) + glob.glob(os.path.
     has = any(v["image"] for v in vs)
     if has and not REPLACE:
         print(f"already has image, skip: {handle} / {col}"); continue
-    plan.append((path, p["id"], p["title"], col, [v["id"] for v in vs]))
+    old = sorted({x["id"] for v in vs for x in v["media"]["nodes"]})
+    plan.append((path, p["id"], p["title"], col, [v["id"] for v in vs], old))
 
-for path, pid, title, col, vids in plan:
+for path, pid, title, col, vids, old in plan:
     print(f"{title:45} {col:16} {len(vids)} variants  <- {os.path.basename(path)}")
 if DRY:
     print(f"\nDRY RUN: {len(plan)} images would be attached. add --run to execute."); sys.exit()
 
-for path, pid, title, col, vids in plan:
+for path, pid, title, col, vids, old in plan:
     name = os.path.basename(path); data = open(path, "rb").read(); ctype = mimetypes.guess_type(name)[0]
     t = gql("""mutation($i:[StagedUploadInput!]!){ stagedUploadsCreate(input:$i){ stagedTargets{ url resourceUrl parameters{name value} } } }""",
             {"i": [{"resource": "PRODUCT_IMAGE", "filename": name, "mimeType": ctype, "httpMethod": "POST", "fileSize": str(len(data))}]})["stagedUploadsCreate"]["stagedTargets"][0]
@@ -66,6 +67,11 @@ for path, pid, title, col, vids in plan:
         time.sleep(2)
     if st != "READY":
         print("media not ready", title, col, st); continue
+    if old:  # --replace: Shopify refuses to append while old media is attached -> detach first, delete after
+        gql("""mutation($p:ID!,$vm:[ProductVariantDetachMediaInput!]!){ productVariantDetachMedia(productId:$p, variantMedia:$vm){ userErrors{ message } } }""",
+            {"p": pid, "vm": [{"variantId": v["id"], "mediaIds": [x["id"] for x in v["media"]["nodes"]]} for v in gql(Q.replace("productByHandle(handle:$h)", "product(id:$h)").replace("$h:String!", "$h:ID!"), {"h": pid})["product"]["variants"]["nodes"] if v["media"]["nodes"] and v["id"] in vids]})
     a = gql("""mutation($p:ID!,$vm:[ProductVariantAppendMediaInput!]!){ productVariantAppendMedia(productId:$p, variantMedia:$vm){ userErrors{ message } } }""",
             {"p": pid, "vm": [{"variantId": v, "mediaIds": [mid]} for v in vids]})["productVariantAppendMedia"]
+    if old and not a["userErrors"]:
+        gql("""mutation($p:ID!,$m:[ID!]!){ productDeleteMedia(productId:$p, mediaIds:$m){ deletedMediaIds } }""", {"p": pid, "m": old})
     print(("OK    " if not a["userErrors"] else "ERROR ") + f"{title} / {col}", a["userErrors"] or "")
