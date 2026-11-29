@@ -80,18 +80,27 @@ Small budgets die when split thin. So: few ad sets, broad targeting, let the pix
 
 ---
 
-## 5. Budget and timeline (10,000 EGP over 21 days)
+## 5. Budget: start at 10k, then let the results pay for the scale-up (v2, 29 Nov)
 
-| Phase | Days | Daily | A Scale | B Test | C Retarget | Gate to move on |
-|---|---|---|---|---|---|---|
-| 1 Launch | 1-7 | 400 | 220 | 120 | 60 | ≥ 6 purchases, CPA ≤ 450 |
-| 2 Optimise | 8-14 | 480 | 300 | 110 | 70 | Blended ROAS ≥ 3 |
-| 3 Push (pre-New Year) | 15-21 | 550 | 360 | 100 | 90 | (end of test) |
-| **Total** | 21 | | | | | **~10,000** |
+The 10k is the **test money only**. From week 2 the budget is raised **only if last week's numbers earned it** (COD cash comes back ~7-10 days after each order, so each week's growth is paid by the week before).
 
-If Phase 1 misses its gate: **stop, don't spend more.** Fix the site/offer/creative first. December is the best month (Dec 2025: 30k spend → 179k sales, 5.9x), so timing is on our side.
+| Week | Daily budget if gate passed | Gate to unlock this week (previous 7 days) | If the gate fails |
+|---|---|---|---|
+| W1 1-7 Dec | 400 | (test) | - |
+| W2 8-14 Dec | 800 | CPA ≤ 450 and Shopify sales ÷ Meta spend ≥ 4 | stay at 400, swap the losing ads |
+| W3 15-21 Dec | 1,500 | CPA ≤ 450 and ratio ≥ 4 | stay at last week's level |
+| W4 22-31 Dec (New Year push) | 2,000-3,000 | CPA ≤ 450 and ratio ≥ 4 | stay at last week's level |
 
----
+Max total December spend in the best case: ~55k, but never more than the previous week has paid back. Budget split stays ~50% Scale / 30% Test / 20% Retarget.
+
+### New levers in v2 (all cheap, most free)
+1. **Shopify Email to past customers (free up to 10,000 emails/month):** 3 sends (1 Dec launch, 10 Dec "2 pieces = free tee", 22 Dec "last order day for New Year"). Expected 12-22 orders.
+2. **Abandoned-checkout emails** switched on (Shopify automation, free): recovers 5-10% of abandoned checkouts.
+3. **Micro-creator seeding:** 6 Egyptian pop-culture/meme creators (5k-50k followers), 2 pieces each (~6k cost in product), in exchange for 1 reel + story with the 2-piece offer. Their reels become our best ads (Partnership ads), the cheapest way to get the video style that sold best for us.
+4. **Gift angle for December:** "the gift for your sarcastic friend" creative + caption; New Year deadline in the last 10 days ("order by 26 Dec to wear it on New Year's Eve").
+5. **Bigger orders:** free tee at 2 pieces, then suggest the 199 flask in cart. Target average order 2,100+ (was 1,676).
+6. **More new ads every week:** 3 new ads weekly (customer posts from the 200 EGP offer + mockups); kill rules in section 6 decide.
+7. **Lookalikes:** 1% lookalike of buyers + the uploaded past-customer list as audience suggestions in Campaign A.
 
 ## 6. Rules (no feelings, just numbers)
 
@@ -113,19 +122,28 @@ If Phase 1 misses its gate: **stop, don't spend more.** Fix the site/offer/creat
 
 ---
 
-## 7. What to expect (honest, recalculated 28 Nov without WhatsApp)
+## 7. Forecast v2 (29 Nov model: `forecast_dec.py`, calibrated to our own history)
 
-Contribution = margin after item cost, free shipping, free tee share, ~20% of orders using the 200 EGP post discount and 7.5% COD refusals, minus the 10k ad spend.
+Sales = paid (spend ÷ cost per order × average order) + email to past customers + creator seeding + organic floor. Cost per order rises ~10-12% each time the budget doubles.
 
-| Scenario | CPA | Orders from 10k | Avg order | Ad sales | + organic (~3 wks) | Total sales | Contribution after ads |
-|---|---|---|---|---|---|---|---|
-| Weak | 500 | 20 | 1,800 | 36k | 8k | ~44k | ~+9k |
-| Expected | 350 | 28 | 2,000 | 57k | 8k | ~65k | ~+20k |
-| Strong (Mar-May 2026 level) | 220 | 45 | 2,100 | 95k | 10k | ~105k | ~+40k |
+| December 1-31 | Weak (gate fails, stay at 400/day) | Base (= Dec 2025 level) | Strong (= Mar-May 2026 level) |
+|---|---|---|---|
+| Cost per order (start → end) | 550 | 400 → 510 | 290 → 360 |
+| Average order | 1,850 | 2,100 | 2,250 |
+| Meta spend | 12.4k | 38.9k | 54.5k |
+| Paid orders | 23 | 80 | 158 |
+| Paid sales | 42k | 168k | 355k |
+| Email to past customers | 11k | 25k | 50k |
+| Creator seeding | 6k | 13k | 27k |
+| Organic | 13k | 16k | 19k |
+| **Total December sales** | **~72k** | **~221k** | **~450k** |
+| Sales ÷ ad spend | 5.8x | 5.7x | 8.3x |
+| **Left after all costs + ads** | **~+19k** | **~+61k** | **~+155k** |
+| First 3 weeks only | ~50k | ~125k | ~238k |
 
-- Even the weak case pays for itself, because the offer pushes 2-piece orders.
-- **500k is not reachable on 10k EGP.** Even at our best-ever 8x it needs ~60-70k of spend.
-- The test's job is to **prove a CPA ≤ 350 machine in 3 weeks.** Then scale budget week by week (+20-30%) as long as blended MER stays ≥ 3.
+**What 500k in a month needs:** ~190-210 paid orders → 47k-74k of ad spend at a cost per order of 250-350 and an average order of 2,000-2,250, plus email and creators. That is the Strong column plus about 10% more. It is only possible if the week-1 numbers come in at the Strong level, and the weekly gates are what protect the money if they don't.
+
+Most likely outcome: **Base (~220k in December)**: 3x the November run-rate, profitable at every step.
 
 ## 7b. What is built (28 Nov 2026)
 
