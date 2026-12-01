@@ -9,7 +9,7 @@ from scipy import ndimage as ndi
 from skimage import color
 def lin(c): c=c/255.0; return np.where(c<=0.04045,c/12.92,((c+0.055)/1.055)**2.4)
 def srgb(l): l=np.clip(l,0,1); return np.where(l<=0.0031308,12.92*l,1.055*l**(1/2.4)-0.055)*255
-def mask_white(a, seed, ch_max=11):
+def mask_white(a, seed, ch_max=11, y_max=None):
     lab=color.rgb2lab(a/255.0); L,ch=lab[...,0],np.hypot(lab[...,1],lab[...,2])
     m=(L>30)&(ch<ch_max)
     # remove the studio background: pixels close to the border colour and connected to the border
@@ -17,6 +17,7 @@ def mask_white(a, seed, ch_max=11):
     near=np.sqrt(((lab-bg)**2).sum(-1))<5
     bl,_=ndi.label(near); bids=set(np.unique(np.concatenate([bl[0],bl[-1],bl[:,0],bl[:,-1]])))-{0}
     m&=~np.isin(bl,list(bids))
+    if y_max: m[int(a.shape[0]*y_max):]=False   # cut at the shirt hem (light trousers)
     m=ndi.binary_opening(m,iterations=2)
     lbl,n=ndi.label(m)
     border=set(np.unique(np.concatenate([lbl[0],lbl[-1],lbl[:,0],lbl[:,-1]])))-{0}
@@ -27,9 +28,9 @@ def mask_white(a, seed, ch_max=11):
         k=sizes.argmax()
     m=ndi.binary_closing(lbl==k,iterations=4); m=ndi.binary_fill_holes(m)
     return ndi.gaussian_filter(m.astype(float),1.2)
-def recolor(src,hexcol,out,seed=None,ch_max=11):
+def recolor(src,hexcol,out,seed=None,ch_max=11,y_max=None):
     a=np.array(Image.open(src).convert('RGB')).astype(float); H,W=a.shape[:2]
-    seed=seed or (W//2,int(H*0.45)); m=mask_white(a,seed,ch_max)
+    seed=seed or (W//2,int(H*0.45)); m=mask_white(a,seed,ch_max,y_max)
     Y=(lin(a)*[0.2126,0.7152,0.0722]).sum(-1); ref=np.percentile(Y[m>0.9],85)
     s=np.clip(Y/ref,0,1.25)[...,None]
     tgt=lin(np.array([int(hexcol[i:i+2],16) for i in (1,3,5)],float))
