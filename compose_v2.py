@@ -10,8 +10,9 @@ LANDMARKS = {  # measured on the blank models (px in the model image)
  ("Sweatshirt","BeetrootPurple"):(867,1169,1201),
  ("Hoodie","Black"):(382,525,680), ("Hoodie","Offwhite"):(379,535,674), ("Hoodie","IronGrey"):(395,561,675),
  ("Hoodie","Purple"):(376,598,675), ("Hoodie","AegeanBlue"):(379,589,658),
- **{("RegularFit",c):(525,760,708) for c in ("White","Black","Burgundy","AegeanBlue","CashmerePink","PistacheGreen")}}  # owner blanks 1 Dec (same pose)
-FILES = {"Sweatshirt":"sw_{}.png","Hoodie":"hd_{}.png","RegularFit":"rf_{}.png"}
+ **{("RegularFit",c):(525,760,708) for c in ("White","Black","Burgundy","AegeanBlue","CashmerePink","PistacheGreen")},  # owner blanks 1 Dec (same pose)
+ **{("RegularFitF",c):(862,560,826) for c in ("White","Black","Burgundy","AegeanBlue","CashmerePink","PistacheGreen")}}  # generated female base, recoloured
+FILES = {"Sweatshirt":"sw_{}.png","Hoodie":"hd_{}.png","RegularFit":"rf_{}.png","RegularFitF":"rff_{}.png"}
 def compose(art_png, style, colour, models_dir, out, w, top, dx=0.0):
     neck, cw, cx = LANDMARKS[(style, colour)]
     base = Image.open(os.path.join(models_dir, FILES[style].format(colour))).convert("RGBA")
