@@ -3,7 +3,7 @@ from PIL import Image
 import sys;sys.path.insert(0,'/home/user/mockers')
 from measure_placement import _lab
 LIGHT={'White','CashmerePink','PistacheGreen','Offwhite','Pink'}
-TEE_GC={'White':'#f2f2f2','Black':'#262626','Burgundy':'#6d2f43','AegeanBlue':'#2c5060','CashmerePink':'#e6c3bd','PistacheGreen':'#c5d6a6'}
+TEE_GC={'White':'#f2f2f2','Black':'#262626','Burgundy':'#6d2f43','AegeanBlue':'#2c5060','CashmerePink':'#e6c3bd','PistacheGreen':'#c5d6a6','DarkGreen':'#34493a','BeetrootPurple':'#2b091a','Pink':'#ffb6c1','AegeanBlue2':'#083a4f'}
 # owner rules (CLAUDE.md + set_unavailable.py)
 NO_DARK={'adhd','andy-the-office','fail','grumpy-owl','mood-swings','pumba','serious-lee','veganism','diet-joke'}
 NO_LIGHT={'capitalism','my-therapist','paranoid','humans'}
@@ -21,3 +21,7 @@ def allowed(design,col,art):
     if design in ALL: return True,'all colours'
     lc=lowcontrast(art,col)
     return (lc<=0.60), f'contrast {lc:.0%}'
+
+# owner contrast rule tightened 1 Dec (visual QA): free white text -> no light; mostly-dark ink -> no dark
+EXTRA_NO_LIGHT={'andy','natural-stupidity','if-only'}
+EXTRA_NO_DARK={'jomo','hope','fedup','led-zep','get-a-helmet','suckers'}
