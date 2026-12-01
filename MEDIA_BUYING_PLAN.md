@@ -185,3 +185,4 @@ Old campaigns paused: "Mac Comedian" and the "Everyone else is boring" boost. Cr
 - Budget: 150 EGP/day × 31 days ≈ 4,650 EGP. Needs the owner's OK and a top-up. Funded partly by pausing B3 (price drop: 0 clicks so far).
 - Same kill rules as section 6. Push the hoodie and sweatshirt only; no tee discounts.
 - Creatives (built 1 Dec from the live product mockups): scratchpad `ssdy/out/`, i.e. `1_feed_4x5.jpg`, `2_card0-5.jpg`, `3_reel_9x16.mp4`.
+- **Audiences ready (1 Dec):** customer list `mockers_past_buyers.csv` (id 120249705103960701, 759 phones from the 2H and JEX courier sheets, uploaded by the owner); lookalike EG 1% (id 120249705108550701). D2 includes past buyers; D1 excludes them and adds the lookalike as a signal. The working CSV was deleted after upload; no customer data is in the repo.
