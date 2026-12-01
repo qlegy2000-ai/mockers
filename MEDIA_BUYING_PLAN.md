@@ -166,3 +166,22 @@ Old campaigns paused: "Mac Comedian" and the "Everyone else is boring" boost. Cr
 | Shopify: free shipping, free-tee discount, announcement bar (done 28 Nov); reviews section when stories are uploaded | Upload customer list to Meta (optional) |
 | Set up campaigns as **paused drafts** in Meta for review | Handle UGC DMs (200 EGP) and reshare posts |
 | Daily numbers + kill/scale calls | Post daily stories |
+
+## 9. SAME SHIT DIFFERENT YEAR: gift-season push (owner request 1 Dec 2026). Status: PROPOSED, not live
+
+**Why this design:** the joke *is* the New Year. It works for Christmas, New Year's Eve and Coptic Christmas, so one creative set runs 3 Dec to 2 Jan.
+
+**Gift windows in Egypt (delivery takes up to 4–5 days):**
+| Occasion | Date | Order-by date in the ads |
+|---|---|---|
+| Western Christmas (expats, Catholics/Protestants, Secret Santa / office gift swaps) | 25 Dec | 20 Dec |
+| New Year's Eve (everyone; biggest window) | 31 Dec | 26 Dec |
+| Coptic Christmas (most Egyptian Christians) | 7 Jan | 2 Jan |
+
+**Structure:** new campaign `DEC26 D | SSDY Gifting`, Sales objective, Purchase on Mockers Pixel, ad-set budgets.
+- **D1 Gift-givers (prospecting), 110 EGP/day:** Egypt, 22–45, Advantage+ audience with suggestions: Gifts, Christmas, New Year, Secret Santa, Online shopping, plus the existing pop-culture interests. Excludes purchasers (last 180 days). Creatives: reel (9:16), feed static (4:5), carousel (1:1).
+- **D2 Warm gift reminder, 40 EGP/day:** website visitors and add-to-carts 120d, IG/FB engagers 365d, past-buyer customer list (owner uploads in Ads Manager; never stored in the repo). Creatives: carousel with the order-by card, feed static.
+- **Copy rotation:** until 20 Dec "Christmas"; 21–26 Dec "New Year's Eve"; 27 Dec–2 Jan "Coptic Christmas / start 2027 honest". Change the primary text only, never the creative, so learning is not reset.
+- Budget: 150 EGP/day × 31 days ≈ 4,650 EGP. Needs the owner's OK and a top-up. Funded partly by pausing B3 (price drop: 0 clicks so far).
+- Same kill rules as section 6. Push the hoodie and sweatshirt only; no tee discounts.
+- Creatives (built 1 Dec from the live product mockups): scratchpad `ssdy/out/`, i.e. `1_feed_4x5.jpg`, `2_card0-5.jpg`, `3_reel_9x16.mp4`.
