@@ -21,7 +21,7 @@
         "s1": {
           "type": "stat",
           "settings": {
-            "value": "64",
+            "value": "90+",
             "label": "Designs"
           }
         },
@@ -272,7 +272,7 @@
         "heading": "SHOP BY DESIGN",
         "heading_size": "h2",
         "subheading": "",
-        "description": "64 designs. Pick the joke first — then pick what it goes on.",
+        "description": "90+ designs. Pick the joke first — then pick what it goes on.",
         "header_alignment": "center",
         "container": "container-fluid",
         "background_color": "#f2f0ed",
@@ -290,7 +290,7 @@
         "show_pagination": false,
         "show_navigation": false,
         "button_type": "link",
-        "button_text": "See all 64 designs",
+        "button_text": "See all 90+ designs",
         "button_style": "m-button--white",
         "button_size": "",
         "infinite_load": false,
@@ -954,33 +954,57 @@
     },
     "mk_story_reviews": {
       "type": "mk-story-reviews",
-      "disabled": true,
       "blocks": {
-        "story_1": {
+        "review_1": {
           "type": "story",
-          "settings": {}
+          "settings": {
+            "image": "shopify://shop_images/mockers-review-1.jpg"
+          }
         },
-        "story_2": {
+        "review_2": {
           "type": "story",
-          "settings": {}
+          "settings": {
+            "image": "shopify://shop_images/mockers-review-2.jpg"
+          }
         },
-        "story_3": {
+        "review_3": {
           "type": "story",
-          "settings": {}
+          "settings": {
+            "image": "shopify://shop_images/mockers-review-3.jpg"
+          }
         },
-        "story_4": {
+        "review_4": {
           "type": "story",
-          "settings": {}
+          "settings": {
+            "image": "shopify://shop_images/mockers-review-4.jpg"
+          }
+        },
+        "review_5": {
+          "type": "story",
+          "settings": {
+            "image": "shopify://shop_images/mockers-review-5.jpg"
+          }
         }
       },
       "block_order": [
-        "story_1",
-        "story_2",
-        "story_3",
-        "story_4"
+        "review_1",
+        "review_2",
+        "review_3",
+        "review_4",
+        "review_5"
       ],
       "settings": {
-        "button_link": "https://www.instagram.com/s/aGlnaGxpZ2h0OjE3OTMzMzIwOTEzNzU4Nzc0"
+        "eyebrow": "Real people. Real sarcasm.",
+        "heading": "What our customers say",
+        "subheading": "Straight from our Instagram DMs. Tap to read.",
+        "button_text": "See more on Instagram",
+        "button_link": "https://www.instagram.com/s/aGlnaGxpZ2h0OjE3OTMzMzIwOTEzNzU4Nzc0",
+        "card_ratio": "4 / 5",
+        "bg_color": "#000000",
+        "text_color": "#ffffff",
+        "accent_color": "#fbcd06",
+        "padding_top": 56,
+        "padding_bottom": 56
       }
     }
   },
@@ -993,8 +1017,8 @@
     "collection_list_garments",
     "abe1f9e0-563f-4849-9045-0006dffe27ee",
     "featured_collection_9LN6MK",
-    "featured_collection_summer",
     "mk_story_reviews",
+    "featured_collection_summer",
     "6c61f80c-a60d-4c6c-a8e3-c8298b8e2b77",
     "2405505c-e1ee-446b-9080-79900a24029a",
     "072f21c1-5374-4657-8025-c012a7d34618",
