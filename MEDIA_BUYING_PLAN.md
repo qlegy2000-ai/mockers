@@ -186,3 +186,10 @@ Old campaigns paused: "Mac Comedian" and the "Everyone else is boring" boost. Cr
 - Same kill rules as section 6. Push the hoodie and sweatshirt only; no tee discounts.
 - Creatives (built 1 Dec from the live product mockups): scratchpad `ssdy/out/`, i.e. `1_feed_4x5.jpg`, `2_card0-5.jpg`, `3_reel_9x16.mp4`.
 - **Audiences ready (1 Dec):** customer list `mockers_past_buyers.csv` (id 120249705103960701, 759 phones from the 2H and JEX courier sheets, uploaded by the owner); lookalike EG 1% (id 120249705108550701). D2 includes past buyers; D1 excludes them and adds the lookalike as a signal. The working CSV was deleted after upload; no customer data is in the repo.
+
+
+## 10. 2 Dec 2026 update (owner: card limit 3,000 EGP, stop what doesn't work, make better ads)
+- Paused: campaign B (507 EGP, 0 add-to-cart), A1 reel (0 clicks), C1 bundle (0 add-to-cart). B1 paused 1 Dec (kill rule).
+- Running: A2 best-ever video (665 EGP, 3 purchases, CPA ~222, CTR 4%) and C2 retarget carousel (210 EGP, 2 purchases, CPA ~105). 250 EGP/day.
+- Hard cap: campaign spend caps A 2,721.58 / C 1,257.22 EGP = exactly 3,000 EGP new spend; delivery stops automatically at the cap. Never raise caps without the owner.
+- Lesson: only video (A2) and retargeting worked; static/creative-lab ads bought clicks, no carts. New ads must be short videos built like the best ad (hook in 2s, print readable, price + free shipping).
