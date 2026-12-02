@@ -25,3 +25,5 @@ def allowed(design,col,art):
 # owner contrast rule tightened 1 Dec (visual QA): free white text -> no light; mostly-dark ink -> no dark
 EXTRA_NO_LIGHT={'andy','natural-stupidity','if-only'}
 EXTRA_NO_DARK={'jomo','hope','fedup','led-zep','get-a-helmet','suckers'}
+# owner 2 Dec: no yellow design on any pink garment
+NO_PINK={'disappointed-but-not-surprised','im-not-judgemantal','my-therapist','old-people','stop-wars','moana-chicken','five-beers','i-choose-violance','anti-stalking','middle-fingers','word-filter','wtf','national-psychotic','funny-how','pros-cons','kill-bic','the-nicest-asshole','personality-disorder','lies','italien'}
