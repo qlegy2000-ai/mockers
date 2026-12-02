@@ -7,7 +7,7 @@
  {
   "id": "F1",
   "prompt": "Studio photo of a young Egyptian woman in her mid 20s with long straight dark brown hair tucked behind her shoulders, wearing a plain blank white regular fit cotton crew-neck t-shirt, classic fit close to the body but not tight, normal set-in shoulder seams, short sleeves a bit longer, ending just above the elbow, hem at the hip, untucked, with black jeans, standing straight facing the camera, shoulders square to the camera, arms relaxed at her sides, torso and chest clearly visible and centred, soft even studio light, plain dusty lilac background, no logos, no print, photorealistic",
-  "media": null,
+  "media": "MAHci7hZh1s",
   "old_media": "MAHciz6wjrw"
  },
  {
@@ -18,37 +18,43 @@
  {
   "id": "F2",
   "prompt": "Studio photo of a woman in her early 30s with curly shoulder-length hair pulled back, wearing a plain blank white regular fit cotton crew-neck t-shirt, classic fit close to the body but not tight, normal set-in shoulder seams, short sleeves a bit longer, ending just above the elbow, hem at the hip, untucked, with olive cargo trousers, standing straight facing the camera, shoulders square to the camera, arms relaxed at her sides, torso and chest clearly visible and centred, soft even studio light, plain soft coral background, no logos, no print, photorealistic",
-  "media": null,
+  "media": "MAHcjMFGwg0",
   "old_media": "MAHci2gZ8vs"
  },
  {
   "id": "M3",
   "prompt": "Studio photo of a young man in his early 20s with a curly afro and a thin moustache, wearing a plain blank white regular fit cotton crew-neck t-shirt, classic fit close to the body but not tight, normal set-in shoulder seams, short sleeves ending at the middle of the upper arm, hem at the hip, untucked, with light grey trousers, standing straight facing the camera, shoulders square to the camera, arms relaxed at his sides, torso and chest clearly visible and centred, soft even studio light, plain mustard yellow background, no logos, no print, photorealistic",
-  "media": null
+  "media": "MAHcjAFT1xM"
  },
  {
   "id": "F3",
   "prompt": "Studio photo of a woman in her late 20s with a sleek low bun and small gold earrings, wearing a plain blank white regular fit cotton crew-neck t-shirt, classic fit close to the body but not tight, normal set-in shoulder seams, short sleeves a bit longer, ending just above the elbow, hem at the hip, untucked, with dark blue jeans, standing straight facing the camera, shoulders square to the camera, arms relaxed at her sides, torso and chest clearly visible and centred, soft even studio light, plain sage green background, no logos, no print, photorealistic",
-  "media": null
+  "media": "MAHcjKhNNrM"
  },
  {
   "id": "M4",
   "prompt": "Studio photo of a man in his early 40s with short salt and pepper hair and a trimmed grey beard, wearing a plain blank white regular fit cotton crew-neck t-shirt, classic fit close to the body but not tight, normal set-in shoulder seams, short sleeves ending at the middle of the upper arm, hem at the hip, untucked, with dark brown trousers, standing straight facing the camera, shoulders square to the camera, arms relaxed at his sides, torso and chest clearly visible and centred, soft even studio light, plain slate blue background, no logos, no print, photorealistic",
-  "media": null
+  "media": "MAHcjBl4Tvo"
  },
  {
   "id": "F4",
-  "prompt": "Studio photo of a young woman in her early 20s with a short black bob and bangs, wearing a plain blank white regular fit cotton crew-neck t-shirt, classic fit close to the body but not tight, normal set-in shoulder seams, short sleeves a bit longer, ending just above the elbow, hem at the hip, untucked, with black wide-leg trousers, standing straight facing the camera, shoulders square to the camera, arms relaxed at her sides, torso and chest clearly visible and centred, soft even studio light, plain peach background, no logos, no print, photorealistic",
-  "media": null
+  "prompt": "Studio photo of a young woman in her early 20s with a short black bob and bangs, wearing a plain blank white regular fit cotton crew-neck t-shirt, classic fit close to the body but not tight, normal set-in shoulder seams, short sleeves a bit longer, ending just above the elbow, hem at the hip, untucked, with black wide-leg trousers, framed from mid-thigh up, standing straight facing the camera, shoulders square to the camera, arms relaxed at her sides, torso and chest clearly visible and centred, soft even studio light, plain peach background, no logos, no print, photorealistic",
+  "media": "MAHcjdxHlq0",
+  "rejected": [
+   "MAHcjKLzaIc full-length, torso too small"
+  ]
  },
  {
   "id": "M5",
-  "prompt": "Studio photo of a tall man in his late 20s with medium-length hair tied back and light stubble, wearing a plain blank white regular fit cotton crew-neck t-shirt, classic fit close to the body but not tight, normal set-in shoulder seams, short sleeves ending at the middle of the upper arm, hem at the hip, untucked, with black cargo trousers, standing straight facing the camera, shoulders square to the camera, arms relaxed at his sides, torso and chest clearly visible and centred, soft even studio light, plain terracotta background, no logos, no print, photorealistic",
-  "media": null
+  "prompt": "Studio photo of a tall man in his late 20s with medium-length hair tied back and light stubble, wearing a plain blank white regular fit cotton crew-neck t-shirt, classic fit close to the body but not tight, normal set-in shoulder seams, short sleeves ending at the middle of the upper arm, hem at the hip, untucked, with black cargo trousers, framed from mid-thigh up, standing straight facing the camera, shoulders square to the camera, arms relaxed at his sides, torso and chest clearly visible and centred, soft even studio light, plain terracotta background, no logos, no print, photorealistic",
+  "media": null,
+  "rejected": [
+   "MAHcjZCAGRQ full-length"
+  ]
  },
  {
   "id": "F5",
-  "prompt": "Studio photo of a woman in her mid 30s with wavy auburn shoulder-length hair, wearing a plain blank white regular fit cotton crew-neck t-shirt, classic fit close to the body but not tight, normal set-in shoulder seams, short sleeves a bit longer, ending just above the elbow, hem at the hip, untucked, with blue jeans, standing straight facing the camera, shoulders square to the camera, arms relaxed at her sides, torso and chest clearly visible and centred, soft even studio light, plain dusty blue background, no logos, no print, photorealistic",
+  "prompt": "Studio photo of a woman in her mid 30s with wavy auburn shoulder-length hair, wearing a plain blank white regular fit cotton crew-neck t-shirt, classic fit close to the body but not tight, normal set-in shoulder seams, short sleeves a bit longer, ending just above the elbow, hem at the hip, untucked, with blue jeans, framed from mid-thigh up, standing straight facing the camera, shoulders square to the camera, arms relaxed at her sides, torso and chest clearly visible and centred, soft even studio light, plain dusty blue background, no logos, no print, photorealistic",
   "media": null
  }
 ]
