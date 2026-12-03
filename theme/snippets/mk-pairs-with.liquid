@@ -1,0 +1,83 @@
+{%- comment -%}
+  Mockers cross-sell (3 Dec 2026): "Complete the look" row of bucket hats + duffle bags under the buy box.
+  Rendered from a custom_liquid block in templates/product.json: {% render 'mk-pairs-with', product: product %}
+  Not shown on the add-ons themselves. One-tap add (colour select + Add), then the cart drawer opens.
+{%- endcomment -%}
+{%- assign mk_addon_handles = 'bad-influence-bucket-hats,if-lost-bucket-hat,emotionally-expensive-bucket-hat,a-lot-to-carry-duffle-bag,return-to-therapist-duffle-bag,my-shit-together-duffle-bag' | split: ',' -%}
+{%- assign mk_self_addon = false -%}
+{%- if mk_addon_handles contains product.handle -%}{%- assign mk_self_addon = true -%}{%- endif -%}
+{%- if mk_self_addon == false -%}
+  {%- assign mk_winter = false -%}
+  {%- if product.type == 'Hoodie' or product.type == 'Sweatshirt' -%}{%- assign mk_winter = true -%}{%- endif -%}
+  <div class="mk-pairs" data-mk-pairs>
+    <div class="mk-pairs__head">
+      <p class="mk-pairs__title">Complete the look</p>
+      <p class="mk-pairs__sub">
+        {%- if mk_winter -%}
+          Add a bucket hat or duffle bag: orders of 2,990+ EGP in hoodies, sweatshirts, hats &amp; duffles get a FREE tee.
+        {%- else -%}
+          Sarcasm also comes in hats and bags.
+        {%- endif -%}
+      </p>
+    </div>
+    <div class="mk-pairs__row">
+      {%- for h in mk_addon_handles -%}
+        {%- assign p = all_products[h] -%}
+        {%- if p == empty or p.available == false -%}{%- continue -%}{%- endif -%}
+        <form class="mk-pairs__card" data-mk-pairs-form>
+          <a href="{{ p.url }}" class="mk-pairs__img">
+            {%- assign fv = p.selected_or_first_available_variant -%}
+            {%- assign fimg = fv.featured_image | default: p.featured_image -%}
+            {%- if fimg -%}
+              <img src="{{ fimg | image_url: width: 300 }}" alt="{{ p.title | escape }}" loading="lazy" width="150" height="150" data-mk-pairs-img>
+            {%- endif -%}
+          </a>
+          <a href="{{ p.url }}" class="mk-pairs__name">{{ p.title | split: ' - ' | first }}</a>
+          <span class="mk-pairs__kind">{{ p.title | split: ' - ' | last }}</span>
+          <span class="mk-pairs__price">{{ p.price | money_without_trailing_zeros }}</span>
+          {%- if p.variants.size > 1 -%}
+            <select name="id" class="mk-pairs__select" aria-label="Colour">
+              {%- for v in p.variants -%}{%- if v.available -%}<option value="{{ v.id }}"{% if v.featured_image %} data-img="{{ v.featured_image | image_url: width: 300 }}"{% endif %}>{{ v.title }}</option>{%- endif -%}{%- endfor -%}
+            </select>
+          {%- else -%}
+            <input type="hidden" name="id" value="{{ p.selected_or_first_available_variant.id }}">
+          {%- endif -%}
+          <button type="submit" class="mk-pairs__add">Add</button>
+        </form>
+      {%- endfor -%}
+    </div>
+  </div>
+  <style>
+    .mk-pairs{margin:18px 0 6px;padding:14px 0 4px;border-top:1px solid rgba(0,0,0,.08)}
+    .mk-pairs__title{font-weight:700;font-size:16px;margin:0}
+    .mk-pairs__sub{font-size:13px;opacity:.75;margin:4px 0 10px}
+    .mk-pairs__row{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+    .mk-pairs__card{flex:0 0 132px;scroll-snap-align:start;display:flex;flex-direction:column;gap:4px;font-size:12px}
+    .mk-pairs__img{display:block;aspect-ratio:1;background:#f4f4f4;border-radius:6px;overflow:hidden}
+    .mk-pairs__img img{width:100%;height:100%;object-fit:cover}
+    .mk-pairs__name{font-weight:600;line-height:1.25;text-decoration:none;color:inherit}
+    .mk-pairs__kind{opacity:.65;line-height:1.2}
+    .mk-pairs__price{font-weight:600}
+    .mk-pairs__select{font-size:12px;padding:4px 6px;border:1px solid rgba(0,0,0,.2);border-radius:4px;background:#fff;color:#111}
+    .mk-pairs__add{font-size:12px;font-weight:700;padding:7px 0;border:0;border-radius:4px;background:#111;color:#fff;cursor:pointer}
+    .mk-pairs__add[disabled]{opacity:.6}
+  </style>
+  <script>
+    (function(){
+      document.querySelectorAll('[data-mk-pairs-form]').forEach(function(f){
+        if(f.dataset.bound)return;f.dataset.bound='1';
+        var sel=f.querySelector('select');if(sel)sel.addEventListener('change',function(){var o=sel.options[sel.selectedIndex],i=f.querySelector('[data-mk-pairs-img]');if(o.dataset.img&&i)i.src=o.dataset.img;});
+        f.addEventListener('submit',function(e){
+          e.preventDefault();var b=f.querySelector('button');b.disabled=true;b.textContent='Adding…';
+          fetch((window.Shopify&&Shopify.routes?Shopify.routes.root:'/')+'cart/add.js',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+            body:JSON.stringify({items:[{id:Number(f.querySelector('[name=id]').value),quantity:1}]})})
+          .then(function(r){if(!r.ok)throw r;return r.json();})
+          .then(function(){b.textContent='Added ✓';var d=document.querySelector('m-cart-drawer');
+            if(d&&d.onCartDrawerUpdate&&window.MinimogSettings&&MinimogSettings.enable_cart_drawer){d.onCartDrawerUpdate();setTimeout(function(){d.open();},400);}else{location.href='/cart';}
+            setTimeout(function(){b.disabled=false;b.textContent='Add';},2500);})
+          .catch(function(){b.disabled=false;b.textContent='Add';location.href=f.querySelector('a').href;});
+        });
+      });
+    })();
+  </script>
+{%- endif -%}
