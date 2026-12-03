@@ -7,7 +7,7 @@ TEE_GC={'White':'#f2f2f2','Black':'#262626','Burgundy':'#6d2f43','AegeanBlue':'#
 # owner rules (CLAUDE.md + set_unavailable.py)
 NO_DARK={'adhd','andy-the-office','fail','grumpy-owl','mood-swings','pumba','serious-lee','veganism','diet-joke'}
 NO_LIGHT={'capitalism','my-therapist','paranoid','humans'}
-ALL={'try-me','into-resting'}
+ALL={'try-me','into-resting','wish-you-were-beer','word-filter'}
 def hex2lab(h): return _lab(np.array([[int(h[i:i+2],16) for i in (1,3,5)]],float))[0]
 def lowcontrast(art,col):
     a=np.array(Image.open(art).convert('RGBA')).astype(float); m=a[...,3]>200
