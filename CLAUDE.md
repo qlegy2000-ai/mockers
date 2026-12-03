@@ -21,6 +21,7 @@ Egyptian sarcastic-slogan apparel brand. Shopify store + catalogue scripts + gro
 - **Live store: plan and advise only.** No changes without explicit approval. Scripts: dry run first (`--run` executes).
 - Be economical: no repeated history checks or long re-analysis.
 - Customer data: never commit to the repo.
+- **Accuracy first (owner, 3 Dec, after a wrong claim about order #2427):** double-check every number and claim from more than one angle before reporting (e.g. per-order line items, not aggregates; Meta vs Shopify). Name the exact order/ad behind any claim. Think twice before suggesting; act as an experienced web + media-buying partner. Never waste budget or credits, but spend when the numbers justify it. Use trends/social hypes only in ways that keep the Mockers identity (witty, sarcastic, pop-culture literate). Owner said NO to a "free tee unlocked" cart message (3 Dec).
 
 ## Catalogue facts
 - Product types: Hoodie (1,599 EGP, compare-at 2,150 since 29 Nov), Sweatshirt (1,499, compare-at 1,999 since 29 Nov), Oversized Heavy Premium (930, compare-at 1,100), Oversized Light-Soft (778, compare-at 1,100), Regular Fit T-Shirt (679, compare-at 800). Options: `Color`, `Size` (XS–2XL).
