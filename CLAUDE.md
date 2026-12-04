@@ -49,6 +49,8 @@ Egyptian sarcastic-slogan apparel brand. Shopify store + catalogue scripts + gro
 - **Root cause of the order drop (Meta, 26 Nov):** best campaign "10/26/2026" (5,337 EGP spend, 13 pixel purchases, ~410 EGP/purchase) was switched off on 12 Nov. Replacements (11/12 sales, 15 Nov Awareness/Engagement/Catalog, 19 Nov "Mac Comedian") spent ~3,850 EGP with 0 purchases; awareness/engagement bought cheap junk clicks. Since 24 Nov nothing delivers: "Mac Comedian" is ACTIVE but blocked by `account_spend_limit_reached` (raise in Meta Billing settings).
 
 ## Brand & audience (owner, 26 Nov 2026)
+- **Brand type (owner, 4 Dec, general rule):** Mockers font is **Fredoka**, font colour **#FBCD06** (yellow). Use for all ad/video/creative text.
+- **Creative references (owner, 4 Dec):** Pinterest/other refs are for MOOD, style, vibe, movement and music, not to copy (not even the background). Goal = content as cool as the refs, built from our products. Mix items freely (hoodies, sweatshirts, tees, hats, duffles) and designs. Owner disliked the colour-variety reel (4 Dec): text/style weak and the AI models in the product photos look fake. Use real-looking footage (owner has a Placeit.com account; Canva allowed) over the AI product photos for video.
 - Audience 25-45; witty, well-read, pop-culture literate (movies, series, music, politics, memes, books). Design IS the product: ads/images must show the print large and readable.
 - Value: quality high for the price. Inspirations: Threadless, TeePublic. Local competitors whose audience we want: inyourshoe.com, kaicollections.com, theinkjection.com (and similar).
 - In stock to sell: hoodies, sweatshirts, regular tees, oversized tees (heavy + light-soft), bucket hats, duffle bags, flasks only.
