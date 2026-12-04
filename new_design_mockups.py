@@ -7,7 +7,8 @@ with the current house rules (Dec 2026):
   - tees: top 0.30 x chest (owner 2 Dec); Heavy + Light-Soft on the 10 generated models (hp/col),
     Regular Fit male = new front-facing model (rfgen M1), female = RegularFitF
   - print_realism.place() on everything; contrast check (lowcontrast) skips colours where the ink disappears
-  python3 new_design_mockups.py <scratch dir> <design-id> <light art.png> <dark art.png> <width x chest> <out dir> [male female]"""
+  python3 new_design_mockups.py <scratch dir> <design-id> <light art.png|none> <dark art.png> <width x chest> <out dir> [male female]
+  env LINES=Hoodie,regular limits the garment lines; light art 'none' = dark garments only"""
 import sys, os, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
@@ -46,9 +47,12 @@ def put(base, ap, neck, cw, cx, top, out, k=1.0):
     return out
 
 res = []
+ONLY = os.environ.get('LINES', '').split(',') if os.environ.get('LINES') else list(LINES)
 for line, cols in LINES.items():
+    if line not in ONLY: continue
     for c in cols:
         ap = LIGHT_ART if c in LIGHT else DARK_ART
+        if ap == 'none': res.append((line, c, None, 'skip: dark-garment design')); continue
         lc = lowcontrast(ap, c)
         if lc > 0.35: res.append((line, c, None, f'skip low contrast {lc:.0%}')); continue
         if line in ('Hoodie', 'Sweatshirt'):
