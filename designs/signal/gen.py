@@ -6,6 +6,27 @@ def beam(src_l,src_r,c,r,tilt=0):
     dx,dy=cx-mx,cy-my; L=math.hypot(dx,dy); nx,ny=-dy/L,dx/L
     a=(cx+nx*r*0.97,cy+ny*r*0.97); b=(cx-nx*r*0.97,cy-ny*r*0.97)
     return f"M{src_l[0]},{src_l[1]} L{b[0]:.1f},{b[1]:.1f} L{a[0]:.1f},{a[1]:.1f} L{src_r[0]},{src_r[1]} Z",(mx,my),(cx,cy)
+def halftone(src_l,src_r,c,r,step,rmax,clip):
+    """Hand-made halftone: dots on a grid aligned with the beam, growing from the source to the disc."""
+    import random; rnd=random.Random(7)
+    sx,sy=(src_l[0]+src_r[0])/2,(src_l[1]+src_r[1])/2; cx,cy=c
+    dx,dy=cx-sx,cy-sy; L=math.hypot(dx,dy); ux,uy=dx/L,dy/L; nx,ny=-uy,ux
+    out=[]; i=0
+    a=-r*1.1
+    while a<=L:
+        row=int((a+r)/step)
+        off=(step/2 if row%2 else 0)
+        b=-r*1.2+off
+        while b<=r*1.2:
+            x,y=sx+ux*a+nx*b,sy+uy*a+ny*b
+            t=max(0,min(1,a/L)); rad=rmax*(0.36+0.64*t**1.4)
+            rad*=1+rnd.uniform(-0.12,0.12)
+            out.append(f'<circle cx="{x+rnd.uniform(-.6,.6):.1f}" cy="{y+rnd.uniform(-.6,.6):.1f}" r="{rad:.2f}"/>')
+            b+=step
+        a+=step*0.87
+    return f'<g clip-path="url(#{clip})" fill="{BEAM}">{"".join(out)}</g>'
+def edges(path):
+    return f'<path d="{path}" fill="none" stroke="{BEAM}" stroke-width="4" stroke-linejoin="round" filter="url(#wob2)"/>'
 def hatch(src,dst,n,spread,clip):
     (sx,sy),(cx,cy)=src,dst; dx,dy=cx-sx,cy-sy; L=math.hypot(dx,dy); nx,ny=-dy/L,dx/L
     out=[]
@@ -35,10 +56,11 @@ svg=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="450
    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -4 3.25" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
  <clipPath id="disc1"><ellipse cx="370" cy="280" rx="207" ry="193" transform="rotate(-8 370 280)"/></clipPath><clipPath id="cb1"><path d="{b1}"/></clipPath><clipPath id="cb2"><path d="{b2}"/></clipPath>
 </defs>
+{halftone((100,1085),(220,1075),(370,280),205,11,3.9,"cb1")}{edges(b1)}{halftone((752,1005),(792,1018),(700,600),150,11,3.9,"cb2")}{edges(b2)}
 <g filter="url(#grain)">
  <!-- beams -->
- <path d="{b1}" fill="{BEAM}" filter="url(#wob)"/>{hatch(s1,c1,9,150,"cb1")}
- <path d="{b2}" fill="{BEAM}" filter="url(#wob)"/>{hatch(s2,c2,5,85,"cb2")}
+ 
+ 
  <!-- big disc + bat -->
  <ellipse cx="370" cy="280" rx="210" ry="196" transform="rotate(-8 370 280)" fill="{DISC}" filter="url(#wob)"/>
  <g clip-path="url(#disc1)"><path d="{BAT}" transform="translate(370 286) rotate(-8) scale(205 265)" fill="{INK}" filter="url(#wob)"/></g>
