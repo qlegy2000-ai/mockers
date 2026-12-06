@@ -11,10 +11,9 @@
   the eurozone, SEK in Sweden, TRY in Turkey, and so on — 42 countries, 24 currencies.
   Egypt sees nothing extra, because EGP is already the price.
 
-  RATES ARE STATIC and were taken on Thu, 12 Nov 2026. They drift. Refresh them by
-  replacing the RATES object below with fresh figures (base EGP), e.g. from
-  https://open.er-api.com/v6/latest/EGP — roughly monthly is fine for an estimate,
-  and the +25% market uplift already absorbs normal movement.
+  RATES (6 Dec 2026): the browser fetches today's EGP rates from the free, keyless
+  https://open.er-api.com/v6/latest/EGP once a day (cached in localStorage). The static
+  RATES table below (taken 12 Nov 2026) is only the fallback if that call fails.
 
   TO REMOVE: delete this file and the {% raw %}{% render 'mk-currency-hint' %}{% endraw %}
   line in layout/theme.liquid.
@@ -28,8 +27,19 @@
     var CMAP  = {AE:"AED", AT:"EUR", BE:"EUR", BG:"EUR", BH:"BHD", BY:"BYN", CH:"CHF", CZ:"CZK", DE:"EUR", DK:"DKK", EE:"EUR", ES:"EUR", FI:"EUR", GE:"GEL", GR:"EUR", HR:"EUR", HU:"HUF", IE:"EUR", IS:"ISK", IT:"EUR", JE:"GBP", KW:"KWD", LT:"EUR", LU:"EUR", LV:"EUR", MD:"MDL", ME:"EUR", MK:"MKD", MT:"EUR", NL:"EUR", NO:"NOK", OM:"OMR", PL:"PLN", PT:"EUR", QA:"QAR", RO:"RON", RS:"RSD", SA:"SAR", SE:"SEK", SI:"EUR", SK:"EUR", TR:"TRY"};
     var RATES = {AED:0.068583, BHD:0.007022, BYN:0.056126, CHF:0.015497, CZK:0.409098, DKK:0.125484, EUR:0.016798, GBP:0.01405, GEL:0.048507, HUF:6.12619, ISK:2.295807, KWD:0.005797, MDL:0.336296, MKD:1.022455, NOK:0.178212, OMR:0.00718, PLN:0.074105, QAR:0.067976, RON:0.089716, RSD:1.970005, SAR:0.07003, SEK:0.185436, TRY:0.938368};                       // 1 EGP = N of each currency
     var cur = CMAP[COUNTRY];
-    var rate = cur && RATES[cur];
-    if (!rate) return;                         // unknown country: show nothing
+    if (!cur || !RATES[cur]) return;           // unknown country: show nothing
+    var rate = RATES[cur];
+    try {                                      // today's rate, cached for 24 h
+      var c = JSON.parse(localStorage.getItem('mk-fx') || 'null');
+      if (c && c.r && c.r[cur] && Date.now() - c.t < 864e5) rate = c.r[cur];
+      else fetch('https://open.er-api.com/v6/latest/EGP').then(function (r) { return r.json(); }).then(function (j) {
+        if (!j || j.result !== 'success' || !j.rates || !j.rates[cur]) return;
+        localStorage.setItem('mk-fx', JSON.stringify({t: Date.now(), r: j.rates}));
+        rate = j.rates[cur];
+        var tags = document.querySelectorAll('.mk-fx'); for (var i = 0; i < tags.length; i++) tags[i].removeAttribute('data-egp');
+        run();
+      }).catch(function () {});
+    } catch (e) {}
 
     var fmt0 = new Intl.NumberFormat('en', {style:'currency', currency:cur, minimumFractionDigits:0, maximumFractionDigits:0});
     var fmt2 = new Intl.NumberFormat('en', {style:'currency', currency:cur, minimumFractionDigits:2, maximumFractionDigits:2});

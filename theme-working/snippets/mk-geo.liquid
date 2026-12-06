@@ -1,0 +1,32 @@
+{%- comment -%}
+  mk-geo.liquid: opens the store in the visitor's own country (free replacement for the
+  Shopify Geolocation app, 6 Dec 2026). On the first visit it asks Shopify's own
+  /browsing_context_suggestions.json which country the visitor is in; if that country is
+  open (one of localization.available_countries) and differs from the current one, it posts
+  Shopify's localization form once, so prices, shipping and the currency hint match that
+  country. It runs once per browser ('mk-geo' in localStorage), so a visitor who later picks
+  another country in the header/footer selector keeps their choice.
+  TO REMOVE: delete this file and the render line in layout/theme.liquid.
+{%- endcomment -%}
+{%- form 'localization', id: 'mk-geo-form', style: 'display:none' -%}
+  <input type="hidden" name="return_to" value="{{ request.path }}">
+  <input type="hidden" name="country_code" value="">
+{%- endform -%}
+<script>
+  (function () {
+    var OPEN = {{ localization.available_countries | map: 'iso_code' | json }};
+    var NOW = {{ localization.country.iso_code | json }};
+    try { if (localStorage.getItem('mk-geo')) return; } catch (e) { return; }
+    fetch('/browsing_context_suggestions.json', {headers: {Accept: 'application/json'}})
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        try { localStorage.setItem('mk-geo', '1'); } catch (e) {}
+        var cc = j && j.detected_values && j.detected_values.country && j.detected_values.country.handle;
+        if (!cc || cc === NOW || OPEN.indexOf(cc) < 0) return;
+        var f = document.getElementById('mk-geo-form');
+        if (!f) return;
+        f.querySelector('[name="country_code"]').value = cc;
+        f.submit();
+      }).catch(function () {});
+  })();
+</script>

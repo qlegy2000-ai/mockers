@@ -20,7 +20,27 @@
 {%- endcomment -%}
 
 {%- if localization.country.iso_code != 'EG' -%}
+{%- assign mk_gulf = 'AE,SA,KW,QA,OM,BH' | split: ',' -%}
+{%- if mk_gulf contains localization.country.iso_code -%}{%- assign mk_days = '7–12' -%}{%- else -%}{%- assign mk_days = '10–15' -%}{%- endif -%}
 <script>
+  (function () {
+    // product pages: one short box under the buy buttons (added 6 Dec 2026)
+    var INFO = '<strong>Shipping to {{ localization.country.name | escape }}</strong>'
+      + '<span>Egypt Post Express · {{ mk_days }} business days · cost by weight at checkout.</span>'
+      + '<span>Online payment only. Import duties, if any, are paid on delivery.</span>'
+      + '<span>Made to order for you, so no returns or exchanges. <a href="/policies/shipping-policy">Details</a></span>';
+    function info() {
+      var forms = document.querySelectorAll('form[action*="/cart/add"]');
+      for (var i = 0; i < forms.length; i++) {
+        var f = forms[i];
+        if (f.closest('.m-product-card, .m-quick-view, [class*="card"]')) continue;
+        if (f.parentNode.querySelector(':scope > .mk-intl-info')) continue;
+        var d = document.createElement('div'); d.className = 'mk-intl-info'; d.innerHTML = INFO;
+        f.parentNode.insertBefore(d, f.nextSibling);
+      }
+    }
+    if (document.readyState !== 'loading') info(); else document.addEventListener('DOMContentLoaded', info);
+  })();
   (function () {
     var TEXT = 'International orders are card payment only — Cash on Delivery is not available outside Egypt.';
 
@@ -55,6 +75,10 @@
   })();
 </script>
 <style>
+  .mk-intl-info { margin: 12px 0; padding: 10px 12px; border: 1px solid #e6e1d6; border-radius: 6px; background: #faf8f3; font-size: 12.5px; line-height: 1.5; color: #333; }
+  .mk-intl-info strong { display: block; margin-bottom: 3px; font-size: 13px; }
+  .mk-intl-info span { display: block; }
+  .mk-intl-info a { text-decoration: underline; }
   .mk-cod-note {
     margin: 0 0 10px;
     padding: 8px 11px;

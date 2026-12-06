@@ -115,5 +115,11 @@
       {% render 'cart-drawer' %}
     {%- endif -%}
     <script src="{{ 'mk-style-switcher.js' | asset_url }}" defer="defer"></script>
+
+    {% comment %} TEMP: market/country tester - see snippets/mk-market-test.liquid {% endcomment %}
+    {% render 'mk-market-test' %}
+    {% render 'mk-geo' %}
+    {% render 'mk-currency-hint' %}
+    {% render 'mk-intl-cod-notice' %}
   </body>
 </html>
