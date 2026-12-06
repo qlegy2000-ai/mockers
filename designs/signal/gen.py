@@ -15,9 +15,10 @@ def hatch(src,dst,n,spread,clip):
         s=0.30+0.25*((i*37)%7)/7
         out.append(f'<line x1="{x1+(x2-x1)*s:.1f}" y1="{y1+(y2-y1)*s:.1f}" x2="{x1+(x2-x1)*(s+0.35):.1f}" y2="{y1+(y2-y1)*(s+0.35):.1f}"/>')
     return f'<g clip-path="url(#{clip})" stroke="{HATCH}" stroke-width="5" stroke-linecap="round" filter="url(#wob)">{"".join(out)}</g>'
-BAT=("M0,-0.15 L-0.06,-0.32 L-0.12,-0.17 Q-0.45,-0.12 -0.98,-0.34 Q-0.78,-0.06 -0.82,0.20 Q-0.66,0.03 -0.50,0.17 "
-     "Q-0.36,0.05 -0.24,0.24 Q-0.13,0.13 -0.07,0.31 L0,0.46 L0.07,0.31 Q0.13,0.13 0.24,0.24 Q0.36,0.05 0.50,0.17 "
-     "Q0.66,0.03 0.82,0.20 Q0.78,-0.06 0.98,-0.34 Q0.45,-0.12 0.13,-0.17 L0.06,-0.32 Z")
+BAT=("M0,-0.16 L-0.06,-0.36 L-0.10,-0.14 Q-0.26,-0.09 -0.36,-0.22 Q-0.66,-0.16 -1.06,-0.44 "
+     "Q-0.86,-0.12 -0.92,0.16 Q-0.74,0.00 -0.58,0.16 Q-0.46,0.02 -0.30,0.22 Q-0.18,0.10 -0.10,0.32 L0,0.50 "
+     "L0.10,0.32 Q0.18,0.10 0.30,0.22 Q0.46,0.02 0.58,0.16 Q0.74,0.00 0.92,0.16 Q0.86,-0.12 1.06,-0.44 "
+     "Q0.66,-0.16 0.36,-0.22 Q0.26,-0.09 0.09,-0.13 L0.05,-0.30 Z")
 HAND=("M-0.15,-0.20 L-0.16,-0.82 Q-0.15,-1.00 0.01,-1.00 Q0.17,-0.99 0.16,-0.82 L0.16,-0.20 "
       "Q0.27,-0.33 0.38,-0.20 Q0.50,-0.27 0.58,-0.12 Q0.68,-0.05 0.64,0.12 Q0.62,0.38 0.42,0.50 "
       "L0.34,0.62 L0.36,1.05 L-0.34,1.05 L-0.32,0.62 Q-0.62,0.52 -0.66,0.22 Q-0.70,-0.02 -0.56,-0.14 "
@@ -32,7 +33,7 @@ svg=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="450
  <filter id="wob2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="11"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter>
  <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.22" numOctaves="2" seed="5" result="n"/>
    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -4 3.25" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
- <clipPath id="cb1"><path d="{b1}"/></clipPath><clipPath id="cb2"><path d="{b2}"/></clipPath>
+ <clipPath id="disc1"><ellipse cx="370" cy="280" rx="207" ry="193" transform="rotate(-8 370 280)"/></clipPath><clipPath id="cb1"><path d="{b1}"/></clipPath><clipPath id="cb2"><path d="{b2}"/></clipPath>
 </defs>
 <g filter="url(#grain)">
  <!-- beams -->
@@ -40,7 +41,7 @@ svg=f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="450
  <path d="{b2}" fill="{BEAM}" filter="url(#wob)"/>{hatch(s2,c2,5,85,"cb2")}
  <!-- big disc + bat -->
  <ellipse cx="370" cy="280" rx="210" ry="196" transform="rotate(-8 370 280)" fill="{DISC}" filter="url(#wob)"/>
- <path d="{BAT}" transform="translate(372 290) rotate(-8) scale(196 186)" fill="{INK}" filter="url(#wob)"/>
+ <g clip-path="url(#disc1)"><path d="{BAT}" transform="translate(370 286) rotate(-8) scale(205 265)" fill="{INK}" filter="url(#wob)"/></g>
  <!-- small wonky disc + finger -->
  <ellipse cx="700" cy="600" rx="154" ry="146" transform="rotate(12 700 600)" fill="{DISC}" filter="url(#wob2)"/>
  <path d="{HAND}" transform="translate(706 612) rotate(9) scale(118)" fill="{INK}" filter="url(#wob2)"/>
