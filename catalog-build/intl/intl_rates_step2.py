@@ -69,7 +69,7 @@ def rates():
         iso = z["zone"]["countries"][0]["code"]["countryCode"]
         if iso == "EG": continue
         old = [m["rateProvider"]["price"]["amount"] for m in z["methodDefinitions"]["nodes"]]
-        if iso not in SHEET: missing.append((iso, old)); continue
+        if iso not in SHEET: missing.append((iso, old, z["zone"]["id"])); continue
         t = tiers(iso)
         rows.append([iso, old[0] if old else ""] + [p for _, _, p in t])
         updates.append({"id": z["zone"]["id"], "name": z["zone"]["name"],
@@ -86,6 +86,10 @@ def rates():
     for r in rows:
         if r[0] in ("AE", "SA", "KW", "QA", "DE", "NL", "IT", "ES", "TR", "GB"):
             print(f"   {r[0]} old {r[1]} -> 1kg {r[2]}, 2kg {r[3]}, 3kg {r[4]}, 5kg {r[6]}")
+    if RUN and missing:  # owner 6 Dec: exclude France/USA/UK/Canada for now -> drop zones not in the sheet
+        r = gql('mutation($id:ID!,$p:DeliveryProfileInput!){deliveryProfileUpdate(id:$id,profile:$p){profile{id} userErrors{message}}}',
+                {"id": gen["id"], "p": {"zonesToDelete": [m[2] for m in missing]}})
+        print("   removed zones", [m[0] for m in missing], r["deliveryProfileUpdate"]["userErrors"] or "ok")
     if RUN:
         for u in updates:
             r = gql('mutation($id:ID!,$p:DeliveryProfileInput!){deliveryProfileUpdate(id:$id,profile:$p){profile{id} userErrors{field message}}}',
