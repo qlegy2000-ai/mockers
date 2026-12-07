@@ -1,0 +1,26 @@
+{%- comment -%} Mockers 7 Dec: mobile sticky checkout bar on the cart page (owner OK). Shows only while the real checkout button is off-screen; clicks the real button so terms/cart logic stay the same. {%- endcomment -%}
+{%- if cart.item_count > 0 -%}
+<div id="mk-sticky-co" class="mk-sticky-co" hidden>
+  <div class="mk-sticky-co__sum"><span>{{ 'cart.general.subtotal' | t }}</span><strong data-mk-sub>{{ cart.total_price | money }}</strong></div>
+  <button type="button" class="mk-sticky-co__btn">{{ 'cart.general.checkout' | t | upcase }}</button>
+</div>
+<style>
+  .mk-sticky-co{position:fixed;left:0;right:0;bottom:60px;z-index:49;display:flex;align-items:center;gap:12px;padding:10px 16px;background:#fff;box-shadow:0 -4px 14px rgba(0,0,0,.12)}
+  .mk-sticky-co[hidden]{display:none}
+  .mk-sticky-co__sum{display:flex;flex-direction:column;font-size:13px;line-height:1.2;white-space:nowrap}
+  .mk-sticky-co__sum strong{font-size:16px}
+  .mk-sticky-co__btn{flex:1;min-height:48px;border:0;border-radius:999px;background:#111;color:#fff;font-weight:600;letter-spacing:.06em;font-size:15px}
+  @media (min-width:768px){.mk-sticky-co{display:none!important}}
+</style>
+<script>
+(function(){
+  var bar=document.getElementById('mk-sticky-co');if(!bar)return;
+  var real=function(){return document.querySelector('.m-cart__checkout-button button[name="checkout"]')};
+  bar.querySelector('button').addEventListener('click',function(){var b=real();if(b){b.click();}else{location.href='/checkout';}});
+  var sub=document.querySelector('[data-cart-subtotal-price]'),mine=bar.querySelector('[data-mk-sub]');
+  if(sub&&window.MutationObserver){new MutationObserver(function(){mine.textContent=sub.textContent.trim()}).observe(sub,{childList:true,subtree:true,characterData:true});}
+  var b=real();
+  if(b&&'IntersectionObserver' in window){new IntersectionObserver(function(e){bar.hidden=e[0].isIntersecting}).observe(b);}else{bar.hidden=false;}
+})();
+</script>
+{%- endif -%}
