@@ -1,0 +1,57 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:F;src:url(fredoka-latin-300-normal.woff2);font-weight:300}
+@font-face{font-family:F;src:url(fredoka-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:F;src:url(fredoka-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:F;src:url(fredoka-latin-600-normal.woff2);font-weight:600}
+*{margin:0;box-sizing:border-box}
+body{background:#ddd}
+.s{width:1080px;height:1350px;background:#F4F1EA;position:relative;overflow:hidden;font-family:F;color:#141414}
+.ph{position:absolute;background-size:cover;background-repeat:no-repeat}
+.top{position:absolute;left:72px;right:72px;top:64px;display:flex;justify-content:space-between;font-size:20px;letter-spacing:6px;font-weight:500}
+.top i{font-style:normal;display:inline-flex;align-items:center;gap:12px}
+.dot{width:14px;height:14px;border-radius:50%;background:#FBCD06;display:inline-block}
+h1{position:absolute;font-weight:300;font-size:60px;line-height:1.08;letter-spacing:-.5px}
+.meta{position:absolute;font-size:26px;line-height:1.5;font-weight:400;letter-spacing:.5px}
+.meta b{font-weight:600;letter-spacing:3px;font-size:24px}
+.meta s{color:#9a958c;margin-left:10px}
+.sw{position:absolute;display:flex;gap:14px;align-items:center}
+.sw span{width:30px;height:30px;border-radius:50%;border:1px solid rgba(0,0,0,.18)}
+.rule{position:absolute;height:1px;background:#141414;opacity:.25}
+.cap{position:absolute;font-size:19px;letter-spacing:4px;font-weight:500;color:#6d685f}
+</style></head><body><div id=root></div><script>
+const C={'Black':'#111111','Offwhite':'#EFEBE0','Purple':'#3B1F4A','Aegean Blue':'#0B3C4E','Iron Grey':'#3A3B3D','Dark Green':'#1E4A2C','Dark Blue':'#1B2238','Beetroot Purple':'#2B091A'};
+const D={
+op:{n:'02',hero:'img/old-people-hoodie__5_Purple.jpg',hp:'50% 30%',cover:'img/old-people-hoodie__1_x.jpg',t1:'img/old-people-hoodie__2_AegeanBlue.jpg',t2:'img/old-people-hoodie__3_Black.jpg',
+ h:'For the friend<br>who just<br>turned thirty.',name:'OLD PEOPLE',g:'Oversized Hoodie',p:'1,599',c:'2,150',cols:['Black','Purple','Aegean Blue','Iron Grey','Offwhite']},
+na:{n:'03',hero:'img/the-nicest-asshole-sweatshirt__5_Black.jpg',hp:'50% 20%',cover:'img/the-nicest-asshole-sweatshirt__1_x.jpg',t1:'img/the-nicest-asshole-sweatshirt__15_Offwhite.jpg',t2:'img/the-nicest-asshole-sweatshirt__7_DarkGreen.jpg',
+ h:'For your<br>favourite<br>asshole.',name:'NICEST ASSHOLE',g:'Oversized Sweatshirt',p:'1,499',c:'1,999',cols:['Black','Offwhite','Dark Green','Dark Blue','Beetroot Purple']},
+ir:{n:'04',hero:'img/into-resting-sweatshirt__8_DarkGreen.jpg',hp:'50% 30%',cover:'img/into-resting-sweatshirt__1_x.jpg',t1:'img/into-resting-sweatshirt__6_DarkBlue.jpg',t2:'img/into-resting-sweatshirt__13_Offwhite.jpg',
+ h:'For the one<br>who cancels<br>plans to nap.',name:'INTO-RESTING',g:'Oversized Sweatshirt',p:'1,499',c:'1,999',cols:['Black','Offwhite','Dark Green','Dark Blue','Beetroot Purple']},
+wf:{n:'05',hero:'img/word-filter-hoodie__3_Offwhite.jpg',hp:'50% 30%',cover:'img/word-filter-hoodie__1_x.jpg',t1:'img/word-filter-hoodie__7_Purple.jpg',t2:'img/word-filter-hoodie__5_IronGrey.jpg',
+ h:'For the one<br>who says it<br>anyway.',name:'WORD FILTER',g:'Oversized Hoodie',p:'1,599',c:'2,150',cols:['Black','Purple','Aegean Blue','Iron Grey','Offwhite']},
+fl:{n:'06',hero:'img/stainless-steel-insulated-flask__4_x.jpg',hp:'50% 50%',cover:'img/stainless-steel-insulated-flask__1_x.jpg',t1:'img/stainless-steel-insulated-flask__2_x.jpg',t2:'img/stainless-steel-insulated-flask__5_x.jpg',
+ h:'For the one<br>who brings<br>their own.',name:"DON'T ASK",g:'Thermal Flask',p:'550',c:'750',cols:['Black']},
+};
+const k=new URLSearchParams(location.search).get('k');const d=D[k];const r=document.getElementById('root');
+if(d){r.innerHTML=`<div class=s>
+<div class=top><i><span class=dot></span>MOCKERS</i><i>GIFT GUIDE &nbsp;${d.n} / 07</i></div>
+<div class=ph style="left:72px;top:150px;width:540px;height:900px;background-image:url(${d.hero});background-position:${d.hp}"></div>
+<h1 style="left:652px;top:150px">${d.h}</h1>
+<div class=ph style="left:652px;top:420px;width:356px;height:356px;background-image:url(${d.cover});background-position:center"></div>
+<div class=ph style="left:652px;top:800px;width:166px;height:250px;background-image:url(${d.t1});background-position:50% 40%;background-size:${k=='fl'?'cover':'230%'}"></div>
+<div class=ph style="left:842px;top:800px;width:166px;height:250px;background-image:url(${d.t2});background-position:50% 40%;background-size:${k=='fl'?'cover':'230%'}"></div>
+<div class=rule style="left:72px;right:72px;top:1098px"></div>
+<div class=meta style="left:72px;top:1130px"><b>${d.name}</b><br>${d.g} &nbsp;·&nbsp; ${d.p} EGP<s>${d.c}</s></div>
+<div class=cap style="right:72px;top:1136px">${d.cols.length>1?d.cols.length+' COLOURS':'MATTE BLACK'}</div>
+<div class=sw style="right:72px;top:1178px">${d.cols.map(c=>`<span style="background:${C[c]}" title="${c}"></span>`).join('')}</div>
+<div class=cap style="left:72px;top:1262px">mockers.shop</div>
+</div>`}
+else{r.innerHTML=`<div class=s style="background:#141414;color:#F4F1EA">
+<div class=top><i><span class=dot></span>MOCKERS</i><i>GIFT GUIDE &nbsp;07 / 07</i></div>
+<div style="position:absolute;left:72px;top:430px;font-weight:300;font-size:120px;line-height:1.02;letter-spacing:-1px">Gift<br><span style="color:#FBCD06;font-weight:500">sorted.</span></div>
+<div style="position:absolute;left:72px;top:760px;font-size:30px;line-height:1.7;font-weight:300;opacity:.9">Free shipping all over Egypt<br>Cash on delivery<br>Printed just for them</div>
+<div class=rule style="left:72px;right:72px;top:1098px;background:#F4F1EA"></div>
+<div class=meta style="left:72px;top:1130px"><b>MOCKERS.SHOP</b><br>Link in bio</div>
+<div class=cap style="right:72px;top:1136px;color:#9a958c">@MOCKERS.EG</div>
+</div>`}
+</script></body></html>
