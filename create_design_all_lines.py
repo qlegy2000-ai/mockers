@@ -30,6 +30,7 @@ plan = []
 for line in LINE:
     pt, tsuf, hsuf, abbr, season, tstyle, dg = LINE[line]
     cols = [(NAME.get(c) or dg, [os.path.join(base, os.path.basename(f)) for f in fs]) for l, c, fs, st in mock if l == line and fs]
+    if not cols: continue  # design not offered on this line
     h = f"{D}-{hsuf}"
     if gql('query($h:String!){ productByHandle(handle:$h){ id } }', {"h": h})["productByHandle"]:
         print("exists, skip", h); continue
