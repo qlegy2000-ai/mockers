@@ -12,8 +12,8 @@ os.makedirs('out_mbf',exist_ok=True)
 for n,p,_,col,tor,cx,sw in J:
     light = n.endswith(('White','Offwhite'))
     art = blk if light else lime
-    W=round(0.631*tor*(1.1 if sw else 1)); H=round(W*art.height/art.width)
-    top=round(col+(0.38 if sw else 0.305)*tor)
+    W=round(0.75*0.631*tor*(1.1 if sw else 1)); H=round(W*art.height/art.width)
+    top=round(col+1.25*(0.38 if sw else 0.305)*tor)
     base=Image.open(f'mbf_blanks/p{p}.png').convert('RGB')
     out=place(base,art.resize((W,H),Image.LANCZOS),cx-W//2,top,opacity=0.95 if light else 0.93)
     out.save(f'out_mbf/{n}.jpg',quality=93); print(n,W,H,top)
