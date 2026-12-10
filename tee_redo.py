@@ -13,7 +13,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from shopify_upload_file import gql
 import replace_media_lib as RM
 RUN = "--run" in sys.argv
-args = [a for a in sys.argv[1:] if a != "--run"]
+KEEP_OWN = "--keep-own" in sys.argv
+args = [a for a in sys.argv[1:] if a not in ("--run", "--keep-own")]
 NEWDIR, PIDS = args[0], args[1:]
 RX = re.compile(r'_([A-Za-z]+)_(M|F)(_[0-9a-f-]+)?\.jpg$')
 NAME = {'AegeanBlue': ['Aegean Blue'], 'BeetrootPurple': ['Beetroot Purple'], 'DarkGreen': ['Royal Dark Green', 'Dark Green'],
@@ -43,7 +44,7 @@ for pid in PIDS:
             else: delete.append((m["id"], url, n, 'duplicate' if sale else 'colour off sale'))
         else:
             cs = links.get(m["id"])
-            if cs and not any(on.get(c) for c in cs): delete.append((m["id"], url, n, 'your photo, colour off sale: ' + '/'.join(sorted(cs))))
+            if cs and not KEEP_OWN and not any(on.get(c) for c in cs): delete.append((m["id"], url, n, 'your photo, colour off sale: ' + '/'.join(sorted(cs))))
     print(f'{p["title"]}: replace {len(replace)}, delete {len(delete)}')
     for a in replace: print('   replace', a[2], '<-', os.path.basename(a[1]))
     for a in delete: print('   delete ', a[2], '(' + a[3] + ')')
