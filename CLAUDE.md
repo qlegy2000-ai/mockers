@@ -59,6 +59,8 @@ Egyptian sarcastic-slogan apparel brand. Shopify store + catalogue scripts + gro
 
 - **NUDISM sweatshirt images redone 10 Dec (owner OK "yes white ink on darks, replace them"):** cover kept; 4 new mockups (Black/Dark Blue/Dark Green = white-ink art, Offwhite = dark ink) on one Canva-generated woman (blanks MAHdV4fxRfk offwhite, MAHdXNITmWE black, MAHdXG4HbZQ blue, MAHdXAAr8LY green from owner photo 70; scratch DAHdHqihUWc pages 52-55), print W 240 centred x 515 / y 845 on 1024x1536; each linked to its colour; 7 old images deleted (copies creatives/nudism-redo/deleted_from_store/; script creatives/nudism-redo/nudism_redo.py). Beetroot has no image yet. **Owner 10 Dec (RULE): NUDISM model must be MALE; ALWAYS make more than one model for every design.** Next: 2 male models x 5 colours to replace the woman set.
 
+- **MILLENNIALS 2x (owner 10 Dec):** tees doubled = right (0.55 x chest). Hoodies/sweatshirts at W 300/720 were TOO BIG (owner: 'you didn't check your work', repeated mistake). Redone: print width = 0.36 x garment width (arms incl.) at print row, same as tees (hoodie W 230 top 520, sweatshirt W 490 top 1100 on models_clean). RULE: before sharing, compare every garment against a tee at EQUAL garment scale (creatives/millennials-2x/winter.py check sheet). Not live yet, awaiting owner OK.
+
 ## Status (26 Nov 2026)
 - Last 60 days: 42 orders, EGP 70k, AOV 1,676, 74% COD, 76% Cairo, 29% repeat, Instagram is the top source. No orders since 13 Nov.
 - Desktop checkout tested to the payment step: works. Two card options shown (possible duplication).
