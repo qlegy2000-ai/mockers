@@ -1,0 +1,7 @@
+creatives/gift-test/gift_p2.jpg https://cdn.shopify.com/s/files/1/0586/9777/7194/files/gift_p2.jpg?v=1796964725
+creatives/gift-test/gift_p3.jpg https://cdn.shopify.com/s/files/1/0586/9777/7194/files/gift_p3.jpg?v=1796964728
+creatives/gift-test/gift_p4.jpg https://cdn.shopify.com/s/files/1/0586/9777/7194/files/gift_p4.jpg?v=1796964731
+creatives/gift-test/gift_p5.jpg https://cdn.shopify.com/s/files/1/0586/9777/7194/files/gift_p5.jpg?v=1796964734
+creatives/gift-test/gift_p6.jpg https://cdn.shopify.com/s/files/1/0586/9777/7194/files/gift_p6.jpg?v=1796964737
+creatives/gift-test/gift_p7.jpg https://cdn.shopify.com/s/files/1/0586/9777/7194/files/gift_p7.jpg?v=1796964740
+creatives/gift-test/gift_p8.jpg https://cdn.shopify.com/s/files/1/0586/9777/7194/files/gift_p8.jpg?v=1796964743
