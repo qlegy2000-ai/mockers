@@ -5,3 +5,4 @@ creatives/gift-test/gift_p5.jpg https://cdn.shopify.com/s/files/1/0586/9777/7194
 creatives/gift-test/gift_p6.jpg https://cdn.shopify.com/s/files/1/0586/9777/7194/files/gift_p6.jpg?v=1796964737
 creatives/gift-test/gift_p7.jpg https://cdn.shopify.com/s/files/1/0586/9777/7194/files/gift_p7.jpg?v=1796964740
 creatives/gift-test/gift_p8.jpg https://cdn.shopify.com/s/files/1/0586/9777/7194/files/gift_p8.jpg?v=1796964743
+creatives/gift-test/gift_p1.jpg https://cdn.shopify.com/s/files/1/0586/9777/7194/files/gift_p1.jpg?v=1796965112
