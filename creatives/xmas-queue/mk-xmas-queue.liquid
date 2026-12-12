@@ -5,9 +5,9 @@
 .mkq__stage{position:relative;overflow:hidden;min-height:640px;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
 .mkq__stage:active{cursor:grabbing}
 .mkq__mono{font-family:'Space Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
-.mkq__head{position:absolute;left:44px;top:34px;z-index:30;max-width:380px;pointer-events:none}
+.mkq__head{position:absolute;left:44px;top:34px;z-index:30;max-width:470px;pointer-events:none}
 .mkq__kick{color:var(--mut);margin:0 0 14px}
-.mkq__title{font-size:46px;line-height:.95;font-weight:600;margin:0 0 14px;letter-spacing:-.01em}
+.mkq__title{font-size:44px;line-height:1.08;font-weight:600;margin:0 0 14px;letter-spacing:-.01em}
 .mkq__title em{font-style:normal;background:var(--y);padding:0 .12em;border-radius:6px}
 .mkq__blurb{color:#3a3936;font-size:13px;line-height:1.5;margin:0;font-family:'Space Mono',ui-monospace,monospace}
 .mkq__crowd{position:absolute;inset:0;overflow:hidden}
@@ -60,7 +60,7 @@
  .mkq__grid{grid-template-columns:1fr}
  .mkq__stage{min-height:0;display:flex;flex-direction:column}
  .mkq__head{position:static;padding:22px 16px 0;max-width:none}
- .mkq__title{font-size:40px}
+ .mkq__title{font-size:33px}
  .mkq__blurb{font-size:12px}
  .mkq__crowd{position:relative;inset:auto;height:470px;margin-top:-10px}
  .mkq__p{height:100%}
@@ -76,7 +76,7 @@
 }
 @media (prefers-reduced-motion:reduce){.mkq__p,.mkq__swap{transition:none}}
 </style>
-<section class="mkq" data-mkq data-interval="{{ section.settings.interval | times: 1000 }}" aria-label="Christmas line">
+<section class="mkq" data-mkq data-interval="{{ section.settings.interval | times: 1000 }}" aria-label="Gift line">
  <div class="mkq__grid">
   <div class="mkq__stage">
    <div class="mkq__head">
@@ -195,7 +195,7 @@ document.querySelectorAll('[data-mkq]').forEach(function(root){
 </script>
 {% schema %}
 {
- "name": "Mockers Christmas line",
+ "name": "Mockers gift line",
  "tag": "div",
  "class": "mk-xmas-queue",
  "settings": [
@@ -203,25 +203,25 @@ document.querySelectorAll('[data-mkq]').forEach(function(root){
    "type": "text",
    "id": "kicker",
    "label": "Small top line",
-   "default": "Now serving · Christmas · until 31 Dec"
+   "default": "Now serving · Gift season · until 31 Dec"
   },
   {
    "type": "text",
    "id": "title",
    "label": "Heading (use <em> for the yellow word)",
-   "default": "The Christmas <em>line</em>."
+   "default": "Everyone's thinking it. <em>They're</em> wearing it."
   },
   {
    "type": "text",
    "id": "blurb",
    "label": "Sub-text",
-   "default": "Everyone's queuing for a gift they'll actually wear. Swipe the line."
+   "default": "Gifts with opinions, for people who have them. Cheaper than therapy. Louder than a card."
   },
   {
    "type": "text",
    "id": "tk_label",
    "label": "Ticket label",
-   "default": "Christmas ticket"
+   "default": "Gift ticket"
   },
   {
    "type": "text",
@@ -332,7 +332,7 @@ document.querySelectorAll('[data-mkq]').forEach(function(root){
  "max_blocks": 12,
  "presets": [
   {
-   "name": "Mockers Christmas line"
+   "name": "Mockers gift line"
   }
  ]
 }

@@ -5,10 +5,10 @@ rd = lambda f: open(os.path.join(D, f)).read()
 CSS, JS, MK = rd('queue.css'), rd('queue.js'), rd('markup.html')
 P = json.load(open(os.path.join(D, 'people.json')))
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">'
-TXT = dict(KICKER='Now serving &middot; Christmas &middot; until 31 Dec',
-           TITLE='The Christmas <em>line</em>.',
-           BLURB="Everyone's queuing for a gift they'll actually wear. Swipe the line.",
-           TK_LABEL='Christmas ticket', NOTE='Applied automatically at checkout.',
+TXT = dict(KICKER='Now serving &middot; Gift season &middot; until 31 Dec',
+           TITLE="Everyone's thinking it. <em>They're</em> wearing it.",
+           BLURB="Gifts with opinions, for people who have them. Cheaper than therapy. Louder than a card.",
+           TK_LABEL='Gift ticket', NOTE='Applied automatically at checkout.',
            CTA='Shop the gifts', INTERVAL='4500')
 ROWS = [('Buy 3 hoodies / sweatshirts', '4th FREE', 0), ('Any 2 hoodies / sweatshirts', 'FREE tee', 0),
         ('Delivery all over Egypt', 'FREE', 1), ('Cash on delivery', 'Yes', 1)]
@@ -30,7 +30,7 @@ for k, v in TXT.items(): out = out.replace('{{%s}}' % k, v)
 out = out.replace('{{CTA_LINK}}', 'https://mockers.shop/collections/winter-collection')
 out = out.replace('{{ROWS}}', ''.join(row(l, v, i + 1) for i, (l, v, _) in enumerate(ROWS)))
 out = out.replace('{{PEOPLE}}', ''.join(people)).replace('{{ITEMS}}', ''.join(items))
-open(os.path.join(D, 'preview.html'), 'w').write(f'<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Christmas line preview</title>{FONTS}<style>body{{margin:0;background:#efede8}}{CSS}</style></head><body>{out}<script>{JS}</script></body></html>')
+open(os.path.join(D, 'preview.html'), 'w').write(f'<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gift line preview</title>{FONTS}<style>body{{margin:0;background:#efede8}}{CSS}</style></head><body>{out}<script>{JS}</script></body></html>')
 
 # ---------- liquid section ----------
 LP = ('{%- for block in section.blocks -%}{%- assign p = block.settings.product -%}{%- if p and block.settings.image -%}'
@@ -55,12 +55,12 @@ for k in ['KICKER', 'TITLE', 'BLURB', 'TK_LABEL', 'NOTE', 'CTA']:
     liq = liq.replace('{{%s}}' % k, '{{ section.settings.%s }}' % k.lower())
 liq = liq.replace('{{INTERVAL}}', '{{ section.settings.interval | times: 1000 }}').replace('{{CTA_LINK}}', '{{ section.settings.cta_link | default: "/collections/winter-collection" }}')
 schema = {
- "name": "Mockers Christmas line", "tag": "div", "class": "mk-xmas-queue",
+ "name": "Mockers gift line", "tag": "div", "class": "mk-xmas-queue",
  "settings": [
-  {"type": "text", "id": "kicker", "label": "Small top line", "default": "Now serving · Christmas · until 31 Dec"},
-  {"type": "text", "id": "title", "label": "Heading (use <em> for the yellow word)", "default": "The Christmas <em>line</em>."},
-  {"type": "text", "id": "blurb", "label": "Sub-text", "default": "Everyone's queuing for a gift they'll actually wear. Swipe the line."},
-  {"type": "text", "id": "tk_label", "label": "Ticket label", "default": "Christmas ticket"},
+  {"type": "text", "id": "kicker", "label": "Small top line", "default": "Now serving · Gift season · until 31 Dec"},
+  {"type": "text", "id": "title", "label": "Heading (use <em> for the yellow word)", "default": "Everyone's thinking it. <em>They're</em> wearing it."},
+  {"type": "text", "id": "blurb", "label": "Sub-text", "default": "Gifts with opinions, for people who have them. Cheaper than therapy. Louder than a card."},
+  {"type": "text", "id": "tk_label", "label": "Ticket label", "default": "Gift ticket"},
  ] + sum([[{"type": "text", "id": f"r{i}_l", "label": f"Offer {i}" + (" (Egypt visitors only)" if eg else ""), "default": l},
            {"type": "text", "id": f"r{i}_v", "label": f"Offer {i} value", "default": v}] for i, (l, v, eg) in enumerate(ROWS, 1)], []) + [
   {"type": "text", "id": "note", "label": "Ticket note", "default": "Applied automatically at checkout."},
@@ -74,7 +74,7 @@ schema = {
   {"type": "text", "id": "colour", "label": "Colour shown", "default": "Black"},
   {"type": "checkbox", "id": "back", "label": "Back print photo", "default": False}]}],
  "max_blocks": 12,
- "presets": [{"name": "Mockers Christmas line"}]}
+ "presets": [{"name": "Mockers gift line"}]}
 section = (FONTS + '\n<style>' + CSS + '</style>\n' + liq + '\n<script>' + JS + '</script>\n{% schema %}\n' + json.dumps(schema, indent=1, ensure_ascii=False) + '\n{% endschema %}\n')
 open(os.path.join(D, 'mk-xmas-queue.liquid'), 'w').write(section)
 print('ok', len(section))
