@@ -6,8 +6,8 @@ CSS, JS, MK = rd('queue.css'), rd('queue.js'), rd('markup.html')
 P = json.load(open(os.path.join(D, 'people.json')))
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">'
 TXT = dict(KICKER='Now serving &middot; Gift season &middot; until 31 Dec',
-           TITLE="Everyone's thinking it. <em>They're</em> wearing it.",
-           BLURB="Gifts with opinions, for people who have them. Cheaper than therapy. Louder than a card.",
+           TITLE="Unsolicited opinions. Now in <em>fleece</em>.",
+           BLURB="Say less. Wear it.",
            TK_LABEL='Gift ticket', NOTE='Applied automatically at checkout.',
            CTA='Shop the gifts', INTERVAL='4500')
 ROWS = [('Buy 3 hoodies / sweatshirts', '4th FREE', 0), ('Any 2 hoodies / sweatshirts', 'FREE tee', 0),
@@ -58,8 +58,8 @@ schema = {
  "name": "Mockers gift line", "tag": "div", "class": "mk-xmas-queue",
  "settings": [
   {"type": "text", "id": "kicker", "label": "Small top line", "default": "Now serving · Gift season · until 31 Dec"},
-  {"type": "text", "id": "title", "label": "Heading (use <em> for the yellow word)", "default": "Everyone's thinking it. <em>They're</em> wearing it."},
-  {"type": "text", "id": "blurb", "label": "Sub-text", "default": "Gifts with opinions, for people who have them. Cheaper than therapy. Louder than a card."},
+  {"type": "text", "id": "title", "label": "Heading (use <em> for the yellow word)", "default": "Unsolicited opinions. Now in <em>fleece</em>."},
+  {"type": "text", "id": "blurb", "label": "Sub-text", "default": "Say less. Wear it."},
   {"type": "text", "id": "tk_label", "label": "Ticket label", "default": "Gift ticket"},
  ] + sum([[{"type": "text", "id": f"r{i}_l", "label": f"Offer {i}" + (" (Egypt visitors only)" if eg else ""), "default": l},
            {"type": "text", "id": f"r{i}_v", "label": f"Offer {i} value", "default": v}] for i, (l, v, eg) in enumerate(ROWS, 1)], []) + [

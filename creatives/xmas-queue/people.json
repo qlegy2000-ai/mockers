@@ -1,10 +1,34 @@
 [
  {
+  "cut": "mk-line-111.png",
+  "handle": "italien-hoodie",
+  "title": "ITALIEN Oversized Hoodie",
+  "price": 1599,
+  "colour": "Purple",
+  "back": 0
+ },
+ {
   "cut": "mk-line-106.png",
   "handle": "funny-how-sweatshirt",
   "title": "FUNNY HOW? Oversized Sweatshirt",
   "price": 1499,
   "colour": "Black",
+  "back": 0
+ },
+ {
+  "cut": "mk-line-duck.png",
+  "handle": "i-choose-violance-hoodie",
+  "title": "AGGRESSIVE DUCK Oversized Hoodie",
+  "price": 1599,
+  "colour": "Aegean Blue",
+  "back": 0
+ },
+ {
+  "cut": "mk-line-oldp.png",
+  "handle": "old-people-sweatshirt",
+  "title": "OLD PEOPLE Oversized Sweatshirt",
+  "price": 1499,
+  "colour": "Beetroot",
   "back": 0
  },
  {
@@ -16,11 +40,27 @@
   "back": 0
  },
  {
-  "cut": "mk-line-111.png",
-  "handle": "italien-hoodie",
-  "title": "ITALIEN Oversized Hoodie",
+  "cut": "mk-line-bsad.png",
+  "handle": "breaking-sad-sweatshirt",
+  "title": "BREAKING SAD Oversized Sweatshirt",
+  "price": 1499,
+  "colour": "Dark Blue",
+  "back": 0
+ },
+ {
+  "cut": "mk-line-109.png",
+  "handle": "must-be-ai-sweatshirt",
+  "title": "MUST BE AI Oversized Sweatshirt",
+  "price": 1499,
+  "colour": "Dark Green",
+  "back": 0
+ },
+ {
+  "cut": "mk-line-boobs.png",
+  "handle": "booooobs-hoodie",
+  "title": "BOOOOOBS! Oversized Hoodie",
   "price": 1599,
-  "colour": "Purple",
+  "colour": "Iron Grey",
   "back": 0
  },
  {
@@ -32,9 +72,9 @@
   "back": 0
  },
  {
-  "cut": "mk-line-109.png",
-  "handle": "must-be-ai-sweatshirt",
-  "title": "MUST BE AI Oversized Sweatshirt",
+  "cut": "mk-line-sameshit.png",
+  "handle": "same-shit-sweatshirt",
+  "title": "SAME SHIT DIFFERENT YEAR Oversized Sweatshirt",
   "price": 1499,
   "colour": "Dark Green",
   "back": 0

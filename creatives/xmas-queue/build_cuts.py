@@ -55,3 +55,19 @@ for k in [105,106,107,109,110,111]:
     if k in (107,110):                                                 # grey rim on white garments
         a2=cv2.erode(B[...,3],np.ones((3,3),np.uint8)); B[...,3]=cv2.GaussianBlur(a2,(0,0),0.7)
     im=Image.fromarray(B); im=im.crop(im.getbbox()); im.save(OUT+f'mk-line-{k}.png',optimize=True); print(k,im.size)
+
+# ---- coloured additions (13 Dec): store photos, cut from cut3/ + src3/ ----
+CROP3={'boobs':1420,'duck':1420}
+for k in ['bsad','oldp','duck','boobs']:
+    A=np.array(Image.open(f'cut3/{k}.png').convert('RGBA')).astype(float)
+    src=np.array(Image.open(f'src3/{k}.jpg').convert('RGB')).astype(float)
+    a=A[...,3]
+    m=(a>100).astype(np.uint8); n,lab,st,_=cv2.connectedComponentsWithStats(m,8)
+    big=1+np.argmax(st[1:,cv2.CC_STAT_AREA]); a=a*cv2.dilate((lab==big).astype(np.uint8),np.ones((15,15),np.uint8))
+    a=np.clip((a-40)/175*255,0,255)
+    im=Image.fromarray(np.dstack([src,a]).clip(0,255).astype(np.uint8))
+    im.putalpha(im.split()[3].filter(ImageFilter.GaussianBlur(0.6)))
+    if k in CROP3: im=im.crop((0,0,im.width,CROP3[k]))
+    im=im.crop(im.getbbox()); im=im.resize((round(im.width*1000/im.height),1000),Image.LANCZOS)
+    im.save(OUT+f'mk-line-{k}.png',optimize=True); print(k,im.size)
+import shutil; shutil.copy('final/mk-queue-26.png',OUT+'mk-line-sameshit.png')
