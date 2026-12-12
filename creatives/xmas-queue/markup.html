@@ -1,0 +1,42 @@
+<section class="mkq" data-mkq data-interval="{{INTERVAL}}" aria-label="Christmas line">
+ <div class="mkq__grid">
+  <div class="mkq__stage">
+   <div class="mkq__head">
+    <p class="mkq__kick mkq__mono">{{KICKER}}</p>
+    <h2 class="mkq__title">{{TITLE}}</h2>
+    <p class="mkq__blurb">{{BLURB}}</p>
+   </div>
+   <div class="mkq__crowd">{{PEOPLE}}
+    <div class="mkq__fog"></div>
+    <div class="mkq__line"></div>
+    <div class="mkq__ticks"></div>
+   </div>
+   <div class="mkq__now">
+    <span class="mkq__badge mkq__mono">Now serving</span>
+    <div class="mkq__swap">
+     <p class="mkq__num"><small>No.</small><span data-q-num>01</span></p>
+     <p class="mkq__name" data-q-name></p>
+     <p class="mkq__meta mkq__mono" data-q-meta></p>
+     <p class="mkq__price" data-q-price></p>
+    </div>
+    <div class="mkq__ctas">
+     <button type="button" class="mkq__arrow" data-q-prev aria-label="Previous">&larr;</button>
+     <a class="mkq__btn mkq__btn--dark" data-q-shop href="#">Shop this look <span aria-hidden="true">&rarr;</span></a>
+     <button type="button" class="mkq__arrow" data-q-next aria-label="Next">&rarr;</button>
+    </div>
+   </div>
+   <p class="mkq__sr" aria-live="polite" data-q-live></p>
+  </div>
+  <aside class="mkq__side">
+   <div class="mkq__ticket">
+    <div class="mkq__tk-top"><span class="mkq__tk-brand">MOCKERS</span><span class="mkq__tk-no" data-q-tk>No. 01</span></div>
+    <p class="mkq__mono" style="margin:0 0 8px;color:#6b6a66">{{TK_LABEL}}</p>
+    {{ROWS}}
+    <p class="mkq__tk-foot mkq__mono">{{NOTE}}</p>
+    <a class="mkq__btn" style="margin-top:12px;width:100%;justify-content:center" href="{{CTA_LINK}}">{{CTA}} <span aria-hidden="true">&rarr;</span></a>
+    <div class="mkq__bars" aria-hidden="true"></div>
+   </div>
+   <ul class="mkq__menu">{{ITEMS}}</ul>
+  </aside>
+ </div>
+</section>
