@@ -16,16 +16,17 @@
 .mkq__fog{position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(to top,var(--bg) 30%,rgba(239,237,232,0));z-index:20;pointer-events:none}
 .mkq__line{position:absolute;left:0;right:0;bottom:64px;height:4px;background:var(--y);z-index:21}
 .mkq__ticks{position:absolute;left:0;right:0;bottom:52px;display:flex;justify-content:space-around;padding:0 4% 0 38%;z-index:22}
-.mkq__tick{all:unset;cursor:pointer;background:var(--y);color:#111;font-family:'Space Mono',monospace;font-size:10px;font-weight:700;padding:3px 6px;border-radius:3px;transition:background .3s,color .3s}
-.mkq__tick[aria-current=true]{background:#111;color:var(--y)}
+.mkq__tick{all:unset;cursor:pointer;width:12px;height:12px;background:var(--y);border-radius:50%;border:2px solid var(--bg);transition:background .3s,transform .3s}
+.mkq__tick[aria-current=true]{background:#111;transform:scale(1.35)}
 .mkq__now{position:absolute;left:44px;bottom:96px;z-index:30;max-width:36%}
 .mkq__badge{display:inline-block;background:#111;color:#fff;padding:3px 7px;border-radius:3px;margin-bottom:6px}
 .mkq__num{font-size:112px;line-height:.82;font-weight:600;letter-spacing:-.03em;margin:0;display:flex;align-items:baseline;gap:8px}
 .mkq__num small{font-size:22px;font-weight:500;letter-spacing:0}
 .mkq__name,.mkq__meta,.mkq__price{text-shadow:0 0 10px var(--bg),0 0 4px var(--bg)}
-.mkq__name{font-size:22px;font-weight:600;line-height:1.1;margin:8px 0 2px}
+.mkq__name{font-size:40px;font-weight:600;line-height:1.02;margin:12px 0 6px;letter-spacing:-.01em;max-width:9em}
+.mkq__nudge{display:inline-block;background:var(--y);font-weight:600;font-size:17px;padding:6px 12px;border-radius:6px;margin:0 0 16px}.mkq__nudge span{font-weight:700}
 .mkq__meta{color:#3a3936;margin:0 0 4px}
-.mkq__price{font-size:20px;font-weight:600;margin:0 0 14px}
+.mkq__price{font-size:26px;font-weight:600;margin:0 0 12px}
 .mkq__ctas{display:flex;gap:6px;align-items:center;pointer-events:auto}
 .mkq__btn{all:unset;box-sizing:border-box;cursor:pointer;background:var(--y);color:#111;font-weight:600;font-size:15px;padding:11px 16px;border-radius:6px;display:inline-flex;align-items:center;gap:8px;transition:transform .15s}
 .mkq__btn:hover{transform:translateY(-1px)}
@@ -69,7 +70,7 @@
  .mkq__ticks{bottom:4px;padding:0 4%}
  .mkq__now{position:static;max-width:none;padding:14px 16px 26px}
  .mkq__num{font-size:72px}
- .mkq__name{font-size:20px}
+ .mkq__name{font-size:30px}
  .mkq__ctas .mkq__btn{flex:1;justify-content:center}
  .mkq__side{border-left:0;border-top:1px solid #dcd9d2;max-height:none}
  .mkq__menu{display:none}
@@ -92,10 +93,10 @@
    <div class="mkq__now">
     <span class="mkq__badge mkq__mono">Now serving</span>
     <div class="mkq__swap">
-     <p class="mkq__num"><small>No.</small><span data-q-num>01</span></p>
      <p class="mkq__name" data-q-name></p>
      <p class="mkq__meta mkq__mono" data-q-meta></p>
      <p class="mkq__price" data-q-price></p>
+     <p class="mkq__nudge"><span>Make it 4.</span> Pay for 3.</p>
     </div>
     <div class="mkq__ctas">
      <button type="button" class="mkq__arrow" data-q-prev aria-label="Previous">&larr;</button>
@@ -137,7 +138,7 @@ document.querySelectorAll('[data-mkq]').forEach(function(root){
   var numEl=$('[data-q-num]'),nameEl=$('[data-q-name]'),metaEl=$('[data-q-meta]'),priceEl=$('[data-q-price]'),shopEl=$('[data-q-shop]'),tkEl=$('[data-q-tk]'),swap=$('.mkq__swap'),live=$('[data-q-live]');
   var pad=function(x){return (x<10?'0':'')+x};
   var tb=[];
-  if(ticks){order.forEach(function(k,i){var b=document.createElement('button');b.type='button';b.className='mkq__tick';b.textContent=pad(i+1);b.setAttribute('aria-label','Show number '+(i+1));b.onclick=function(){go(i,true)};ticks.appendChild(b);tb.push(b);});}
+  if(ticks){order.forEach(function(k,i){var b=document.createElement('button');b.type='button';b.className='mkq__tick';b.setAttribute('aria-label','Show number '+(i+1));b.onclick=function(){go(i,true)};ticks.appendChild(b);tb.push(b);});}
   function slots(){
     var m=stage.clientWidth<700;
     // [centre x, scale, lift, blur, opacity]; front model sinks 7% so the photo's bottom edge stays below the frame
@@ -161,7 +162,7 @@ document.querySelectorAll('[data-mkq]').forEach(function(root){
   function text(){
     var el=ppl[order[cur]],d=el.dataset;
     var put=function(){
-      numEl.textContent=pad(cur+1);nameEl.textContent=d.design;metaEl.textContent=d.meta;priceEl.textContent=d.price;
+      if(numEl)numEl.textContent=pad(cur+1);nameEl.textContent=d.garment;metaEl.textContent=d.meta.split(' · ').slice(1).join(' · ');priceEl.textContent=d.price;
       shopEl.href=d.url;shopEl.setAttribute('aria-label','Shop '+d.design+' '+d.garment);
       if(tkEl) tkEl.textContent='No. '+pad(cur+1);
       if(live) live.textContent='Number '+(cur+1)+': '+d.design+', '+d.meta+', '+d.price;

@@ -16,7 +16,7 @@ document.querySelectorAll('[data-mkq]').forEach(function(root){
   var numEl=$('[data-q-num]'),nameEl=$('[data-q-name]'),metaEl=$('[data-q-meta]'),priceEl=$('[data-q-price]'),shopEl=$('[data-q-shop]'),tkEl=$('[data-q-tk]'),swap=$('.mkq__swap'),live=$('[data-q-live]');
   var pad=function(x){return (x<10?'0':'')+x};
   var tb=[];
-  if(ticks){order.forEach(function(k,i){var b=document.createElement('button');b.type='button';b.className='mkq__tick';b.textContent=pad(i+1);b.setAttribute('aria-label','Show number '+(i+1));b.onclick=function(){go(i,true)};ticks.appendChild(b);tb.push(b);});}
+  if(ticks){order.forEach(function(k,i){var b=document.createElement('button');b.type='button';b.className='mkq__tick';b.setAttribute('aria-label','Show number '+(i+1));b.onclick=function(){go(i,true)};ticks.appendChild(b);tb.push(b);});}
   function slots(){
     var m=stage.clientWidth<700;
     // [centre x, scale, lift, blur, opacity]; front model sinks 7% so the photo's bottom edge stays below the frame
@@ -40,7 +40,7 @@ document.querySelectorAll('[data-mkq]').forEach(function(root){
   function text(){
     var el=ppl[order[cur]],d=el.dataset;
     var put=function(){
-      numEl.textContent=pad(cur+1);nameEl.textContent=d.design;metaEl.textContent=d.meta;priceEl.textContent=d.price;
+      if(numEl)numEl.textContent=pad(cur+1);nameEl.textContent=d.garment;metaEl.textContent=d.meta.split(' · ').slice(1).join(' · ');priceEl.textContent=d.price;
       shopEl.href=d.url;shopEl.setAttribute('aria-label','Shop '+d.design+' '+d.garment);
       if(tkEl) tkEl.textContent='No. '+pad(cur+1);
       if(live) live.textContent='Number '+(cur+1)+': '+d.design+', '+d.meta+', '+d.price;
