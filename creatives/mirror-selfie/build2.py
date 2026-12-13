@@ -4,7 +4,7 @@ Usage: python3 build2.py <src.mp4> <Fredoka.ttf> <workdir(with beat.wav from bui
 import sys, subprocess, numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 src, font, wd, out = sys.argv[1:5]
-W,H=1080,1920; T0,T1=0.2,21.85; CLIP=T1-T0; END=3.4; FPS=30
+W,H=1080,1920; import os; T0,T1=float(os.environ.get('T0',0.2)),float(os.environ.get('T1',21.85)); CLIP=T1-T0; END=3.4; FPS=30
 Y=(251,205,6); CREAM=(245,238,220); INK=(18,18,18)
 def F(sz,v='Bold'):
     f=ImageFont.truetype(font,sz); f.set_variation_by_name(v); return f
@@ -43,4 +43,4 @@ fc=(f"[0:v]trim={T0}:{T1},setpts=PTS-STARTPTS,scale={W}:{H},fps={FPS},format=yuv
     f"[1:v]fps={FPS},format=yuv420p,setsar=1[e];[v0][e]concat=n=2:v=1:a=0[v]")
 subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-i',f'{wd}/end.mp4','-i',f'{wd}/beat.wav','-filter_complex',fc,
   '-map','[v]','-map','2:a','-c:v','libx264','-crf','20','-preset','slow','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k',
-  '-af','afade=t=out:st=23.9:d=0.75','-t',str(CLIP+END),'-movflags','+faststart',out],check=True)
+  '-af',f'afade=t=out:st={CLIP+END-0.75:.2f}:d=0.75','-t',str(CLIP+END),'-movflags','+faststart',out],check=True)

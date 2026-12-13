@@ -4,7 +4,7 @@ Usage: python3 build.py <src.mp4> <Fredoka.ttf> <workdir> <out.mp4>"""
 import sys, subprocess, numpy as np, wave
 from PIL import Image, ImageDraw, ImageFont
 src, font, wd, out = sys.argv[1:5]
-W,H=1080,1920; T0,T1=0.2,21.85; CLIP=T1-T0; END=3.2; DUR=CLIP+END
+W,H=1080,1920; import os; T0,T1=float(os.environ.get('T0',0.2)),float(os.environ.get('T1',21.85)); CLIP=T1-T0; END=3.4; DUR=CLIP+END
 Y='#FBCD06'; NAVY=(14,20,38); CREAM=(245,238,220)
 def F(sz,v='Bold'):
     f=ImageFont.truetype(font,sz); f.set_variation_by_name(v); return f
