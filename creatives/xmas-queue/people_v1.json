@@ -1,0 +1,90 @@
+[
+ {
+  "cut": "mk-line-111.png",
+  "handle": "italien-hoodie",
+  "title": "ITALIEN Oversized Hoodie",
+  "price": 1599,
+  "colour": "Purple",
+  "back": 0
+ },
+ {
+  "cut": "mk-line-106.png",
+  "handle": "funny-how-sweatshirt",
+  "title": "FUNNY HOW? Oversized Sweatshirt",
+  "price": 1499,
+  "colour": "Black",
+  "back": 0
+ },
+ {
+  "cut": "mk-line-therapy.png",
+  "handle": "i-dont-do-therapy-i-cause-it-sweatshirt",
+  "title": "I DON'T DO THERAPY, I CAUSE IT Oversized Sweatshirt",
+  "price": 1499,
+  "colour": "Beetroot Purple",
+  "back": 0
+ },
+ {
+  "cut": "mk-line-oldp.png",
+  "handle": "old-people-sweatshirt",
+  "title": "OLD PEOPLE Oversized Sweatshirt",
+  "price": 1499,
+  "colour": "Beetroot",
+  "back": 0
+ },
+ {
+  "cut": "mk-line-110.png",
+  "handle": "andy-the-office-hoodie",
+  "title": "DWIGHT - THE OFFICE Oversized Hoodie",
+  "price": 1599,
+  "colour": "Offwhite",
+  "back": 0
+ },
+ {
+  "cut": "mk-line-bsad.png",
+  "handle": "breaking-sad-sweatshirt",
+  "title": "BREAKING SAD Oversized Sweatshirt",
+  "price": 1499,
+  "colour": "Dark Blue",
+  "back": 0
+ },
+ {
+  "cut": "mk-line-109.png",
+  "handle": "must-be-ai-sweatshirt",
+  "title": "MUST BE AI Oversized Sweatshirt",
+  "price": 1499,
+  "colour": "Dark Green",
+  "back": 0
+ },
+ {
+  "cut": "mk-line-boobs.png",
+  "handle": "booooobs-hoodie",
+  "title": "BOOOOOBS! Oversized Hoodie",
+  "price": 1599,
+  "colour": "Iron Grey",
+  "back": 0
+ },
+ {
+  "cut": "mk-line-107.png",
+  "handle": "adhd-sweatshirt",
+  "title": "ADHD Oversized Sweatshirt",
+  "price": 1499,
+  "colour": "Offwhite",
+  "back": 0
+ },
+ {
+  "cut": "mk-line-sameshit.png",
+  "handle": "same-shit-sweatshirt",
+  "title": "SAME SHIT DIFFERENT YEAR Oversized Sweatshirt",
+  "price": 1499,
+  "colour": "Dark Green",
+  "back": 0
+ },
+ {
+  "cut": "mk-line-mill.png",
+  "handle": "millennials-hoodie",
+  "title": "MILLENNIALS Oversized Hoodie",
+  "price": 1599,
+  "colour": "Aegean Blue",
+  "back": 0
+ }
+]

@@ -109,7 +109,7 @@
    <div class="mkq__ticket">
     <div class="mkq__tk-top"><span class="mkq__tk-brand">MOCKERS</span><span class="mkq__tk-no" data-q-tk>No. 01</span></div>
     <p class="mkq__mono" style="margin:0 0 8px;color:#6b6a66">{{ section.settings.tk_label }}</p>
-    {%- if section.settings.r1_l != blank -%}<div class="mkq__row"><span class="mkq__mono" style="color:#6b6a66">01</span><b>{{ section.settings.r1_l }}</b><span class="d"></span><span class="v">{{ section.settings.r1_v }}</span></div>{%- endif -%}{%- if section.settings.r2_l != blank -%}<div class="mkq__row"><span class="mkq__mono" style="color:#6b6a66">02</span><b>{{ section.settings.r2_l }}</b><span class="d"></span><span class="v">{{ section.settings.r2_v }}</span></div>{%- endif -%}{%- if localization.country.iso_code == "EG" -%}{%- if section.settings.r3_l != blank -%}<div class="mkq__row"><span class="mkq__mono" style="color:#6b6a66">03</span><b>{{ section.settings.r3_l }}</b><span class="d"></span><span class="v">{{ section.settings.r3_v }}</span></div>{%- endif -%}{%- endif -%}{%- if localization.country.iso_code == "EG" -%}{%- if section.settings.r4_l != blank -%}<div class="mkq__row"><span class="mkq__mono" style="color:#6b6a66">04</span><b>{{ section.settings.r4_l }}</b><span class="d"></span><span class="v">{{ section.settings.r4_v }}</span></div>{%- endif -%}{%- endif -%}
+    {%- if section.settings.r1_l != blank -%}<div class="mkq__row"><span class="mkq__mono" style="color:#6b6a66">01</span><b>{{ section.settings.r1_l }}</b><span class="d"></span><span class="v">{{ section.settings.r1_v }}</span></div>{%- endif -%}{%- if localization.country.iso_code == "EG" -%}{%- if section.settings.r2_l != blank -%}<div class="mkq__row"><span class="mkq__mono" style="color:#6b6a66">02</span><b>{{ section.settings.r2_l }}</b><span class="d"></span><span class="v">{{ section.settings.r2_v }}</span></div>{%- endif -%}{%- endif -%}{%- if localization.country.iso_code == "EG" -%}{%- if section.settings.r3_l != blank -%}<div class="mkq__row"><span class="mkq__mono" style="color:#6b6a66">03</span><b>{{ section.settings.r3_l }}</b><span class="d"></span><span class="v">{{ section.settings.r3_v }}</span></div>{%- endif -%}{%- endif -%}
     <p class="mkq__tk-foot mkq__mono">{{ section.settings.note }}</p>
     <a class="mkq__btn" style="margin-top:12px;width:100%;justify-content:center" href="{{ section.settings.cta_link | default: "/collections/winter-collection" }}">{{ section.settings.cta }} <span aria-hidden="true">&rarr;</span></a>
     <div class="mkq__bars" aria-hidden="true"></div>
@@ -201,7 +201,7 @@ document.querySelectorAll('[data-mkq]').forEach(function(root){
    "type": "text",
    "id": "kicker",
    "label": "Small top line",
-   "default": "Now serving · Gift season · until 31 Dec"
+   "default": "Now serving · 4 for the price of 3 · until 31 Dec"
   },
   {
    "type": "text",
@@ -225,55 +225,43 @@ document.querySelectorAll('[data-mkq]').forEach(function(root){
    "type": "text",
    "id": "r1_l",
    "label": "Offer 1",
-   "default": "Buy 3 hoodies / sweatshirts"
+   "default": "4 hoodies / sweatshirts"
   },
   {
    "type": "text",
    "id": "r1_v",
    "label": "Offer 1 value",
-   "default": "4th FREE"
+   "default": "Price of 3"
   },
   {
    "type": "text",
    "id": "r2_l",
-   "label": "Offer 2",
-   "default": "Any 2 hoodies / sweatshirts"
+   "label": "Offer 2 (Egypt visitors only)",
+   "default": "Delivery all over Egypt"
   },
   {
    "type": "text",
    "id": "r2_v",
    "label": "Offer 2 value",
-   "default": "FREE tee"
+   "default": "FREE"
   },
   {
    "type": "text",
    "id": "r3_l",
    "label": "Offer 3 (Egypt visitors only)",
-   "default": "Delivery all over Egypt"
+   "default": "Cash on delivery"
   },
   {
    "type": "text",
    "id": "r3_v",
    "label": "Offer 3 value",
-   "default": "FREE"
-  },
-  {
-   "type": "text",
-   "id": "r4_l",
-   "label": "Offer 4 (Egypt visitors only)",
-   "default": "Cash on delivery"
-  },
-  {
-   "type": "text",
-   "id": "r4_v",
-   "label": "Offer 4 value",
    "default": "Yes"
   },
   {
    "type": "text",
    "id": "note",
    "label": "Ticket note",
-   "default": "Applied automatically at checkout."
+   "default": "Mix any designs. Until 31 Dec. Applied automatically at checkout."
   },
   {
    "type": "text",

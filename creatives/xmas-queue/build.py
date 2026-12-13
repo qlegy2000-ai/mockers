@@ -5,12 +5,12 @@ rd = lambda f: open(os.path.join(D, f)).read()
 CSS, JS, MK = rd('queue.css'), rd('queue.js'), rd('markup.html')
 P = json.load(open(os.path.join(D, 'people.json')))
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">'
-TXT = dict(KICKER='Now serving &middot; Gift season &middot; until 31 Dec',
+TXT = dict(KICKER='Now serving &middot; 4 for the price of 3 &middot; until 31 Dec',
            TITLE="Unsolicited opinions. Now in <em>fleece</em>.",
            BLURB="Say less. Wear it.",
-           TK_LABEL='Gift ticket', NOTE='Applied automatically at checkout.',
+           TK_LABEL='Gift ticket', NOTE='Mix any designs. Until 31 Dec. Applied automatically at checkout.',
            CTA='Shop the gifts', INTERVAL='4500')
-ROWS = [('Buy 3 hoodies / sweatshirts', '4th FREE', 0), ('Any 2 hoodies / sweatshirts', 'FREE tee', 0),
+ROWS = [('4 hoodies / sweatshirts', 'Price of 3', 0),
         ('Delivery all over Egypt', 'FREE', 1), ('Cash on delivery', 'Yes', 1)]
 row = lambda l, v, i: f'<div class="mkq__row"><span class="mkq__mono" style="color:#6b6a66">{i:02d}</span><b>{l}</b><span class="d"></span><span class="v">{v}</span></div>'
 
@@ -57,13 +57,13 @@ liq = liq.replace('{{INTERVAL}}', '{{ section.settings.interval | times: 1000 }}
 schema = {
  "name": "Mockers gift line", "tag": "div", "class": "mk-xmas-queue",
  "settings": [
-  {"type": "text", "id": "kicker", "label": "Small top line", "default": "Now serving · Gift season · until 31 Dec"},
+  {"type": "text", "id": "kicker", "label": "Small top line", "default": "Now serving · 4 for the price of 3 · until 31 Dec"},
   {"type": "text", "id": "title", "label": "Heading (use <em> for the yellow word)", "default": "Unsolicited opinions. Now in <em>fleece</em>."},
   {"type": "text", "id": "blurb", "label": "Sub-text", "default": "Say less. Wear it."},
   {"type": "text", "id": "tk_label", "label": "Ticket label", "default": "Gift ticket"},
  ] + sum([[{"type": "text", "id": f"r{i}_l", "label": f"Offer {i}" + (" (Egypt visitors only)" if eg else ""), "default": l},
            {"type": "text", "id": f"r{i}_v", "label": f"Offer {i} value", "default": v}] for i, (l, v, eg) in enumerate(ROWS, 1)], []) + [
-  {"type": "text", "id": "note", "label": "Ticket note", "default": "Applied automatically at checkout."},
+  {"type": "text", "id": "note", "label": "Ticket note", "default": "Mix any designs. Until 31 Dec. Applied automatically at checkout."},
   {"type": "text", "id": "cta", "label": "Ticket button", "default": "Shop the gifts"},
   {"type": "url", "id": "cta_link", "label": "Ticket button link"},
   {"type": "range", "id": "interval", "label": "Seconds per person", "min": 3, "max": 8, "step": 0.5, "unit": "s", "default": 4.5},
