@@ -56,12 +56,15 @@ def tote_canvas():
     rows = np.nonzero(m[top + 200])[0]; l, r = int(rows.min()), int(rows.max())
     return cv, (l, top, r, bot)
 
-def compose(cv, box, art, out):
+SCALE = {'humans': 1.30, 'hang-on': 1.10, 'natural-stupidity': 1.25}  # owner 13 Dec
+
+def compose(cv, box, art, out, k=1.0):
     l, top, r, bot = box; BW, BH = r - l, bot - top
     asp = art.height / art.width
     w = min(0.50, (0.10 / asp) ** 0.5, 0.42 / asp) * BW
+    w *= k
     a = art.resize((int(w), int(w * asp)), Image.LANCZOS)
-    cx, cy = (l + r) / 2, top + 0.44 * BH
+    cx, cy = (l + r) / 2, top + 0.50 * BH  # owner 13 Dec: 0.44 read as too high
     res = place(cv.copy(), a, int(cx - a.width / 2), int(cy - a.height / 2))
     res = res.convert('RGB') if hasattr(res, 'convert') else Image.fromarray(np.asarray(res)[..., :3])
     res.save(out, quality=92)
@@ -79,5 +82,5 @@ if __name__ == '__main__':
     if sys.argv[1:]: designs = [d for d in designs if d in sys.argv[1:]]
     cv, box = pro_canvas(); print('body box', box)
     for d in designs:
-        try: compose(cv, box, art_for(d), f'{OUT}/{d}.jpg'); print('ok', d)
+        try: compose(cv, box, art_for(d), f'{OUT}/{d}.jpg', SCALE.get(d, 1.0)); print('ok', d)
         except Exception as e: print('FAIL', d, e)
