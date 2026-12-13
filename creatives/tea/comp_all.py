@@ -8,7 +8,7 @@ NC=json.load(open('/home/user/mockers/catalog-build/hoodie_sweat_neck_centres.js
 R=0.26; T={'hd':0.15,'sw':0.24}
 GA={'sw':(445,517,752),'hd':(450,518,765)}
 GC={'hd':(230/0.36,520),'sw':(490/0.36,1100)}
-PLAN=[('hd','Black','A','black'),('hd','Purple','A','purple'),('hd','Offwhite','C',None),('hd','IronGrey','C',None),('hd','AegeanBlue','C',None),
+PLAN=[('hd','Black','A','black'),('hd','Purple','A','plum'),('hd','Offwhite','C',None),('hd','IronGrey','C',None),('hd','AegeanBlue','C',None),
       ('sw','DarkBlue','A','darkblue'),('sw','Offwhite','C',None),('sw','Black','C',None),('sw','DarkGreen','C',None),('sw','BeetrootPurple','C',None)]
 os.makedirs('out',exist_ok=True)
 import numpy as np
