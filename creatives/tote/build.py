@@ -66,10 +66,18 @@ def compose(cv, box, art, out):
     res = res.convert('RGB') if hasattr(res, 'convert') else Image.fromarray(np.asarray(res)[..., :3])
     res.save(out, quality=92)
 
+def pro_canvas():
+    """Studio photo generated in Canva from the owner's tote (MAHdmz81NIM, scratch DAHdHqihUWc page 81)."""
+    cv = Image.open('/home/user/mockers/creatives/tote/blank_studio.png').convert('RGB')
+    m = np.array(cv.convert('L')) < 70
+    w = m.sum(1); top = int(np.argmax(w > 0.5 * w.max())); bot = int(np.nonzero(w > 0.5 * w.max())[0].max())
+    rows = np.nonzero(m[top + 300])[0]
+    return cv, (int(rows.min()), top, int(rows.max()), bot)
+
 if __name__ == '__main__':
     designs = json.load(open('tote/designs.json'))
     if sys.argv[1:]: designs = [d for d in designs if d in sys.argv[1:]]
-    cv, box = tote_canvas(); print('body box', box)
+    cv, box = pro_canvas(); print('body box', box)
     for d in designs:
         try: compose(cv, box, art_for(d), f'{OUT}/{d}.jpg'); print('ok', d)
         except Exception as e: print('FAIL', d, e)
