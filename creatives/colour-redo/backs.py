@@ -10,14 +10,21 @@ from tee_art import art
 B='s26/mbf_blanks/'; OUT='/home/user/mockers/creatives/colour-redo/new/'
 G={'HV':(355,445,478,'oversized-heavy-premium-tshirt'),'LS':(418,430,478,'oversized-light-soft-tshirt'),'SW':(372,445,477,'sweatshirt')}
 P={('HV','White'):31,('HV','Beetroot Purple'):34,('LS','White'):37,('LS','Aegean Blue'):39,('SW','Offwhite'):40}
+TOPF={('stoned','SW'):0.15}   # owner 17 Dec: STONED sweatshirt higher (was 0.30)
 SIZE={'sorry-princess':(0.50,0.78),'stoned':(0.58,0.60)}   # (width frac, max height frac) of torso
 JOBS=[('sorry-princess','HV','Beetroot Purple'),('sorry-princess','LS','Aegean Blue'),('stoned','HV','White'),('stoned','LS','White'),('stoned','SW','Offwhite')]
 done=[]
+ONLY=sys.argv[1:]
 for d,l,col in JOBS:
+    if ONLY and f'{d}:{l}' not in ONLY: continue
     collar,tor,cx,suf=G[l]; light=col in ('White','Offwhite','Pink')
     f=art(d,light); a=Image.open(f).convert('RGBA'); a=a.crop(a.split()[-1].point(lambda v:255 if v>20 else 0).getbbox())
     wf,hf=SIZE[d]; W=round(min(wf*tor, hf*tor*a.width/a.height)); H=round(W*a.height/a.width)
     base=Image.open(f'{B}p{P[(l,col)]}.png').convert('RGB')
-    im=place(base,a.resize((W,H),Image.LANCZOS),cx-W//2,round(collar+0.30*tor),tone=0.97,mute=0.04,shade=1.15,weave=0.35,soften=0.3,displace=0.8)
+    im=place(base,a.resize((W,H),Image.LANCZOS),cx-W//2,round(collar+TOPF.get((d,l),0.30)*tor),tone=0.97,mute=0.04,shade=1.15,weave=0.35,soften=0.3,displace=0.8)
     fn=f"{d}-{suf}__{col.replace(' ','')}.jpg"; im.save(OUT+fn,quality=93); done.append([d,l,col,fn,f]); print(fn,W,H,base.size)
-json.dump(done,open('/home/user/mockers/creatives/colour-redo/backs_jobs.json','w'))
+J='/home/user/mockers/creatives/colour-redo/backs_jobs.json'
+import os
+old=json.load(open(J)) if os.path.exists(J) else []
+keep=[o for o in old if o[3] not in {x[3] for x in done}]
+json.dump(keep+done,open(J,'w'))
