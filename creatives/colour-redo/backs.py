@@ -9,10 +9,10 @@ from print_realism import place
 from tee_art import art
 B='s26/mbf_blanks/'; OUT='/home/user/mockers/creatives/colour-redo/new/'
 G={'HV':(355,445,478,'oversized-heavy-premium-tshirt'),'LS':(418,430,478,'oversized-light-soft-tshirt'),'SW':(372,445,477,'sweatshirt'),'RF':(389,430,512,'regular-fit-t-shirt')}   # RF = Canva back-view man (MAHd__LzqNU black), scratch rfback/<Colour>.png 1024x1536
-P={('HV','White'):31,('HV','Beetroot Purple'):34,('LS','White'):37,('LS','Aegean Blue'):39,('SW','Offwhite'):40}
+P={('HV','White'):31,('HV','Beetroot Purple'):34,('LS','White'):37,('LS','Aegean Blue'):39,('SW','Offwhite'):40,('LS','Pink'):44}
 TOPF={('stoned','SW'):0.225}   # owner 17 Dec: STONED sweatshirt between 0.30 and 0.15
-SIZE={'sorry-princess':(0.50,0.78),'stoned':(0.58,0.60)}   # (width frac, max height frac) of torso
-JOBS=[('sorry-princess','HV','Beetroot Purple'),('sorry-princess','RF','Black'),('sorry-princess','RF','White'),('sorry-princess','RF','Burgundy'),('sorry-princess','RF','Aegean Blue'),('stoned','RF','White'),('sorry-princess','LS','Aegean Blue'),('stoned','HV','White'),('stoned','LS','White'),('stoned','SW','Offwhite')]
+SIZE={'sorry-princess':(0.50,0.78),'stoned':(0.58,0.60),'led-zep':(0.55,0.62)}   # (width frac, max height frac) of torso
+JOBS=[('sorry-princess','HV','Beetroot Purple'),('sorry-princess','RF','Black'),('sorry-princess','RF','White'),('sorry-princess','RF','Burgundy'),('sorry-princess','RF','Aegean Blue'),('stoned','RF','White'),('sorry-princess','LS','Aegean Blue'),('stoned','HV','White'),('stoned','LS','White'),('stoned','SW','Offwhite'),('led-zep','HV','White'),('led-zep','LS','White'),('led-zep','LS','Pink'),('led-zep','SW','Offwhite')]   # LED ZEP = back print (owner 17 Dec)
 done=[]
 ONLY=sys.argv[1:]
 for d,l,col in JOBS:
