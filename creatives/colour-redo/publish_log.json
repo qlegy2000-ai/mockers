@@ -668,5 +668,197 @@
   ],
   "put_on_sale": false,
   "pos": 1
+ },
+ {
+  "handle": "c-o-d-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617584730281",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192839065769"
+  ],
+  "put_on_sale": false,
+  "pos": 4
+ },
+ {
+  "handle": "illegal-hoodie",
+  "colour": "Iron Grey",
+  "new": "gid://shopify/MediaImage/46617584763049",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192896442537"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "comma-sutra-sweatshirt",
+  "colour": "Beetroot Purple",
+  "new": "gid://shopify/MediaImage/46617584795817",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192847454377"
+  ],
+  "put_on_sale": false,
+  "pos": 4
+ },
+ {
+  "handle": "lies-oversized-light-soft-tshirt",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617584894121",
+  "old_detached": [],
+  "put_on_sale": true,
+  "pos": 4
+ },
+ {
+  "handle": "lies-oversized-heavy-premium-tshirt",
+  "colour": "Beetroot Purple",
+  "new": "gid://shopify/MediaImage/46617585123497",
+  "old_detached": [],
+  "put_on_sale": true,
+  "pos": 4
+ },
+ {
+  "handle": "lies-regular-fit-t-shirt",
+  "colour": "Black",
+  "new": "gid://shopify/MediaImage/46617585254569",
+  "old_detached": [],
+  "put_on_sale": true,
+  "pos": 2
+ },
+ {
+  "handle": "lies-regular-fit-t-shirt",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617585287337",
+  "old_detached": [],
+  "put_on_sale": true,
+  "pos": 3
+ },
+ {
+  "handle": "c-o-d-oversized-heavy-premium-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617585320105",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482536956073"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "c-o-d-oversized-heavy-premium-tshirt",
+  "colour": "Black",
+  "new": "gid://shopify/MediaImage/46617585352873",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482538037417"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "c-o-d-oversized-heavy-premium-tshirt",
+  "colour": "Burgundy",
+  "new": "gid://shopify/MediaImage/46617585385641",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482540593321"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "c-o-d-oversized-heavy-premium-tshirt",
+  "colour": "Beetroot Purple",
+  "new": "gid://shopify/MediaImage/46617585418409",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482541838505"
+  ],
+  "put_on_sale": false,
+  "pos": 4
+ },
+ {
+  "handle": "c-o-d-oversized-light-soft-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617585451177",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482782060713"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "c-o-d-oversized-light-soft-tshirt",
+  "colour": "Black",
+  "new": "gid://shopify/MediaImage/46617585483945",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482783994025"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "c-o-d-oversized-light-soft-tshirt",
+  "colour": "Burgundy",
+  "new": "gid://shopify/MediaImage/46617585516713",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482785796265"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "c-o-d-oversized-light-soft-tshirt",
+  "colour": "Pink",
+  "new": "gid://shopify/MediaImage/46617585549481",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482787532969"
+  ],
+  "put_on_sale": false,
+  "pos": 4
+ },
+ {
+  "handle": "c-o-d-oversized-light-soft-tshirt",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617585582249",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482789630121"
+  ],
+  "put_on_sale": false,
+  "pos": 5
+ },
+ {
+  "handle": "c-o-d-regular-fit-t-shirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617585615017",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482389270697"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "c-o-d-regular-fit-t-shirt",
+  "colour": "Black",
+  "new": "gid://shopify/MediaImage/46617585844393",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482389893289"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "c-o-d-regular-fit-t-shirt",
+  "colour": "Burgundy",
+  "new": "gid://shopify/MediaImage/46617585877161",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482391957673"
+  ],
+  "put_on_sale": false,
+  "pos": 4
+ },
+ {
+  "handle": "c-o-d-regular-fit-t-shirt",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617585909929",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482391105705"
+  ],
+  "put_on_sale": false,
+  "pos": 3
  }
 ]
