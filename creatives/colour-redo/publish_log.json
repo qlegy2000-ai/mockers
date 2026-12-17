@@ -8,5 +8,665 @@
   ],
   "put_on_sale": false,
   "pos": 4
+ },
+ {
+  "handle": "capitalism-oversized-heavy-premium-tshirt",
+  "colour": "Beetroot Purple",
+  "new": "gid://shopify/MediaImage/46617552486569",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192840540329"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "comma-sutra-oversized-heavy-premium-tshirt",
+  "colour": "Beetroot Purple",
+  "new": "gid://shopify/MediaImage/46617552519337",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192845357225"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "need-weed-oversized-heavy-premium-tshirt",
+  "colour": "Beetroot Purple",
+  "new": "gid://shopify/MediaImage/46617552552105",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192935829673"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "wish-you-were-beer-oversized-heavy-premium-tshirt",
+  "colour": "Beetroot Purple",
+  "new": "gid://shopify/MediaImage/46617552584873",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192976494761"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "word-filter-oversized-heavy-premium-tshirt",
+  "colour": "Beetroot Purple",
+  "new": "gid://shopify/MediaImage/46617552617641",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192979116201"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "trust-the-process-oversized-heavy-premium-tshirt",
+  "colour": "Beetroot Purple",
+  "new": "gid://shopify/MediaImage/46617552650409",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192971153577"
+  ],
+  "put_on_sale": false,
+  "pos": 4
+ },
+ {
+  "handle": "andy-the-office-oversized-heavy-premium-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617552683177",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192828678313"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "andy-the-office-oversized-light-soft-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617552879785",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192829038761"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "divers-evolution-oversized-heavy-premium-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617552912553",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192862363817"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "divers-evolution-oversized-light-soft-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617552945321",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192863609001"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "eww-earth-oversized-heavy-premium-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617552978089",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192868327593"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "eww-earth-oversized-light-soft-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617553010857",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192869507241"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "hope-oversized-heavy-premium-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617553633449",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192885563561"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "hope-oversized-light-soft-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617553666217",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192886153385"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "im-not-judgemantal-oversized-heavy-premium-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617553731753",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192898637993"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "im-not-judgemantal-oversized-light-soft-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617553797289",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192899096745"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "kill-bic-oversized-heavy-premium-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617553830057",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192908566697"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "kill-bic-oversized-light-soft-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617553895593",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192909287593"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "mixed-up-oversized-heavy-premium-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617553928361",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192916791465"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "mixed-up-oversized-light-soft-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617553961129",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192917774505"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "mommy-issues-oversized-heavy-premium-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617554452649",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192922263721"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "mommy-issues-oversized-light-soft-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617555173545",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192923246761"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "italien-oversized-heavy-premium-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617563005097",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192902832297"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "italien-oversized-light-soft-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617563791529",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192903782569"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "reality-called-oversized-heavy-premium-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617564938409",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192946544809"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "reality-called-oversized-light-soft-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617565528233",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192946774185"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "rock-paper-liquor-oversized-heavy-premium-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617569067177",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192947003561"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "rock-paper-liquor-oversized-light-soft-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617569525929",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192947495081"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "stranger-shit-oversized-heavy-premium-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617570279593",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192958767273"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "stranger-shit-oversized-light-soft-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617570705577",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192959586473"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "uncle-wes-oversized-heavy-premium-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617571197097",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192973381801"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "uncle-wes-oversized-light-soft-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617571655849",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192973611177"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "wish-you-were-beer-oversized-heavy-premium-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617572114601",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192976396457"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "wish-you-were-beer-oversized-light-soft-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617572442281",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192977215657"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "must-be-ai-regular-fit-t-shirt",
+  "colour": "Burgundy",
+  "new": "gid://shopify/MediaImage/46617573064873",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192927539369"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "comma-sutra-oversized-light-soft-tshirt",
+  "colour": "Pink",
+  "new": "gid://shopify/MediaImage/46617573884073",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192846504105"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "fail-oversized-light-soft-tshirt",
+  "colour": "Pink",
+  "new": "gid://shopify/MediaImage/46617574604969",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192872095913"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "grumpy-owl-oversized-light-soft-tshirt",
+  "colour": "Pink",
+  "new": "gid://shopify/MediaImage/46617574932649",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192880615593"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "andy-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617575358633",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192826613929"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "anti-stalking-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617575981225",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192829628585"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "anxiety-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617576964265",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192832381097"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "breaking-sad-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617577488553",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192835395753"
+  ],
+  "put_on_sale": false,
+  "pos": 4
+ },
+ {
+  "handle": "capitalism-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617578504361",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192839917737"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "comma-sutra-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617579290793",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192844439721"
+  ],
+  "put_on_sale": false,
+  "pos": 4
+ },
+ {
+  "handle": "crocs-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617579815081",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192847716521"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "dear-music-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617580339369",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192849649833"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "devil-inside-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617581125801",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192852500649"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "disappointed-but-not-surprised-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617582010537",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192858693801"
+  ],
+  "put_on_sale": false,
+  "pos": 4
+ },
+ {
+  "handle": "divers-evolution-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617582076073",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192861610153"
+  ],
+  "put_on_sale": false,
+  "pos": 4
+ },
+ {
+  "handle": "eww-earth-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617582141609",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192867180713"
+  ],
+  "put_on_sale": false,
+  "pos": 4
+ },
+ {
+  "handle": "get-a-helmet-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617583845545",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192879567017"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "humans-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617583911081",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192887103657"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "if-only-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617583976617",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192895197353"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "illegal-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617584009385",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192896475305"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "im-not-judgemantal-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617584042153",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192898441385"
+  ],
+  "put_on_sale": false,
+  "pos": 4
+ },
+ {
+  "handle": "into-resting-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617584107689",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192900079785"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "italien-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617584140457",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192902406313"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "kill-bic-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617584205993",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192908009641"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "lies-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617584238761",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192911286441"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "mixed-up-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617584271529",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192916136105"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "moana-chicken-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617584337065",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192919380137"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "mommy-issues-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617584369833",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192921608361"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "my-therapist-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617584402601",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192927768745"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "national-psychotic-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617584435369",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192930324649"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "need-weed-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617584631977",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192935501993"
+  ],
+  "put_on_sale": false,
+  "pos": 4
+ },
+ {
+  "handle": "the-nicest-asshole-hoodie",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46617584664745",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192963911849"
+  ],
+  "put_on_sale": false,
+  "pos": 1
  }
 ]
