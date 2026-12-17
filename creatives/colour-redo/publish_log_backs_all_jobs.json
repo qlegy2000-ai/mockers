@@ -1,0 +1,112 @@
+[
+ {
+  "handle": "sorry-princess-oversized-heavy-premium-tshirt",
+  "colour": "Beetroot Purple",
+  "new": "gid://shopify/MediaImage/46618103906473",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482517393577"
+  ],
+  "put_on_sale": false,
+  "pos": 4
+ },
+ {
+  "handle": "sorry-princess-oversized-light-soft-tshirt",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46618103939241",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482748342441"
+  ],
+  "put_on_sale": false,
+  "pos": 4
+ },
+ {
+  "handle": "stoned-oversized-heavy-premium-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46618103972009",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482590367913"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "stoned-oversized-light-soft-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46618104037545",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482750570665"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "stoned-sweatshirt",
+  "colour": "Offwhite",
+  "new": "gid://shopify/MediaImage/46618104070313",
+  "old_detached": [
+   "gid://shopify/MediaImage/46495973081257"
+  ],
+  "put_on_sale": false,
+  "pos": 5
+ },
+ {
+  "handle": "sorry-princess-regular-fit-t-shirt",
+  "colour": "Black",
+  "new": "gid://shopify/MediaImage/46618104135849",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482428592297"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "sorry-princess-regular-fit-t-shirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46618104266921",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482427609257"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "stoned-regular-fit-t-shirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46618104299689",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482358141097"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "sorry-princess-regular-fit-t-shirt",
+  "colour": "Burgundy",
+  "new": "gid://shopify/MediaImage/46618104332457",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482430689449"
+  ],
+  "put_on_sale": false,
+  "pos": 4
+ },
+ {
+  "handle": "sorry-princess-regular-fit-t-shirt",
+  "colour": "Aegean Blue",
+  "new": "gid://shopify/MediaImage/46618104463529",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482429608105"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "stoned-hoodie",
+  "colour": "Offwhite",
+  "new": "gid://shopify/MediaImage/46618104496297",
+  "old_detached": [
+   "gid://shopify/MediaImage/46496023969961"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ }
+]
