@@ -1,0 +1,55 @@
+<title>Product image audit</title>
+<meta name="claude:search" content="A review page of every hoodie, sweatshirt and t-shirt product photo on the Mockers store, grouped by what needs fixing: hollow letters, colours on sale without a photo, photos in the wrong garment colour, cluttered galleries, wrong print size and weak contrast. Each problem shows the product photo as a thumbnail with a caption and the proposed fix. Also called a catalogue QA report or image audit.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111111);--ink:light-dark(#111111,#f2f2f2);--y:#FBCD06;--mut:light-dark(#555,#aaa);--line:light-dark(#e6e6e6,#2a2a2a);--card:light-dark(#f6f6f6,#1b1b1b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+h1,h2,h3{font-family:Fredoka,Inter,sans-serif;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(32px,6vw,50px);font-weight:700}
+h2{font-size:clamp(24px,3.4vw,32px);font-weight:600}
+h3{font-size:18px;font-weight:600;margin-top:1.4em}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));border-bottom:1px solid var(--line)}
+.in{max-width:1240px;margin:0 auto}
+.hero{background:var(--y);color:#111;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 3rem);border:0}
+.hero p{max-width:62ch;font-size:17px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:22px}
+.figs div{background:#111;color:#fff;padding:14px 16px;border-radius:12px}
+.figs b{display:block;font:700 34px/1 Fredoka,sans-serif;color:var(--y)}
+.figs span{font-size:14px}
+.scroll{display:flex;gap:8px;overflow-x:auto;margin-top:22px;padding-bottom:4px}
+.scroll a{flex:none;background:#111;color:#fff;text-decoration:none;padding:10px 14px;border-radius:999px;font-size:14px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px;margin:12px 0}
+figure{margin:0;background:var(--card);border-radius:10px;padding:6px}
+figure img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;display:block}
+figcaption{font-size:13px;line-height:1.3;margin-top:5px;color:var(--mut)}
+.none{aspect-ratio:3/4;border:2px dashed #e8251a;color:#e8251a;display:grid;place-items:center;font-size:13px;border-radius:6px}
+.fix{background:var(--card);border-left:5px solid var(--y);padding:12px 16px;border-radius:6px;max-width:80ch}
+.note{color:var(--mut);font-size:14px}
+p{max-width:80ch}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600}
+code{font-size:13px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<section class="band hero"><div class="in">
+<h1>The LIES tee isn't the only problem: most product pages show photos you don't sell</h1>
+<p>I checked every photo on all 416 hoodie, sweatshirt and t-shirt products (4,634 photos, 17 Dec). Nothing on the store has been changed. Every fix below waits for your OK, and every photo I remove is backed up first.</p>
+<div class="figs">
+<div><b>9</b><span>LIES tee photos with hollow letters</span></div>
+<div><b>{{NOIMG}}</b><span>colours on sale with no photo (most break your ink rules)</span></div>
+<div><b>70</b><span>colour photos showing the wrong garment colour</span></div>
+<div><b>{{EXTRA}}</b><span>extra gallery photos: other garments, unsold colours, duplicates</span></div>
+</div>
+<nav class="scroll">{{NAV}}</nav>
+</div></section>
+{{BODY}}
+<section class="band"><div class="in">
+<h2>Suggested order</h2>
+<p><b>Today, one script each, all reversible:</b> (1) remove the 9 LIES photos; (2) take section 2 off sale; (3) clean the galleries (section 4) once you confirm which of your own photos stay.</p>
+<p><b>Next, in batches you check first:</b> redo the wrong-colour, wrong-size and odd photos (sections 3 and 5), best-sellers and items in ads first.</p>
+</div></section>
