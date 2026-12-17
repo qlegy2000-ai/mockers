@@ -8,19 +8,19 @@ from PIL import Image
 from print_realism import place
 from tee_art import art
 B='s26/mbf_blanks/'; OUT='/home/user/mockers/creatives/colour-redo/new/'
-G={'HV':(355,445,478,'oversized-heavy-premium-tshirt'),'LS':(418,430,478,'oversized-light-soft-tshirt'),'SW':(372,445,477,'sweatshirt')}
+G={'HV':(355,445,478,'oversized-heavy-premium-tshirt'),'LS':(418,430,478,'oversized-light-soft-tshirt'),'SW':(372,445,477,'sweatshirt'),'RF':(389,430,512,'regular-fit-t-shirt')}   # RF = Canva back-view man (MAHd__LzqNU black), scratch rfback/<Colour>.png 1024x1536
 P={('HV','White'):31,('HV','Beetroot Purple'):34,('LS','White'):37,('LS','Aegean Blue'):39,('SW','Offwhite'):40}
 TOPF={('stoned','SW'):0.225}   # owner 17 Dec: STONED sweatshirt between 0.30 and 0.15
 SIZE={'sorry-princess':(0.50,0.78),'stoned':(0.58,0.60)}   # (width frac, max height frac) of torso
-JOBS=[('sorry-princess','HV','Beetroot Purple'),('sorry-princess','LS','Aegean Blue'),('stoned','HV','White'),('stoned','LS','White'),('stoned','SW','Offwhite')]
+JOBS=[('sorry-princess','HV','Beetroot Purple'),('sorry-princess','RF','Black'),('sorry-princess','RF','White'),('sorry-princess','RF','Burgundy'),('sorry-princess','RF','Aegean Blue'),('stoned','RF','White'),('sorry-princess','LS','Aegean Blue'),('stoned','HV','White'),('stoned','LS','White'),('stoned','SW','Offwhite')]
 done=[]
 ONLY=sys.argv[1:]
 for d,l,col in JOBS:
-    if ONLY and f'{d}:{l}' not in ONLY: continue
+    if ONLY and f'{d}:{l}' not in ONLY and f'{d}:{l}:{col}' not in ONLY: continue
     collar,tor,cx,suf=G[l]; light=col in ('White','Offwhite','Pink')
     f=art(d,light); a=Image.open(f).convert('RGBA'); a=a.crop(a.split()[-1].point(lambda v:255 if v>20 else 0).getbbox())
     wf,hf=SIZE[d]; W=round(min(wf*tor, hf*tor*a.width/a.height)); H=round(W*a.height/a.width)
-    base=Image.open(f'{B}p{P[(l,col)]}.png').convert('RGB')
+    base=Image.open(f"rfback/{col.replace(' ','')}.png" if l=='RF' else f'{B}p{P[(l,col)]}.png').convert('RGB')
     im=place(base,a.resize((W,H),Image.LANCZOS),cx-W//2,round(collar+TOPF.get((d,l),0.30)*tor),tone=0.97,mute=0.04,shade=1.15,weave=0.35,soften=0.3,displace=0.8)
     fn=f"{d}-{suf}__{col.replace(' ','')}.jpg"; im.save(OUT+fn,quality=93); done.append([d,l,col,fn,f]); print(fn,W,H,base.size)
 J='/home/user/mockers/creatives/colour-redo/backs_jobs.json'
