@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 .env
+creatives/audit-dec17/th/
+creatives/audit-dec17/sheets/
+creatives/audit-dec17/parts/
