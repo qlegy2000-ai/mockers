@@ -1,0 +1,42 @@
+[
+ {
+  "handle": "led-zep-oversized-heavy-premium-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46618143457449",
+  "old_detached": [
+   "gid://shopify/MediaImage/46617629819049"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "led-zep-oversized-light-soft-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46618143555753",
+  "old_detached": [
+   "gid://shopify/MediaImage/46617631162537"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "led-zep-oversized-light-soft-tshirt",
+  "colour": "Pink",
+  "new": "gid://shopify/MediaImage/46618143752361",
+  "old_detached": [
+   "gid://shopify/MediaImage/46482666586281"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "led-zep-sweatshirt",
+  "colour": "Offwhite",
+  "new": "gid://shopify/MediaImage/46618144866473",
+  "old_detached": [
+   "gid://shopify/MediaImage/46495858163881"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ }
+]
