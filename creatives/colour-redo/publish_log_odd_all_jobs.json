@@ -1,0 +1,222 @@
+[
+ {
+  "handle": "devil-inside-oversized-heavy-premium-tshirt",
+  "colour": "Black",
+  "new": "gid://shopify/MediaImage/46617622184105",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192853516457"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "devil-inside-oversized-heavy-premium-tshirt",
+  "colour": "Burgundy",
+  "new": "gid://shopify/MediaImage/46617622872233",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192853581993"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "devil-inside-oversized-heavy-premium-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617623396521",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192853483689"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "devil-inside-oversized-light-soft-tshirt",
+  "colour": "Black",
+  "new": "gid://shopify/MediaImage/46617624248489",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192854827177"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "devil-inside-oversized-light-soft-tshirt",
+  "colour": "Burgundy",
+  "new": "gid://shopify/MediaImage/46617625952425",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192854892713"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "devil-inside-oversized-light-soft-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617627197609",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192854794409"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "devil-inside-oversized-light-soft-tshirt",
+  "colour": "Pink",
+  "new": "gid://shopify/MediaImage/46617628639401",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192854859945"
+  ],
+  "put_on_sale": false,
+  "pos": 4
+ },
+ {
+  "handle": "led-zep-oversized-heavy-premium-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617629819049",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192910368937"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "led-zep-oversized-light-soft-tshirt",
+  "colour": "White",
+  "new": "gid://shopify/MediaImage/46617631162537",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192910696617"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ },
+ {
+  "handle": "humans-oversized-heavy-premium-tshirt",
+  "colour": "Burgundy",
+  "new": "gid://shopify/MediaImage/46617632374953",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192887726249"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "humans-oversized-light-soft-tshirt",
+  "colour": "Burgundy",
+  "new": "gid://shopify/MediaImage/46617633587369",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192888709289"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "lies-oversized-heavy-premium-tshirt",
+  "colour": "Burgundy",
+  "new": "gid://shopify/MediaImage/46617634865321",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192911974569"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "lies-oversized-light-soft-tshirt",
+  "colour": "Burgundy",
+  "new": "gid://shopify/MediaImage/46617635717289",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192913023145"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "national-psychotic-oversized-heavy-premium-tshirt",
+  "colour": "Burgundy",
+  "new": "gid://shopify/MediaImage/46617636503721",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192930914473"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "national-psychotic-oversized-light-soft-tshirt",
+  "colour": "Burgundy",
+  "new": "gid://shopify/MediaImage/46617637322921",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192931602601"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "paranoid-oversized-heavy-premium-tshirt",
+  "colour": "Burgundy",
+  "new": "gid://shopify/MediaImage/46617638142121",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192940974249"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "paranoid-oversized-light-soft-tshirt",
+  "colour": "Burgundy",
+  "new": "gid://shopify/MediaImage/46617638895785",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192941596841"
+  ],
+  "put_on_sale": false,
+  "pos": 2
+ },
+ {
+  "handle": "reality-called-oversized-heavy-premium-tshirt",
+  "colour": "Burgundy",
+  "new": "gid://shopify/MediaImage/46617639551145",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192946610345"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "reality-called-oversized-light-soft-tshirt",
+  "colour": "Burgundy",
+  "new": "gid://shopify/MediaImage/46617640599721",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192946839721"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "stranger-shit-oversized-heavy-premium-tshirt",
+  "colour": "Burgundy",
+  "new": "gid://shopify/MediaImage/46617641287849",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192958832809"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "stranger-shit-oversized-light-soft-tshirt",
+  "colour": "Burgundy",
+  "new": "gid://shopify/MediaImage/46617642303657",
+  "old_detached": [
+   "gid://shopify/MediaImage/46192959652009"
+  ],
+  "put_on_sale": false,
+  "pos": 3
+ },
+ {
+  "handle": "led-zep-hoodie",
+  "colour": "Offwhite",
+  "new": "gid://shopify/MediaImage/46617649447081",
+  "old_detached": [
+   "gid://shopify/MediaImage/46495858065577"
+  ],
+  "put_on_sale": false,
+  "pos": 1
+ }
+]
