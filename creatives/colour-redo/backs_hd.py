@@ -5,10 +5,10 @@ from PIL import Image
 from print_realism import place
 from tee_art import art
 OUT='/home/user/mockers/creatives/colour-redo/new/'
-TOR,CX,TOP=470,510,640
+TOR,CX,TOP=470,510,598   # owner 17 Dec: STONED hoodie higher (was 640); hood tip at y 585, print cannot go on the hood
 SIZE={'sorry-princess':(0.50,0.78),'stoned':(0.58,0.60)}
 cols=sys.argv[1:] or ['Black','Offwhite']
-JOBS=[('sorry-princess',c) for c in cols]+([('stoned','Offwhite')] if 'Offwhite' in cols else [])
+JOBS=[('stoned',c) for c in cols]   # SORRY PRINCESS not sold on hoodies (owner 17 Dec)
 done=[]
 for d,col in JOBS:
     light=col=='Offwhite'; f=art(d,light); a=Image.open(f).convert('RGBA'); a=a.crop(a.split()[-1].point(lambda v:255 if v>20 else 0).getbbox())
