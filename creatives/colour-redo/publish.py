@@ -16,7 +16,8 @@ def gql(q, v=None):
             time.sleep(4 * (i + 1))
     return _gql(q, v)
 D = os.path.dirname(os.path.abspath(__file__)); RUN = '--run' in sys.argv
-J = json.load(open(f'{D}/tees_jobs.json')) + json.load(open(f'{D}/hd_jobs.json')) + json.load(open(f'{D}/lies_jobs.json'))
+J0 = json.load(open(f'{D}/tees_jobs.json')) + json.load(open(f'{D}/hd_jobs.json')) + json.load(open(f'{D}/lies_jobs.json')) + json.load(open(f'{D}/cod_jobs.json'))
+J = list({j[3]: j for j in J0}.values())   # one job per file (DIVERS White is in tees + cod)
 Q = """query($h:String!){ productByHandle(handle:$h){ id title media(first:60){ nodes{ id } }
   variants(first:100){ nodes{ id selectedOptions{name value} inventoryPolicy availableForSale media(first:3){ nodes{ id } } inventoryItem{ id tracked } } } } }"""
 log = []
