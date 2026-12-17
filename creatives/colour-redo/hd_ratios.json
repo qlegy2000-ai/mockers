@@ -1,0 +1,275 @@
+{
+"andy|HD|Aegean Blue": {
+"w": null,
+"top": null,
+"n": 0,
+"all": []
+},
+"anti-stalking|HD|Aegean Blue": {
+"w": 0.376,
+"top": 0.174,
+"n": 1,
+"all": [
+[
+"Purple",
+0.376,
+0.174
+]
+]
+},
+"anxiety|HD|Aegean Blue": {
+"w": null,
+"top": null,
+"n": 0,
+"all": []
+},
+"breaking-sad|HD|Aegean Blue": {
+"w": null,
+"top": null,
+"n": 0,
+"all": []
+},
+"capitalism|HD|Aegean Blue": {
+"w": null,
+"top": null,
+"n": 0,
+"all": []
+},
+"comma-sutra|HD|Aegean Blue": {
+"w": 0.334,
+"top": 0.236,
+"n": 1,
+"all": [
+[
+"Aegean Blue",
+0.334,
+0.236
+]
+]
+},
+"crocs|HD|Aegean Blue": {
+"w": 0.305,
+"top": 0.219,
+"n": 1,
+"all": [
+[
+"Aegean Blue",
+0.305,
+0.219
+]
+]
+},
+"dear-music|HD|Aegean Blue": {
+"w": null,
+"top": 0.123,
+"n": 1,
+"all": [
+[
+"Iron Grey",
+0.209,
+0.123
+]
+]
+},
+"devil-inside|HD|Aegean Blue": {
+"w": 0.261,
+"top": 0.172,
+"n": 1,
+"all": [
+[
+"Offwhite",
+0.261,
+0.172
+]
+]
+},
+"disappointed-but-not-surprised|HD|Aegean Blue": {
+"w": null,
+"top": null,
+"n": 0,
+"all": []
+},
+"divers-evolution|HD|Aegean Blue": {
+"w": null,
+"top": null,
+"n": 0,
+"all": []
+},
+"eww-earth|HD|Aegean Blue": {
+"w": null,
+"top": null,
+"n": 0,
+"all": []
+},
+"get-a-helmet|HD|Aegean Blue": {
+"w": null,
+"top": null,
+"n": 0,
+"all": []
+},
+"humans|HD|Aegean Blue": {
+"w": 0.213,
+"top": 0.127,
+"n": 1,
+"all": [
+[
+"Offwhite",
+0.213,
+0.127
+]
+]
+},
+"if-only|HD|Aegean Blue": {
+"w": null,
+"top": null,
+"n": 0,
+"all": []
+},
+"illegal|HD|Aegean Blue": {
+"w": null,
+"top": null,
+"n": 0,
+"all": []
+},
+"im-not-judgemantal|HD|Aegean Blue": {
+"w": null,
+"top": null,
+"n": 0,
+"all": []
+},
+"into-resting|HD|Aegean Blue": {
+"w": 0.293,
+"top": 0.209,
+"n": 1,
+"all": [
+[
+"Black",
+0.293,
+0.209
+]
+]
+},
+"italien|HD|Aegean Blue": {
+"w": null,
+"top": null,
+"n": 0,
+"all": []
+},
+"kill-bic|HD|Aegean Blue": {
+"w": 0.2695,
+"top": 0.20400000000000001,
+"n": 2,
+"all": [
+[
+"Aegean Blue",
+0.258,
+0.168
+],
+[
+"Iron Grey",
+0.281,
+0.24
+]
+]
+},
+"lies|HD|Aegean Blue": {
+"w": null,
+"top": null,
+"n": 0,
+"all": []
+},
+"mixed-up|HD|Aegean Blue": {
+"w": null,
+"top": null,
+"n": 0,
+"all": []
+},
+"moana-chicken|HD|Aegean Blue": {
+"w": 0.4145,
+"top": 0.2455,
+"n": 2,
+"all": [
+[
+"Purple",
+0.414,
+0.236
+],
+[
+"Aegean Blue",
+0.415,
+0.255
+]
+]
+},
+"mommy-issues|HD|Aegean Blue": {
+"w": null,
+"top": null,
+"n": 0,
+"all": []
+},
+"my-therapist|HD|Aegean Blue": {
+"w": null,
+"top": null,
+"n": 0,
+"all": []
+},
+"national-psychotic|HD|Aegean Blue": {
+"w": 0.358,
+"top": 0.256,
+"n": 1,
+"all": [
+[
+"Black",
+0.358,
+0.256
+]
+]
+},
+"need-weed|HD|Aegean Blue": {
+"w": 0.327,
+"top": 0.212,
+"n": 1,
+"all": [
+[
+"Iron Grey",
+0.327,
+0.212
+]
+]
+},
+"the-nicest-asshole|HD|Aegean Blue": {
+"w": null,
+"top": null,
+"n": 0,
+"all": []
+},
+"c-o-d|HD|Aegean Blue": {
+"w": null,
+"top": null,
+"n": 0,
+"all": []
+},
+"illegal|HD|Iron Grey": {
+"w": null,
+"top": null,
+"n": 0,
+"all": []
+},
+"comma-sutra|SW|Beetroot Purple": {
+"w": 0.327,
+"top": 0.205,
+"n": 2,
+"all": [
+[
+"Dark Blue",
+0.327,
+0.205
+],
+[
+"Beetroot Purple",
+0.327,
+0.205
+]
+]
+}
+}
