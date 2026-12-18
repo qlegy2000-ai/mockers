@@ -57,6 +57,7 @@ def build(v):
       '[0:v][1:v]concat=n=2:v=1:a=0[v]','-map','[v]','-map','2:a','-c:v','libx264','-crf','19','-preset','slow','-pix_fmt','yuv420p',
       '-c:a','aac','-b:a','160k','-t',str(TOT),'-movflags','+faststart',f'{here}/out2/{name}.mp4'],check=True)
     print('done',name,round(TOT,1),'s',style,flush=True)
-sel=sys.argv[1]
-for v in V:
+if __name__=='__main__':
+  sel=sys.argv[1]
+  for v in V:
     if sel=='all' or sel==v[0]: build(v)
