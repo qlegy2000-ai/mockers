@@ -20,5 +20,5 @@ hl = np.clip((b - 0.75) / 0.25, 0, 1); bl = nd.gaussian_filter(hl, (18, 18, 0));
 # vignette + grain
 H, W = L.shape; yy, xx = np.mgrid[:H, :W]
 v = 1 - 0.32 * k * (((xx / W - .5) ** 2 + (yy / H - .45) ** 2) / .5) ** 1.2
-b = b * v[..., None] + np.random.default_rng(7).normal(0, 0.012, (H, W, 1))
+b = b * v[..., None] + np.random.default_rng(7).normal(0, float(__import__("os").environ.get("GRAIN","0.012")), (H, W, 1))
 Image.fromarray((np.clip(b, 0, 1) * 255).astype(np.uint8)).save(sys.argv[2], quality=94)

@@ -40,11 +40,13 @@ art = build.art_for(design); aw, ah = art.size; asp = ah / aw
 w = min(0.50, (0.10 / asp) ** 0.5, 0.42 / asp) * k
 h = w * asp
 # panel unit coords: art box centred at (0.5, 0.5)
-U = 1000; cv = Image.new('RGBA', (U, U), (0, 0, 0, 0))
+SS = int(os.environ.get('SS', '1'))
+U = 1000 * SS; cv = Image.new('RGBA', (U, U), (0, 0, 0, 0))
 art = art.resize((int(w * U), int(h * U)), Image.LANCZOS)
 cv.paste(art, ((U - art.width) // 2, (U - art.height) // 2), art)
 src = [(0, 0), (U, 0), (U, U), (0, U)]
-layer = cv.transform((W, H), Image.PERSPECTIVE, coeffs(src, [tuple(p) for p in q]), Image.BICUBIC)
+layer = cv.transform((W * SS, H * SS), Image.PERSPECTIVE, coeffs(src, [tuple(p * SS) for p in q]), Image.BICUBIC)
+if SS > 1: layer = layer.resize((W, H), Image.LANCZOS)
 la = np.asarray(layer).astype(float); ink, al = la[..., :3], la[..., 3:] / 255
 # fabric shading: local luminance of the black canvas relative to its median
 Lb = nd.gaussian_filter(L, 6); med = np.median(Lb[m]); shade = np.clip(Lb / max(med, 1), 0.55, 1.6)[..., None]
