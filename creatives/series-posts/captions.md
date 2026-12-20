@@ -1,8 +1,8 @@
 # Series posts (20 Dec), not posted
 
-## IT'S COMPLICATED. (Oversized Hoodie, Purple #1f1825) - out/its_complicated_bar_post.jpg
-Scene: Bar Al Nour, downtown Cairo, octopus in the tank, grilled octopus on the bar (The Deep nod).
-Caption: He ordered the calamari. She saw everything. It's complicated.
+## IT'S COMPLICATED. (Oversized Hoodie, Purple #1f1825) - out/its_complicated_market_post.jpg (v2; bar version in out/old)
+Scene: night fish-market alley in Cairo, octopus on the ice, he looks at it guiltily (The Deep nod). No signs or text in frame.
+Caption: Saw my ex at the fish market. It's complicated.
 Alt: Some relationships don't survive a seafood menu.
 
 ## ONLY DIPS IN THE BUILDING. (Oversized Sweatshirt, Offwhite) - out/only_dips_cafe_post.jpg
