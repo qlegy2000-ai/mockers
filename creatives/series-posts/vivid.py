@@ -26,10 +26,11 @@ Lc = L[...,0]
 base = cv2.GaussianBlur(Lc, (0,0), 25)
 detail = Lc - base
 med = np.median(Lc[m2>0])
-base2 = med + (base-med)*0.75   # flatten big blotches, keep fold shading
+FL=float(sys.argv[6]) if len(sys.argv)>6 else 0.75; KEEP=float(sys.argv[7]) if len(sys.argv)>7 else 0.25
+base2 = med + (base-med)*FL   # flatten big blotches, keep fold shading
 Ln[...,0] = base2 + detail + lift
-Ln[...,1] = tgt[0] + (L[...,1]-np.median(L[...,1][m2>0]))*0.25
-Ln[...,2] = tgt[1] + (L[...,2]-np.median(L[...,2][m2>0]))*0.25
+Ln[...,1] = tgt[0] + (L[...,1]-np.median(L[...,1][m2>0]))*KEEP
+Ln[...,2] = tgt[1] + (L[...,2]-np.median(L[...,2][m2>0]))*KEEP
 res = cv2.cvtColor(np.clip(Ln,0,255).astype(np.uint8), cv2.COLOR_LAB2BGR).astype(np.float32)
 o = im*(1-soft[...,None]) + res*soft[...,None]
 cv2.imwrite(out, o.astype(np.uint8))
