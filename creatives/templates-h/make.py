@@ -14,7 +14,7 @@ J=[ # id, clip, reveal(s), template, kind, texts
  ('t1_therapist','therapist_tee_blue',4.5,'meme','tee',['When your ex asks if you\'ve moved on']),
  ('t1_mustbeai','must-be-ai_tee_red',8.05,'meme','tee',['Me reading my friend\'s "heartfelt" 6-paragraph text']),
  ('t2_sameshit','same-shit_sw_black',6.75,'kinetic','sw',['New','year.','New','me?']),
- ('t2_tryme','try-me_sw_white',2.45,'kinetic','sw',['Pronouns?']),
+ ('t2_tryme','try-me_sw_white',2.45,'kinetic','sw',[]),  # owner 20 Dec: no yellow captions on the clip
  ('t3_illegal','illegal_sw_beetroot',5.25,'chat','sw',['what do you want for your birthday?','honestly?','go on then']),
  ('t3_process','process_tee_white',3.8,'chat','tee',['how\'s the 5-year plan going?','trusting the process','go on then']),
 ]
@@ -61,7 +61,8 @@ def kinetic(fr,rev,kind,words,t):
         s=int(size*(0.6+0.4*k)) if k<1 else size; f=F(FR,s)
         tw=d.textlength(word,font=f); d.text(((W-tw)/2,y-s/2),word,font=f,fill=fill,stroke_width=8,stroke_fill=(15,15,15))
     if not end:
-        if t<rev:  # setup words, evenly before the reveal
+        if not words: pass
+        elif t<rev:  # setup words, evenly before the reveal
             step=min(0.55,(rev-0.6)/len(words))
             for k,w in enumerate(words): pop(w,0.25+k*step,1180+k*135,135)
         else:      # punchline after the reveal
