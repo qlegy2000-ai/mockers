@@ -40,3 +40,8 @@ Pre-existing: user-level skill `session-start-hook` only; no project `.claude/` 
    (or ask Claude to propose it as the environment setup script). Skills work without it; only the deterministic CLI needs it. Dry-run verified here (exit 0, "Would provision deps-only managed venv"); without `--agent-dir` it fails with "Unsafe ownership-manifest path".
 2. **claude.ai Project "Mockers":** this session cannot reach it. The upload package is ready in `media-buying/dist/claude-ai/` (verified Claude Ads ZIP, four `mockers-*` ZIPs, context file, README). Uploading is a manual step.
 3. **Meta Ads connector:** sign in from claude.ai connector settings (owner's authority required). Not done.
+
+## Claude Ads CLI permission rules (21 Dec 2026)
+- Added `.claude/settings.json` (committed). It allows the read-only `claude-ads-core` subcommands (math, diagnose, ingest-export, validate, score, portfolio, status, next, render, report, plus `--help` and `--version`) by relative and absolute path. It denies `cockpit` and `export-editor`.
+- Project rules load only in a **trusted** workspace. A headless run in this cloud container ignored them ("workspace has not been trusted"). Accept the trust prompt once in an interactive Claude Code session in the repo. Then re-run behaviour test T05 to confirm the CLI runs without a prompt.
+- The CLI binary lives in the git-ignored venv. Rebuild it each new session (command above) or the allowed path will not exist.
