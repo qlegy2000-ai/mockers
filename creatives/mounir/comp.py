@@ -56,7 +56,7 @@ img=spray(img,mask_text('1954 – 2026',f3,(155,1420)),red,over=6)
 f4=ImageFont.truetype(F+'BigShouldersStencilDisplay.ttf',66)
 img=spray(img,mask_text('nothing to mock today.',f4,(1465,1120),anchor='ma'),ink,opac=0.85,over=5)
 f5=ImageFont.truetype(F+'BigShouldersStencilDisplay.ttf',60)
-tag=(2010,620-OY) if V else (2010,2470)   # vertical: top-right, clear of reel buttons/caption
+tag=(2010,2470)   # bottom-right in both versions (owner 21 Dec)
 img=spray(img,mask_text('MOCKERS',f5,tag,anchor='ra'),ink,opac=0.7,over=4)
 if V:
     img.save('out/the_king_916_2160.png')
