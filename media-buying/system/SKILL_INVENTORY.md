@@ -20,19 +20,19 @@ No signatures are published for these releases; Git tags were checked out over H
 | Rank (was) | Skill | Src | Installed as | Install | Tests | Live data | Sched. | Score | Notes |
 |---:|---|---|---|---|---|---|---|---:|---|
 | 1 (1) | Claude Ads / Paid Ads 3.0.0 | A | `ads` + 33 `ads-*` sub-skills, 2 agents, CLI venv | READY | READY WITH LIMITATIONS (1,573 pass, 6 env-only fails; synthetic Meta run OK) | BLOCKED (no Meta export/connector) | BLOCKED | 86 | UI-CSV path rolls ads up to campaign; ad-level gap covered by custom script |
-| 2 (3) | conversion-tracking | B | `conversion-tracking` | READY | INSTALLED BUT UNVERIFIED (repo validator pass) | n/a | n/a | 70u | Scanner HIGH/CRITICAL = keyword false positives; JS snippets are reference assets, never auto-run |
-| 3 (2) | ad-creative | B | `ad-creative` | READY | INSTALLED BUT UNVERIFIED | n/a | n/a | 68u | CRITICAL flag = sample ad text ("Arsenic … Lead") in an HTML template; false positive |
-| 4 (5) | ab-testing | B | `ab-testing` | READY | INSTALLED BUT UNVERIFIED | n/a | n/a | 66u | Clean scan |
+| 2 (3) | conversion-tracking | B | `conversion-tracking` | READY | READY WITH LIMITATIONS (fresh-session behaviour test passed) | n/a | n/a | 70u | Scanner HIGH/CRITICAL = keyword false positives; JS snippets are reference assets, never auto-run |
+| 3 (2) | ad-creative | B | `ad-creative` | READY | READY WITH LIMITATIONS (fresh-session behaviour test passed) | n/a | n/a | 68u | CRITICAL flag = sample ad text ("Arsenic … Lead") in an HTML template; false positive |
+| 4 (5) | ab-testing | B | `ab-testing` | READY | READY WITH LIMITATIONS (fresh-session behaviour test passed) | n/a | n/a | 66u | Clean scan |
 | 5 (4) | attribution | B | `attribution` | READY | INSTALLED BUT UNVERIFIED | n/a | n/a | 64u | HIGH = parser limits / prose; false positive |
 | 6 (6) | cro | B | `cro` | READY | INSTALLED BUT UNVERIFIED | n/a | n/a | 63u | `scripts/screen-counts.mjs` reviewed: local text counter, no network |
 | 7 (7) | product-marketing | B | `product-marketing` | READY | INSTALLED BUT UNVERIFIED | n/a | n/a | 62u | Owns the shared context file format (`.claude/product-marketing.md`) |
 | 8 (8) | analytics | B | `analytics` | READY | INSTALLED BUT UNVERIFIED | n/a | n/a | 60u | |
 | 9 (9) | offers | B | `offers` | READY | INSTALLED BUT UNVERIFIED | n/a | n/a | 60u | |
-| 10 (12) | competitor-ad-spy | D | `competitor-ad-spy` (locally patched) | READY | INSTALLED BUT UNVERIFIED | BLOCKED (no competitor list; Meta Ad Library host not allowed) | n/a | 58u | **Primary competitor tool.** Instruction-only, clean scan. Patched: removed third-party branding + promo link, Egypt calibration, longevity caveat |
+| 10 (12) | competitor-ad-spy | D | `competitor-ad-spy` (locally patched) | READY | READY WITH LIMITATIONS (fresh-session behaviour test passed) | BLOCKED (no competitor list; Meta Ad Library host not allowed) | n/a | 58u | **Primary competitor tool.** Instruction-only, clean scan. Patched: removed third-party branding + promo link, Egypt calibration, longevity caveat |
 | 11 (10) | marketing-psychology | B | `marketing-psychology` | READY | INSTALLED BUT UNVERIFIED | n/a | n/a | 57u | |
 | 12 (11) | customer-research | B | `customer-research` | READY | INSTALLED BUT UNVERIFIED | n/a | n/a | 57u | |
 | 13 (14) | copywriting | B | `copywriting` | READY | INSTALLED BUT UNVERIFIED | n/a | n/a | 56u | |
-| 14 (15) | ads (marketing library) | B | **`mkt-ads`** (renamed) | READY | INSTALLED BUT UNVERIFIED | n/a | n/a | 55u | Name collided with Claude Ads `ads`; namespaced and marked advisory |
+| 14 (15) | ads (marketing library) | B | **`mkt-ads`** (renamed) | READY | READY WITH LIMITATIONS (fresh-session behaviour test passed) | n/a | n/a | 55u | Name collided with Claude Ads `ads`; namespaced and marked advisory |
 | 15 (13) | marketing-loops | B | `marketing-loops` | READY | INSTALLED BUT UNVERIFIED | n/a | BLOCKED | 52u | HIGH = "obfuscated text" heuristic on a catalogue file; reviewed, prose only |
 | 16 (17) | pricing | B | `pricing` | READY | INSTALLED BUT UNVERIFIED | n/a | n/a | 50u | |
 | 17 (16) | competitor-profiling | B | `competitor-profiling` | READY | INSTALLED BUT UNVERIFIED | n/a | n/a | 48u | |
@@ -48,8 +48,8 @@ No signatures are published for these releases; Git tags were checked out over H
 |---|---|---|---|---|
 | mockers-media-buying-director | `.claude/skills/mockers-media-buying-director/` | READY | READY (Test D, 3 tests) | 1 HIGH keyword false positive ("Never judge…") |
 | mockers-profitability-analyst | `.claude/skills/mockers-profitability-analyst/` | READY | READY (Test C + edge cases, 7 tests) | SAFE |
-| mockers-creative-analyst | `.claude/skills/mockers-creative-analyst/` | READY | INSTALLED BUT UNVERIFIED (no live creative data) | SAFE |
-| mockers-egypt-market | `.claude/skills/mockers-egypt-market/` | READY | INSTALLED BUT UNVERIFIED | SAFE |
+| mockers-creative-analyst | `.claude/skills/mockers-creative-analyst/` | READY | READY WITH LIMITATIONS (behaviour test T08 passed; no live creative data) | SAFE |
+| mockers-egypt-market | `.claude/skills/mockers-egypt-market/` | READY | READY WITH LIMITATIONS (behaviour test T09 passed) | SAFE |
 
 **Discovery check:** all 58 skill folders have valid `SKILL.md` frontmatter with `name` equal to the folder and descriptions under 1,024 characters; no duplicate names. **New-session check (21 Dec):** a separate headless `claude -p` process started in the repo listed `ads`, `mkt-ads`, `competitor-ad-spy` and all four `mockers-*` skills. Behaviour tests: see VALIDATION_REPORT.md.
 

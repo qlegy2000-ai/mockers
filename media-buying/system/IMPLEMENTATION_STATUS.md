@@ -8,11 +8,13 @@ Labels: **Done+verified** (evidence in VALIDATION_REPORT) · **Done (file exists
 | Existing knowledge audit (repo) | Done | MOCKERS_EXISTING_KNOWLEDGE_AUDIT.md | — |
 | Existing knowledge audit (claude.ai Project "Mockers") | **Blocked** | Not reachable from Claude Code | User: export Project notes to the repo |
 | Security review of 5 candidate sources | Done+verified (static) | SECURITY_SCAN_REPORT.md | — |
-| Claude Ads 3.0.0 install + CLI | Done+verified | 1,573 upstream tests pass; diagnose run | — |
-| 19 marketing skills + competitor-ad-spy | Done (behaviour unverified) | files + validator | — |
+| Claude Ads 3.0.0 install + CLI | Done+verified | 1,573 upstream tests pass (6 failures explained); release checksums OK; diagnose run; behaviour test T05 | — |
+| claude.ai upload package | Built; upload not done | dist/claude-ai/ | User |
+| TikTok assessment | Done: not now, gate defined | mockers/MOCKERS_TIKTOK_ASSESSMENT.md | — |
+| 19 marketing skills + competitor-ad-spy | Done; 5 behaviour-tested in fresh sessions (mkt-ads, ad-creative, conversion-tracking, ab-testing, competitor-ad-spy), rest unverified | tests/behaviour/results.csv | — |
 | ad-spy-skill | Rejected | security gate | — |
 | FB Ad Intel | Not installed (fallback) | staged only | — |
-| 4 custom skills | Done; 2 verified by tests, 2 unverified | tests/ | — |
+| 4 custom skills | Done+verified (unit tests for 2; behaviour tests for all 4) | tests/, tests/behaviour/ | — |
 | Shared context + routing | Done | `.claude/product-marketing.md`, routing matrix | — |
 | Shopify read-only extract + aggregates | Done+verified | data/*.csv | — |
 | Website audit (public, read-only) | Done+verified, incl. mobile checkout to the shipping step (no order placed) | root cause RC-04 (corrected), RC-05 | — |

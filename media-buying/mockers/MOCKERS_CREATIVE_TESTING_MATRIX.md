@@ -13,7 +13,7 @@ All concepts are **drafts for owner review**. Nothing is published. Policy/IP pr
 ## Prioritised original concepts (policy-safe designs only)
 | Pri | Concept | Hook family | Language | Format | Design | Variable tested | Control | Success metric (fixed before launch) |
 |---|---|---|---|---|---|---|---|---|
-| 1 | "Wear what you're thinking": real customer reads the slogan aloud, deadpan | identity / self-deprecation | EGY-AR voice + EN slogan | 9:16 UGC | OLD PEOPLE | hook language (EXP-02) | same video, EN voice | cost per add-to-cart, then CPA at ≥10 purchases/arm |
+| 1 | "Wear what you're thinking": real customer reads the slogan aloud, deadpan | identity / self-deprecation | EGY-AR voice + EN slogan | 9:16 UGC | OLD PEOPLE | hook language (EXP-02) | same video, EN voice | unique link clicks ÷ reach, ~475 clicks/arm, fixed 14 days (purchases descriptive only; revised 21 Dec) |
 | 2 | Slogan-first static: big slogan, small price + "افتح الشحنة قبل ما تدفع" | curiosity + risk reversal | EGY-AR caption | static 4:5 | JOMO | COD reassurance line | same static without line | CPA |
 | 3 | "Which one are you?" carousel of 4 slogans | self-identification | EN | carousel | JOMO, OLD PEOPLE, two more policy-safe | format vs single static | single static | CTR (link) and CPA |
 | 4 | Gift angle "for the friend who…" | gifting | EGY-AR | static + reel | policy-safe set | angle | identity angle | CPA (before 14 Feb) |
