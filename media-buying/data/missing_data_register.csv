@@ -1,0 +1,12 @@
+id,item,why_needed,blocks,owner,how_to_share,priority
+MD-01,"Meta Ads export: ad-level, daily, last 6-12 months (spend, impressions, reach, frequency, link clicks, purchases, purchase value, ad ID and ad name, campaign/ad set IDs and names, attribution setting)","Spend, CPA, platform ROAS, join to Shopify UTMs","Historical Meta audit, root cause, any budget proposal",Owner,"CSV export from Ads Manager into this session, or read-only Meta connector",P0
+MD-02,"Events Manager: Purchase/ATC/IC event counts, Pixel + CAPI status, dedup, EMQ, domain verification",Measurement integrity,Scaling decisions,Owner,Screenshots,P0
+MD-03,"Unit costs per garment type (blank, print, packaging) and courier fees (delivered, failed), COD fee, Paymob fee %",Contribution and break-even CPA,"Target CPA, profitability matrix",Owner,Short table (no customer data),P0
+MD-04,Courier report: delivered / refused / returned / collected per order or per week,Delivered CPA and realised revenue,"Realised ROAS, COD loss",Owner/operations,Aggregated weekly counts are enough,P0
+MD-05,Monthly ad budget ceiling and risk tolerance,Experiment sizing,Experiment budget requests,Owner,Message,P1
+MD-06,Ad account history before 24 Oct (orders older than 60 days via Shopify export),"Longer baseline, seasonality",90-day and year-on-year comparisons,Owner,Shopify orders CSV export (will be kept in private folder),P1
+MD-07,Ad disapprovals / account quality notices,Policy root cause,Creative policy hypothesis,Owner,Screenshot of Account Quality,P1
+MD-08,Competitor names (4-6),Competitive intelligence,Competitor matrix,Owner,Message,P2
+MD-09,"Instagram insights: top posts/reels, follower demographics",Organic channel is ~40% of orders,Creative and audience hypotheses,Owner,Screenshots,P2
+MD-10,"Microsoft Clarity access or summary (rage clicks, drop-off)",CRO evidence,Site friction findings,Owner,Read-only share,P2
+MD-11,What happened 14-25 Nov (ads paused? site change? stock?),Explain the 12-day zero-order gap,Root cause RC-07,Owner,Message,P1

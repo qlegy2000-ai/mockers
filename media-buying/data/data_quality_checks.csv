@@ -1,0 +1,7 @@
+check,count,of,implication
+unit cost recorded on variants,0,77,Product costs absent in Shopify: contribution cannot be computed
+fulfilled orders still marked payment PENDING,30,43,COD collection/refusal not recorded in Shopify: delivered vs collected unknown
+orders with return recorded,0,49,No returns recorded; cannot tell if none occurred or none are logged
+orders with journey data,49,49,
+Meta paid last-click orders using numeric campaign-ID UTMs,9,20,Two tagging conventions in use (auto IDs vs manual 'dec26'); join to Meta export needs both
+discount codes used,0,49,

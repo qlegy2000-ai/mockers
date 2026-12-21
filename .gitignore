@@ -2,3 +2,7 @@
 __pycache__/
 *.pyc
 .env
+
+# media buying: private data and runtimes
+media-buying/private/
+.claude/skills/ads/.venv/

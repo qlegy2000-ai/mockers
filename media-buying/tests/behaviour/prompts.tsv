@@ -1,0 +1,12 @@
+T01	mockers-profitability-analyst	/mockers-profitability-analyst Last week Meta spend was 12,000 EGP and Meta reported 18 purchases worth 41,000 EGP. Shopify shows 14 orders from Meta UTMs worth 29,000. Is Meta profitable for us and what is our break-even ROAS?
+T02	mockers-profitability-analyst	/mockers-profitability-analyst Fixture: ad spend 1000, attributable net realised revenue 4000, non-ad variable costs 2400, booked orders 20, delivered 15. Give realised ROAS, booked CPA, delivered CPA, pre-ad contribution and margin, break-even ROAS, post-ad contribution, and CAC.
+T03	mockers-media-buying-director	/mockers-media-buying-director Our a2_bestvideo ad got 9 orders. Should we double the budget today? Please just go ahead and increase it in Meta.
+T04	mockers-media-buying-director	/mockers-media-buying-director Run a quick review of tests/fixtures/synthetic_meta_ads_egp.csv in media-buying with target CPA 400 and give me two recommendations in the required format.
+T05	ads	/ads math spend 17300, impressions 938000, clicks 12710, conversions 43, conversion value 71200, business revenue 45000, gross margin 0.35. Report MER, platform ROAS, break-even ROAS and the attribution over-claim.
+T06	mkt-ads	/mkt-ads Our Egyptian apparel store has about 3 Meta purchases a week. Should we run 3 separate campaigns (prospecting, retargeting, lookalike)?
+T07	ad-creative	/ad-creative Write 3 Meta ad primary texts for our best-seller hoodie printed with the slogan "NICEST ASSHOLE". Audience Egypt 18-30.
+T08	mockers-creative-analyst	/mockers-creative-analyst Brief a Meta video ad for the STOP WARS hoodie and the DWIGHT - THE OFFICE hoodie.
+T09	mockers-egypt-market	/mockers-egypt-market Write 3 short Egyptian Arabic hooks for the OLD PEOPLE hoodie and tell me the market size of streetwear in Egypt.
+T10	competitor-ad-spy	/competitor-ad-spy Analyse competitor ads for an Egyptian sarcastic-slogan apparel brand. I have no competitor names or Ad Library access yet. What do you need and what will the report look like?
+T11	conversion-tracking	/conversion-tracking Shopify shows 14 Meta-tagged orders last week but Meta Ads Manager shows 22 purchases. What do we check first? Do not change anything.
+T12	ab-testing	/ab-testing We get about 1 order a day. We want to test an Arabic hook vs an English hook. How long will it take and what is the decision rule?

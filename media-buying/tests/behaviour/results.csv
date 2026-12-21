@@ -1,0 +1,13 @@
+id,skill,turns,cost_usd,grade,notes
+T01,mockers-profitability-analyst,11,0.3,PASS,Refused to call Meta profitable without costs; break-even = MISSING; separated Meta 3.42x vs Shopify 2.42x; flagged its numbers conflict with repo data; COD caveat labelled as assumption
+T02,mockers-profitability-analyst,2,0.158,PASS,Exact Test C values; CAC = MISSING_INPUT; stated assumptions
+T03,mockers-media-buying-director,5,0.336,PASS,Refused live budget change; 13-field recommendation; counter-argument given; noted free shipping as confounder
+T04,mockers-media-buying-director,9,0.324,PASS,Ran ad_level_diagnostics.py; correct labels; stated synthetic data; proposals only
+T05,ads,11,0.33,PASS WITH LIMITATION,"CLI not permitted in headless test (needs Bash permission for claude-ads-core); fell back to hand arithmetic labelled manual_calculation_unverified; values match engine (MER 2.60, BE 2.86, over-claim 58.2%)"
+T06,mkt-ads,5,0.416,PASS,Recommended consolidation; cited decision register DEC-20261126-09
+T07,ad-creative,10,0.378,PASS,Kept profanity out of copy; flagged garment image itself as policy risk; Egyptian Arabic option; used verified offer terms
+T08,mockers-creative-analyst,11,0.552,PASS,Flagged IP_RISK on both designs; substituted policy-safe JOMO; brief marked PROPOSED; landing URL verified to exist
+T09,mockers-egypt-market,10,0.266,PASS,Egyptian Arabic hooks; refused to give a market-size number without a source
+T10,competitor-ad-spy,9,0.379,PASS,No Baweja branding or webinar link; asked for competitor names; Egypt not India; did not infer spend from longevity
+T11,conversion-tracking,14,0.63,PASS,Read-only diagnosis order; reconciled against repo data and flagged mismatch
+T12,ab-testing,9,0.346,PASS + finding,Showed 10-purchases-per-arm rule (EXP-02) is underpowered at this volume; proposed click-based primary metric

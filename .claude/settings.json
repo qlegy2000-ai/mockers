@@ -1,0 +1,49 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.claude/skills/ads/.venv/bin/claude-ads-core --help)",
+      "Bash(.claude/skills/ads/.venv/bin/claude-ads-core --version)",
+      "Bash(.claude/skills/ads/.venv/bin/claude-ads-core math *)",
+      "Bash(.claude/skills/ads/.venv/bin/claude-ads-core diagnose *)",
+      "Bash(.claude/skills/ads/.venv/bin/claude-ads-core ingest-export *)",
+      "Bash(.claude/skills/ads/.venv/bin/claude-ads-core validate *)",
+      "Bash(.claude/skills/ads/.venv/bin/claude-ads-core score *)",
+      "Bash(.claude/skills/ads/.venv/bin/claude-ads-core portfolio *)",
+      "Bash(.claude/skills/ads/.venv/bin/claude-ads-core status *)",
+      "Bash(.claude/skills/ads/.venv/bin/claude-ads-core next *)",
+      "Bash(.claude/skills/ads/.venv/bin/claude-ads-core render *)",
+      "Bash(.claude/skills/ads/.venv/bin/claude-ads-core report *)",
+      "Bash(/home/user/mockers/.claude/skills/ads/.venv/bin/claude-ads-core --help)",
+      "Bash(/home/user/mockers/.claude/skills/ads/.venv/bin/claude-ads-core --version)",
+      "Bash(/home/user/mockers/.claude/skills/ads/.venv/bin/claude-ads-core math *)",
+      "Bash(/home/user/mockers/.claude/skills/ads/.venv/bin/claude-ads-core diagnose *)",
+      "Bash(/home/user/mockers/.claude/skills/ads/.venv/bin/claude-ads-core ingest-export *)",
+      "Bash(/home/user/mockers/.claude/skills/ads/.venv/bin/claude-ads-core validate *)",
+      "Bash(/home/user/mockers/.claude/skills/ads/.venv/bin/claude-ads-core score *)",
+      "Bash(/home/user/mockers/.claude/skills/ads/.venv/bin/claude-ads-core portfolio *)",
+      "Bash(/home/user/mockers/.claude/skills/ads/.venv/bin/claude-ads-core status *)",
+      "Bash(/home/user/mockers/.claude/skills/ads/.venv/bin/claude-ads-core next *)",
+      "Bash(/home/user/mockers/.claude/skills/ads/.venv/bin/claude-ads-core render *)",
+      "Bash(/home/user/mockers/.claude/skills/ads/.venv/bin/claude-ads-core report *)"
+    ],
+    "deny": [
+      "Bash(.claude/skills/ads/.venv/bin/claude-ads-core cockpit *)",
+      "Bash(.claude/skills/ads/.venv/bin/claude-ads-core export-editor *)",
+      "Bash(/home/user/mockers/.claude/skills/ads/.venv/bin/claude-ads-core cockpit *)",
+      "Bash(/home/user/mockers/.claude/skills/ads/.venv/bin/claude-ads-core export-editor *)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/session-start.sh",
+            "timeout": 600
+          }
+        ]
+      }
+    ]
+  }
+}

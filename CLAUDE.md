@@ -26,7 +26,7 @@ Egyptian sarcastic-slogan apparel brand. Shopify store + catalogue scripts + gro
 - Hoodie colours: Black, Purple, Aegean Blue, Iron Grey, Offwhite.
 - Print on demand: variants untracked + CONTINUE policy, so everything shows as in stock. `close_hoodie_2xl.py` closes 2XL; it is NOT applied on live (all sizes sellable as of 26 Nov 2026).
 - In stock (owner, Nov 2026): hoodies, sweatshirts, oversized tees, regular tees, black thermal flask (199), bucket hats (12 total). Beach towels, duffle bags and sweatpants are live but not on the stock list.
-- Pending rename: Hoodie → "Oversized HOODIE", Sweatshirt → "Oversized SWEATSHIRT" (awaiting approval).
+- Rename to "… Oversized Hoodie/Sweatshirt" is live (seen 21 Dec 2026).
 - Draft test product "Waleed" (15 variants, 100 EGP) was created on live 26 Nov 2026.
 
 ## Status (26 Nov 2026)
@@ -34,6 +34,14 @@ Egyptian sarcastic-slogan apparel brand. Shopify store + catalogue scripts + gro
 - Desktop checkout tested to the payment step: works. Two card options shown (possible duplication).
 - Goal: EGP 500k orders in 3 weeks. See `GROWTH_PLAN.md` for maths, fixes, the 3-campaign Meta structure and kill/scale rules.
 - Meta: not connected yet. Options: read-only system-user token for `graph.facebook.com`, or a third-party custom connector. Still waiting on Meta CSV export, customer list, budget, product costs, competitors, "Codewords" access.
+
+## Media buying system (21 Dec 2026)
+- Index: `media-buying/README.md`. Read-only, draft-only. Lead skill: `/mockers-media-buying-director`.
+- Skills in `.claude/skills/`: Claude Ads v3.0.0 (`ads`, `ads-*`), 19 marketing skills (marketing `ads` renamed `mkt-ads`), patched `competitor-ad-spy`, 4 `mockers-*` skills. Shared context `.claude/product-marketing.md`.
+- Claude Ads CLI venv is git-ignored; rebuild per session (see `media-buying/system/INSTALLATION_LOG.md`).
+- Raw order data only in `media-buying/private/` (git-ignored). Tests: `python3 -m pytest media-buying/tests -q`.
+- 60-day facts (24 Oct–21 Dec): 47 orders, EGP 92.9k, orders resumed 26 Nov; Dec 1.15 orders/day vs 0.81 Oct–Nov; ~40% of orders Meta-paid last click, mostly new buyers; free shipping live since late Nov (EGP 80 list price discounted to free; customers paid it up to 13 Nov); no unit costs in Shopify; COD collections not marked paid.
+- Pending from owner: Meta ad-level export, Events Manager screenshots, cost table, courier outcomes (see `media-buying/mockers/MOCKERS_REQUIRED_DATA_AND_ACCESS.md`).
 
 ## Key docs
 `GROWTH_PLAN.md`, `MOCKERS_CATALOGUE_PLAYBOOK.md`, `MIGRATION_PLAN_LIVE.md`, `catalog-build/`, `reports/live_products.csv`.

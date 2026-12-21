@@ -1,0 +1,20 @@
+touch_basis,period,channel,orders_not_cancelled,current_revenue_not_cancelled,orders_fulfilled,first_orders,repeat_orders
+last,P1 auto-UTM era,Direct / untracked,6,10468.0,6,5,1
+last,P1 auto-UTM era,Google (organic/unknown),1,1579.0,1,1,0
+last,P1 auto-UTM era,Instagram bio link (organic),3,4016.0,3,2,1
+last,P1 auto-UTM era,Meta paid (UTM),7,12825.0,7,4,3
+last,P3 dec26 era,Direct / untracked,1,4497.0,1,0,1
+last,P3 dec26 era,Google (organic/unknown),4,7634.0,3,3,1
+last,P3 dec26 era,Instagram bio link (organic),10,21023.0,9,5,5
+last,P3 dec26 era,Meta paid (UTM),12,22936.0,10,11,1
+last,P3 dec26 era,Meta untagged referral,1,1599.0,1,1,0
+last,P3 dec26 era,Other referral,2,6296.0,2,1,1
+first,P1 auto-UTM era,Direct / untracked,3,4132.0,3,2,1
+first,P1 auto-UTM era,Google (organic/unknown),1,1579.0,1,1,0
+first,P1 auto-UTM era,Instagram bio link (organic),3,4016.0,3,3,0
+first,P1 auto-UTM era,Meta paid (UTM),10,19161.0,10,6,4
+first,P3 dec26 era,Direct / untracked,2,6096.0,2,0,2
+first,P3 dec26 era,Google (organic/unknown),4,7634.0,3,3,1
+first,P3 dec26 era,Instagram bio link (organic),6,13071.0,5,2,4
+first,P3 dec26 era,Meta paid (UTM),17,35585.0,15,15,2
+first,P3 dec26 era,Meta untagged referral,1,1599.0,1,1,0
