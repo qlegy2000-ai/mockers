@@ -1,0 +1,7 @@
+period,utm_campaign,utm_content,orders_placed,cancelled,fulfilled,revenue_not_cancelled,first_orders
+P1 auto-UTM era,120248993306600701,120248993306620701,2,0,2,3315.0,1
+P1 auto-UTM era,120249033743290701,120249034420620701,5,1,4,7831.0,3
+P1 auto-UTM era,120249231707590701,120249231708830701,1,0,1,1679.0,0
+P3 dec26 era,120247968246410701,120247983114240701,1,0,1,1556.0,1
+P3 dec26 era,dec26,a2_bestvideo,9,0,7,18382.0,9
+P3 dec26 era,dec26,b1_carousel,2,0,2,2998.0,1
