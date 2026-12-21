@@ -51,7 +51,7 @@ f3=ImageFont.truetype(F+'BigShouldersStencilDisplay.ttf',96)
 img=spray(img,mask_text('1954 – 2026',f3,(155,1420)),red,over=6)
 # Mockers touch: small, low, quiet
 f4=ImageFont.truetype(F+'BigShouldersStencilDisplay.ttf',66)
-img=spray(img,mask_text('nothing to mock today.',f4,(930,1880),anchor='ra'),ink,opac=0.85,over=5)
+img=spray(img,mask_text('nothing to mock today.',f4,(1465,1120),anchor='ma'),ink,opac=0.85,over=5)
 f5=ImageFont.truetype(F+'BigShouldersStencilDisplay.ttf',60)
 img=spray(img,mask_text('MOCKERS',f5,(2010,2470),anchor='ra'),ink,opac=0.7,over=4)
 img.save('out/the_king_2160.png')
