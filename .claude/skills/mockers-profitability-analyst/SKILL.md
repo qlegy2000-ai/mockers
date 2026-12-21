@@ -24,7 +24,7 @@ Period · currency (EGP unless confirmed) · cohort · attribution basis and win
 - No LTV without cohort data (Shopify API exposes 60 days only).
 - COD: revenue is realised only when collected. Include failed-delivery shipping cost and exchange reshipping.
 - Mockers-specific variable cost lines to collect (all currently MISSING): blank garment, print, packaging, courier fee per delivered and per failed parcel, COD collection fee, Paymob fee %, exchange reshipping, free-tee promo cost.
-- Shopify `totalShippingPriceSet` is shipping *charged* to the customer (EGP 80 standard in the current window), not shipping *cost*.
+- Shopify `totalShippingPriceSet` is the shipping **list price before discounts** (EGP 80 standard). What the customer paid = `currentTotalPriceSet` − `currentSubtotalPriceSet` (EGP 80 up to 13 Nov, 0 since 29 Nov under free shipping). Neither is the courier *cost*.
 
 ## Use
 ```

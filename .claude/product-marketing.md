@@ -8,7 +8,7 @@ Labels: **[V]** verified from store data or live site · **[H]** hypothesis · *
 - [V] Garments and prices (EGP): Oversized Hoodie 1,599 (compare-at 2,150 shown), Oversized Sweatshirt 1,499, Oversized Heavy Premium tee 930, Oversized Light-Soft tee 778, Regular Fit tee 679. Add-ons: bucket hat 750, duffle bag 968, thermal flask.
 - [V] Print on demand; delivery in 2–5 working days in Egypt. Customer can open the parcel before paying.
 - [V] Live offers (21 Dec): "4 hoodies/sweatshirts for the price of 3" until 31 Dec; free tee on 2,990+ orders of hoodies/sweatshirts/hats/duffles; "Free delivery & cash on delivery all over Egypt".
-- [V] Conflict: every order in the last 60 days was charged EGP 80+ shipping, despite "free shipping, no minimum" on site and in policy.
+- [V] Free shipping is real: checkout shows EGP 80 delivery discounted to FREE (mobile test 21 Dec). Customers paid EGP 80 on all 17 orders up to 13 Nov and nothing on all 30 orders from 29 Nov. The business now absorbs the courier fee.
 - [V] Conflict: product page says "returned or exchanged within 30 days"; refund policy says exchange only, no change-of-mind returns, defects within 48 hours.
 
 ## Customers

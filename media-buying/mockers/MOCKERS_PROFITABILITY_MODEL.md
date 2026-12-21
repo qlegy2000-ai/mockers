@@ -8,7 +8,7 @@ As in the mandate, section 7B; implemented one-to-one. Platform ROAS and realise
 ## Mockers baseline (24 Oct–21 Dec)
 | Item | Value | Status |
 |---|---|---|
-| Revenue, non-cancelled | 92,873 | V (includes shipping charged 3,970) |
+| Revenue, non-cancelled | 92,873 | V (includes EGP 1,375 shipping paid by customers in P1; free since 29 Nov) |
 | Fulfilled revenue | 84,869 | V |
 | Delivered / collected revenue | — | MISSING |
 | Variable costs | — | MISSING |
@@ -26,4 +26,4 @@ Pure maths for planning conversations, using P3 AOV 2,133 and an assumed 100% co
 If, say, 15% of COD orders are refused, the break-even CPA per *booked* order falls by roughly that share plus the failed-shipping cost.
 
 ## Inputs needed (one short table from the owner)
-Per garment: blank, print, packaging. Per order: courier fee delivered, courier fee refused/returned, COD collection fee, Paymob fee %, exchange reshipping. Promotional cost: free tee (blank + print), 4-for-3 discount.
+Per garment: blank, print, packaging. Per order: courier fee delivered, courier fee refused/returned, COD collection fee, Paymob fee %, exchange reshipping. Promotional cost: free tee (blank + print), 4-for-3 discount, and the courier fee absorbed under free shipping (list price EGP 80 per order).

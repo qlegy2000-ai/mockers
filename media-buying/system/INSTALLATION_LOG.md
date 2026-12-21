@@ -21,6 +21,11 @@ Pre-existing: user-level skill `session-start-hook` only; no project `.claude/` 
 | 11 | copy competitor-ad-spy; patch SKILL.md line 90 + description; delete `references/branding.md` | 0 |
 | 12 | create 4 `mockers-*` skills + `.claude/product-marketing.md` | 0 |
 | 13 | `.gitignore` += `media-buying/private/`, `.claude/skills/ads/.venv/` | 0 |
+| 14 | 21 Dec follow-up: `curl` release `SHA256SUMS` + both ZIPs from github.com; `sha256sum -c` | OK, OK |
+| 15 | `diff -rq <verified zip>/plugins/paid-ads/skills .claude/skills` | no differing files |
+| 16 | full `git clone` at v3.0.0; rerun 6 failed installer tests | same 6 fail; cause: git 2.43 rejects `checkout --end-of-options` (5), system python3.13 present (1) |
+| 17 | `claude -p` in repo: list skills | all expected skills listed |
+| 18 | build `media-buying/dist/claude-ai/` upload ZIPs + SHA256SUMS | 0 |
 
 ## Paths
 - Skills: `.claude/skills/` (58 folders). Agents: `.claude/agents/audit-platform.md`, `audit-cross-platform.md`.
@@ -33,5 +38,5 @@ Pre-existing: user-level skill `session-start-hook` only; no project `.claude/` 
    git clone --depth 1 --branch v3.0.0 https://github.com/AgriciDaniel/claude-ads /tmp/claude-ads && bash /tmp/claude-ads/install.sh --deps-only --skill-dir="$PWD/.claude/skills" --agent-dir="$PWD/.claude/agents"
    ```
    (or ask Claude to propose it as the environment setup script). Skills work without it; only the deterministic CLI needs it. Dry-run verified here (exit 0, "Would provision deps-only managed venv"); without `--agent-dir` it fails with "Unsafe ownership-manifest path".
-2. **claude.ai Project "Mockers":** this session cannot reach it. To use the same skills there, upload the Markdown-only `paid-ads-3.0.0-claude-ai-skill.zip` from the Claude Ads v3.0.0 release, and ZIPs of the four `mockers-*` folders (scripts will not run in chat). Not done.
+2. **claude.ai Project "Mockers":** this session cannot reach it. The upload package is ready in `media-buying/dist/claude-ai/` (verified Claude Ads ZIP, four `mockers-*` ZIPs, context file, README). Uploading is a manual step.
 3. **Meta Ads connector:** sign in from claude.ai connector settings (owner's authority required). Not done.

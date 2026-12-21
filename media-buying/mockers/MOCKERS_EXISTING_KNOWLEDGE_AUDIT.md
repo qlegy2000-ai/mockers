@@ -24,12 +24,12 @@ Prior author: Claude (earlier session), GROWTH_PLAN.md, 26 Nov 2026. Assessed wi
 | 05 | Rename to Oversized HOODIE/SWEATSHIRT | Done (titles "… Oversized Hoodie") | n/a | Retain | — |
 | 06 | One card option at checkout | Not done: both Paymob gateways used after 26 Nov | — | Retain | — |
 | 07 | Rename "(staging)" theme | Not done | — | Retain | — |
-| 08 | Bundle −10%, free shipping over 2,000, flask add-on | Owner chose 4-for-3, free tee 2,990+, "free delivery" | AOV 1,699 → 2,133 (+26%), confounded by winter mix | **Revise** | Plan did not check that "free shipping" claims match checkout |
+| 08 | Bundle −10%, free shipping over 2,000, flask add-on | Owner chose 4-for-3, free tee 2,990+, "free delivery" | AOV 1,699 → 2,133 (+26%), confounded by winter mix | **Revise** | Free shipping (no minimum) was chosen instead of a 2,000 threshold; its cost per order must enter the profit model |
 | 09 | 3 campaigns A/B/C (60/20/20) | UTMs suggest A (`a2_bestvideo`) and B (`b1_carousel`); no C | Meta last-click orders 12 in 26 days | **Revise** | At ~3 Meta orders/week, three campaigns starve learning; one sales campaign plus at most one retargeting set |
 | 10 | Kill after 2 days at CPA > 1.5× target, CTR < 0.8%, freq > 3.5; scale +20%/day | No evidence of use | — | **Revise** | Target CPA was never computable (costs missing); 2-day and generic CTR thresholds are premature at this volume |
 | 11 | COD refusal "often 10–25%" | — | Not measurable (30 of 43 fulfilled orders still "pending" payment in Shopify) | Revise: label as assumption | Should have been labelled A, not used in maths |
 
 ## Conflicts and gaps
-- Free shipping promise vs EGP 80 charged (C). Return policy contradiction (C).
+- Return policy contradiction (C). (A free-shipping conflict reported on 21 Dec was wrong and is withdrawn: checkout discounts the EGP 80 to free.)
 - CLAUDE.md "26 Nov: no orders since 13 Nov" vs current data: orders resumed 26 Nov (now updated).
 - No record anywhere of Meta spend, so "results not acceptable" cannot yet be measured as cost efficiency; it can be measured against the sales target (10% achieved).

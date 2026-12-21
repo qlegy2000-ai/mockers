@@ -15,7 +15,7 @@ Labels: **Done+verified** (evidence in VALIDATION_REPORT) · **Done (file exists
 | 4 custom skills | Done; 2 verified by tests, 2 unverified | tests/ | — |
 | Shared context + routing | Done | `.claude/product-marketing.md`, routing matrix | — |
 | Shopify read-only extract + aggregates | Done+verified | data/*.csv | — |
-| Website audit (public, read-only) | Done (partial: no checkout run this time) | root cause RC-04/05 | — |
+| Website audit (public, read-only) | Done+verified, incl. mobile checkout to the shipping step (no order placed) | root cause RC-04 (corrected), RC-05 | — |
 | Meta live data / historical Meta audit | **Blocked** | MD-01, MD-02 | Owner |
 | Profitability baseline | **Blocked** | MD-03, MD-04 | Owner |
 | Root-cause analysis | Done (evidence-limited) | MOCKERS_ROOT_CAUSE_ANALYSIS.md | — |

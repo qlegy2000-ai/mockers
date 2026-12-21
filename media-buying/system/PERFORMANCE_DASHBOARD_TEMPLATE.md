@@ -11,7 +11,7 @@ Date range · sources and extraction time · currency EGP · attribution basis (
 |---|---|---|---|
 | Orders placed / not cancelled | Shopify orders, test excluded | Shopify | 31 / 30 |
 | Orders per day | not cancelled / days | Shopify | 1.15 (P1: 0.81) |
-| Revenue (booked, current not cancelled) | `totalPriceSet`, `currentTotalPriceSet` incl. shipping charged | Shopify | 65,564 / 63,985 |
+| Revenue (booked, current not cancelled) | `totalPriceSet`, `currentTotalPriceSet` (includes shipping customers paid; 0 since 29 Nov) | Shopify | 65,564 / 63,985 |
 | Fulfilled orders and revenue | `displayFulfillmentStatus = FULFILLED` | Shopify | 26 / 55,981 |
 | Delivered, collected, refused | courier status | Courier | **MISSING** |
 | Net realised revenue | collected − refunds − exchanges cost | Courier + Shopify | **MISSING** |

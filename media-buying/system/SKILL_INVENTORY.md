@@ -14,7 +14,7 @@ Score /100 = paid-media 25 · functional accuracy 20 · integration 15 · securi
 | E | realbrianhanson/fb-ad-intel | no release; HEAD | `e3efc2766a2e1c8c6b597127c2c8a28a7ac5fa06` | none stated |
 | Scanner | NVIDIA/SkillSpector | v2.14.0 | `507556b02a3025923859f9e6bc3b539d46ef8c4e` | Apache-2.0 |
 
-No signatures are published for these releases; Git tags were checked out over HTTPS from GitHub. Release ZIP checksums (`SHA256SUMS`) were not downloaded because the source checkout was used directly.
+No signatures are published for these releases; Git tags were checked out over HTTPS from GitHub. **Claude Ads v3.0.0 release archives verified (21 Dec):** `paid-ads-3.0.0.zip` (`83ea12c9…c468`) and `paid-ads-3.0.0-claude-ai-skill.zip` (`d0aed5d8…2048`) match the published `SHA256SUMS`, and the installed skill files are identical to the skills in the verified archive (`diff -rq`, no differences). marketingskills and competitor-ad-spy publish no checksums.
 
 ## Ranked after testing
 | Rank (was) | Skill | Src | Installed as | Install | Tests | Live data | Sched. | Score | Notes |
@@ -51,7 +51,7 @@ No signatures are published for these releases; Git tags were checked out over H
 | mockers-creative-analyst | `.claude/skills/mockers-creative-analyst/` | READY | INSTALLED BUT UNVERIFIED (no live creative data) | SAFE |
 | mockers-egypt-market | `.claude/skills/mockers-egypt-market/` | READY | INSTALLED BUT UNVERIFIED | SAFE |
 
-**Discovery check:** all 58 skill folders have valid `SKILL.md` frontmatter with `name` equal to the folder and descriptions under 1,024 characters; no duplicate names (`.claude/skills`, checked by script). Activation inside a *new* Claude Code session was not testable from this session: open a new session on this branch and type `/mockers-media-buying-director` to confirm.
+**Discovery check:** all 58 skill folders have valid `SKILL.md` frontmatter with `name` equal to the folder and descriptions under 1,024 characters; no duplicate names. **New-session check (21 Dec):** a separate headless `claude -p` process started in the repo listed `ads`, `mkt-ads`, `competitor-ad-spy` and all four `mockers-*` skills. Behaviour tests: see VALIDATION_REPORT.md.
 
 ## Leanest effective stack
 Daily use needs only: `ads` (+ CLI), `mockers-media-buying-director`, `mockers-profitability-analyst`, `conversion-tracking`, `mockers-creative-analyst`, `ad-creative`, `cro`. Everything else is on call through routing.

@@ -6,7 +6,7 @@ Companion data: [`channel_by_period.csv`](../data/channel_by_period.csv), [`meta
 ## Definitions
 - **Meta paid (UTM)**: Shopify `customerJourneySummary` visit with `utm_source` facebook/meta and `utm_medium` paid/paid_social. Not Meta's own attribution; no view-through; cross-device visits lost.
 - **Instagram bio link (organic)**: `utm_content=link_in_bio`.
-- Revenue = `currentTotalPriceSet` (after edits, includes EGP 80 shipping charged), cancelled orders excluded. EGP.
+- Revenue = `currentTotalPriceSet` (after edits; includes the EGP 80 shipping customers paid in P1; shipping was free in P3), cancelled orders excluded. EGP.
 - Periods are set by what the data shows, not by a plan: **P1** 24 Oct–13 Nov (Meta dynamic ID UTMs) · **P2** 14–25 Nov (no orders at all) · **P3** 26 Nov–21 Dec (`dec26` manual UTMs).
 
 ## Store-level results
@@ -40,7 +40,7 @@ First-visit basis (Meta started the journey): P1 10 orders / 19,161; P3 17 / 35,
 
 ## What can be concluded
 - **S** Meta ads produce about 40% of last-click orders and mainly **new** customers (11 of 12 in P3). Instagram bio-link organic traffic is equally large (10 orders, 21,023 in P3).
-- **S** P3 is better than P1 on orders/day (+42%) and AOV (+26%). This is not proof the new campaign worked (season, offers and spend all changed).
+- **S** P3 is better than P1 on orders/day (+42%) and AOV (+26%). This is not proof the new campaign worked: season, offers, spend **and free shipping** (EGP 80 paid per order in P1, free in P3) all changed at the same time.
 - **V** Two UTM conventions; joining Shopify orders to Meta ads needs both IDs and names in the Meta export.
 - **Cannot conclude:** CPA, ROAS, profitability, frequency, fatigue, audience or placement effects, learning status, delivery problems. All need the Meta export (MD-01) and Events Manager (MD-02).
 

@@ -40,7 +40,7 @@ Egyptian sarcastic-slogan apparel brand. Shopify store + catalogue scripts + gro
 - Skills in `.claude/skills/`: Claude Ads v3.0.0 (`ads`, `ads-*`), 19 marketing skills (marketing `ads` renamed `mkt-ads`), patched `competitor-ad-spy`, 4 `mockers-*` skills. Shared context `.claude/product-marketing.md`.
 - Claude Ads CLI venv is git-ignored; rebuild per session (see `media-buying/system/INSTALLATION_LOG.md`).
 - Raw order data only in `media-buying/private/` (git-ignored). Tests: `python3 -m pytest media-buying/tests -q`.
-- 60-day facts (24 Oct–21 Dec): 47 orders, EGP 92.9k, orders resumed 26 Nov; Dec 1.15 orders/day vs 0.81 Oct–Nov; ~40% of orders Meta-paid last click, mostly new buyers; EGP 80 shipping charged on every order despite "free shipping" claims; no unit costs in Shopify; COD collections not marked paid.
+- 60-day facts (24 Oct–21 Dec): 47 orders, EGP 92.9k, orders resumed 26 Nov; Dec 1.15 orders/day vs 0.81 Oct–Nov; ~40% of orders Meta-paid last click, mostly new buyers; free shipping live since late Nov (EGP 80 list price discounted to free; customers paid it up to 13 Nov); no unit costs in Shopify; COD collections not marked paid.
 - Pending from owner: Meta ad-level export, Events Manager screenshots, cost table, courier outcomes (see `media-buying/mockers/MOCKERS_REQUIRED_DATA_AND_ACCESS.md`).
 
 ## Key docs

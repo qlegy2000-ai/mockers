@@ -15,7 +15,7 @@ Source: `media-buying/data/`.
 ## Hypotheses to test (not facts)
 - Egyptian-Arabic hooks outperform English for cold audiences outside Zamalek/New Cairo-type segments.
 - COD reassurance ("افتح الشحنة قبل ما تدفع" / open before you pay) reduces purchase anxiety.
-- "Free shipping" claims must match checkout; a mismatch is a trust breaker (currently EGP 80 is charged: see root-cause RC-04).
+- Free shipping (live since about 26–29 Nov, EGP 80 list price discounted to free) lowers purchase friction; its effect is confounded with the December campaign and season.
 - Gifting angle peaks before New Year and Valentine's.
 - Price anchors (compare-at EGP 2,150 on hoodies) may be read as inflated; Egyptian consumer-protection rules on reference prices should be checked with a local adviser.
 

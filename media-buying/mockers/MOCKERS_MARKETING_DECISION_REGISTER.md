@@ -16,12 +16,12 @@ Editable data: [`../data/decision_register.csv`](../data/decision_register.csv) 
 | DEC-20261126-04 | Verify tracking before scaling | Retain, P0, not done |
 | DEC-20261126-05 | Garment rename | Implemented |
 | DEC-20261126-06/07 | One card option; rename "(staging)" theme | Not implemented; retain |
-| DEC-20261126-08 | Offer set | Revised by owner; claim/checkout mismatch found |
+| DEC-20261126-08 | Offer set | Revised by owner; free shipping live since late Nov (cost to add to the profit model) |
 | DEC-20261126-09 | 3-campaign structure | Revise: consolidate at this volume |
 | DEC-20261126-10 | Generic kill/scale thresholds | Revise: replaced by evidence rules (DAILY SOP) |
 | DEC-20261126-11 | COD refusal 10–25% | Re-labelled as unverified assumption |
 | DEC-20261221-01 | Recovery programme (this audit) | PROPOSED |
 
 ## Validated conclusions vs live hypotheses
-- **Validated:** orders/day and AOV rose from P1 to P3; Meta ads bring mostly first-time buyers; checkout charges shipping despite the free-shipping claim.
+- **Validated:** orders/day and AOV rose from P1 to P3; Meta ads bring mostly first-time buyers; shipping went from EGP 80 paid by customers to free between 14 and 29 Nov.
 - **Hypotheses:** Meta is profitable or unprofitable (unknown); policy-sensitive designs limit delivery; COD loss rate; Arabic hooks beat English.

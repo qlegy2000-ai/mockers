@@ -12,8 +12,8 @@ Dated 21 Dec 2026. Short version for skills: `.claude/product-marketing.md`.
 | 4 | Sales channels: Online Store, POS, Facebook & Instagram, TikTok | V | Admin API publications |
 | 5 | Prices EGP: hoodie 1,599 (compare-at 2,150), sweatshirt 1,499, heavy tee 930, light tee 778, regular tee 679, hat 750, duffle 968 | V | mobile PDP 21 Dec |
 | 6 | Offers live: 4-for-3 hoodies/sweatshirts until 31 Dec; free tee on 2,990+; "free delivery & COD all over Egypt" | V | site banner/PDP |
-| 7 | Shipping charged EGP 80 (one 95, 115, 205) on **every** order 24 Oct–21 Dec | V | Shopify orders |
-| 8 | Free-shipping promise vs shipping charged | C | 6 vs 7 |
+| 7 | Customers paid EGP 80–95 shipping on all 17 orders 24 Oct–13 Nov; EGP 0 on all 30 orders from 29 Nov (list price EGP 80 discounted to FREE at checkout) | V | Shopify orders (total − subtotal); mobile checkout 21 Dec |
+| 8 | Free shipping started between 14 and 29 Nov, together with the `dec26` campaign and the winter offers | V (timing) | 7 |
 | 9 | PDP "returned or exchanged within 30 days" vs refund policy "exchange only, defects within 48 h" | C | site |
 | 10 | Unit costs not stored in Shopify (0 of 77 line items) | V | Admin API |
 | 11 | Product costs, courier fees, COD fees | M | owner |
