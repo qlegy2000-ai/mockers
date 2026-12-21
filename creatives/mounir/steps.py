@@ -27,9 +27,9 @@ clean=clean+src*m
 direction=-21.0   # up-right, along the owner's markup (from the mic base)
 S0=-80.0           # sprite toes point almost straight up
 path=[];x,y=1235.0,2215.0
-for k in range(7):
-    sc=1.12-0.07*k; path.append((int(x),int(y),sc))
-    st=150*sc; x+=st*math.cos(math.radians(direction)); y+=st*math.sin(math.radians(direction))
+for k in range(6):
+    sc=1.0-0.08*k; path.append((int(x),int(y),sc))
+    st=205*sc; x+=st*math.cos(math.radians(direction)); y+=st*math.sin(math.radians(direction))
 out=clean.copy()
 for k,(x,y,s) in enumerate(path):
     op=0.95-0.065*k
@@ -43,7 +43,7 @@ for k,(x,y,s) in enumerate(path):
     cos,sin=abs(M[0,0]),abs(M[0,1]); nw,nh=int(h*sin+w*cos),int(h*cos+w*sin)
     M[0,2]+=nw/2-c[0]; M[1,2]+=nh/2-c[1]
     a=cv2.warpAffine(a,M,(nw,nh))
-    side=(-24 if k%2==0 else 24)       # small left/right stagger across the path
+    side=(42 if k%2==0 else -42)       # small left/right stagger across the path
     px=int(x+side*math.cos(math.radians(direction+90))-nw/2)
     py=int(y+side*math.sin(math.radians(direction+90))-nh/2)
     a=a*op*(0.85+0.3*np.random.rand(*a.shape))
@@ -52,7 +52,7 @@ for k,(x,y,s) in enumerate(path):
     ink=np.array([20,20,20],np.float32)*(0.8+0.4*reg.mean(2,keepdims=True)/255)
     out[py:py+nh,px:px+nw]=reg*(1-a)+ink*a
     # one thin drip on some steps
-    if k in (0,2,5):
+    if False:  # no drips (owner 21 Dec)
         dx=px+nw//2+random.randint(-10,10); dy=py+int(nh*0.8)
         L=random.randint(40,90)
         cv2.line(out,(dx,dy),(dx,dy+L),(25,25,25),3)
