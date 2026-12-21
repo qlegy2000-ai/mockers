@@ -3,7 +3,7 @@ import numpy as np, random
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 random.seed(7); np.random.seed(7)
 W,H=2160,2700
-wall=Image.open('base/wall.png').convert('RGB')
+wall=Image.open('base/wall_steps.png').convert('RGB')
 F='fonts/'
 def mask_text(txt,font,xy,anchor='la',direction=None,spacing=0):
     m=Image.new('L',(W,H),0); d=ImageDraw.Draw(m)
@@ -51,8 +51,8 @@ f3=ImageFont.truetype(F+'BigShouldersStencilDisplay.ttf',96)
 img=spray(img,mask_text('1954 – 2026',f3,(155,1420)),red,over=6)
 # Mockers touch: small, low, quiet
 f4=ImageFont.truetype(F+'BigShouldersStencilDisplay.ttf',66)
-img=spray(img,mask_text('nothing to mock today.',f4,(1380,2380),anchor='ma'),ink,opac=0.85,over=5)
+img=spray(img,mask_text('nothing to mock today.',f4,(930,1880),anchor='ra'),ink,opac=0.85,over=5)
 f5=ImageFont.truetype(F+'BigShouldersStencilDisplay.ttf',60)
-img=spray(img,mask_text('MOCKERS',f5,(150,2470),anchor='la'),ink,opac=0.7,over=4)
+img=spray(img,mask_text('MOCKERS',f5,(2010,2470),anchor='ra'),ink,opac=0.7,over=4)
 img.save('out/the_king_2160.png')
 s=img.resize((1080,1350),Image.LANCZOS); s.save('out/the_king_mounir.jpg',quality=93)
