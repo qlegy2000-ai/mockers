@@ -2,14 +2,17 @@
 import numpy as np, random
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 random.seed(7); np.random.seed(7)
-W,H=2160,2700
-wall=Image.open('base/wall_steps.png').convert('RGB')
+import os
+V=os.environ.get('VERT')=='1'   # 9:16 reel/story version
+W,H=(2160,3840) if V else (2160,2700)
+OY=680 if V else 0   # = TOP - CUT in extend916.py (760-80)
+wall=Image.open('base/wall_steps_916.png' if V else 'base/wall_steps.png').convert('RGB')
 F='fonts/'
 def mask_text(txt,font,xy,anchor='la',direction=None,spacing=0):
     m=Image.new('L',(W,H),0); d=ImageDraw.Draw(m)
     kw=dict(font=font,fill=255,anchor=anchor)
     if direction: kw['direction']=direction
-    d.text(xy,txt,**kw); return m
+    d.text((xy[0],xy[1]+OY),txt,**kw); return m
 def spray(img,mask,color,opac=0.92,over=10,drips=0):
     a=np.asarray(mask).astype(np.float32)/255
     # erode edges with noise (paint texture)
@@ -53,6 +56,11 @@ img=spray(img,mask_text('1954 – 2026',f3,(155,1420)),red,over=6)
 f4=ImageFont.truetype(F+'BigShouldersStencilDisplay.ttf',66)
 img=spray(img,mask_text('nothing to mock today.',f4,(1465,1120),anchor='ma'),ink,opac=0.85,over=5)
 f5=ImageFont.truetype(F+'BigShouldersStencilDisplay.ttf',60)
-img=spray(img,mask_text('MOCKERS',f5,(2010,2470),anchor='ra'),ink,opac=0.7,over=4)
-img.save('out/the_king_2160.png')
-s=img.resize((1080,1350),Image.LANCZOS); s.save('out/the_king_mounir.jpg',quality=93)
+tag=(2010,620-OY) if V else (2010,2470)   # vertical: top-right, clear of reel buttons/caption
+img=spray(img,mask_text('MOCKERS',f5,tag,anchor='ra'),ink,opac=0.7,over=4)
+if V:
+    img.save('out/the_king_916_2160.png')
+    img.resize((1080,1920),Image.LANCZOS).save('out/the_king_mounir_reel_story_1080x1920.jpg',quality=93)
+else:
+    img.save('out/the_king_2160.png')
+    img.resize((1080,1350),Image.LANCZOS).save('out/the_king_mounir.jpg',quality=93)
