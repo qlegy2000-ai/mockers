@@ -7,3 +7,10 @@ Print = real artwork via ../series-posts/comp.py (print_realism, SS=2); snap.py 
    IG caption: Truth in advertising. Back print sweatshirt, link in bio.
 3. SAME SHIT DIFFERENT YEAR sweatshirt Dark Blue, NYE rooftop. cx 1050 top 1520 W 600. Bar: "new year, same him 😭🎆"
    IG caption: 2027 loading... same shit. Sweatshirt, 4 for the price of 3 until 31 Dec, link in bio.
+
+## v4 (24 Dec, editorial refs, winter + duffle, new designs)
+5. IF LOST, RETURN TO THERAPIST yellow duffle alone on the airport baggage belt: "last bag on the belt. nobody's claiming him" (out/5_if_lost_carousel_v1.jpg)
+6. SORRY PRINCESS sw Beetroot + MUSIC BY FORCE sw Dark Green, back prints, two men walking away in Zamalek: "red flags, but make it a playlist" (out/6_backs_zamalek_v1.jpg)
+7. PARANOID hoodie Iron Grey, flash photo in an empty metro carriage: "he's 100% sure the whole carriage is following him" (out/7_paranoid_metro_v1.jpg)
+8. ITALIEN hoodie Purple eating koshary outside a downtown shop: "asked the koshary guy for it al dente" (out/8_italien_koshary_v1.jpg)
+9. WORD FILTER sw Offwhite at a shocked family dinner: "someone asked her when she's getting married" (out/9_word_filter_dinner_v1.jpg)
