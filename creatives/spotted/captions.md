@@ -27,3 +27,4 @@ film.py = editorial finish (grain + light vignette, no bar).
 - 5 IF LOST duffle: print re-centred between the straps, on the bag axis (-2 deg). Bar: "even the bag has abandonment issues" 🧳🥲
 - 6 SORRY PRINCESS (left man only, Beetroot sw back, W 255 top 950 cx 615): "Red flag, river view."
 - 8 OLD PEOPLE hoodie Purple, woman mid 30s on the tiny bike (W 220 top 880 cx 1090): "Mid-life crisis, but make it cute."
+- 8 REEL v4 (owner 24 Dec): no palm trees, blue-hour light, 9:16 = out/8_old_people_bike_reel_1080x1920.jpg (scene Canva MAHeqLPrIrI, scratch page 85; print W 250 top 1455 = hood V 1310 + ~0.15 x gw, cx 1088)
