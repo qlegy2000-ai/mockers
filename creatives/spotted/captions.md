@@ -22,3 +22,8 @@ Print = real artwork via ../series-posts/comp.py (print_realism, SS=2); snap.py 
 8. ITALIEN hoodie Purple on a tiny kid's bike with a basket + blanket (E.T. nod), low angle Cairo street at golden hour (out/8_italien_bike_v2.jpg; MAHephPAipg). IG: "Phone home? He'd rather order pasta."
 9. WORD FILTER sw Offwhite, flash shot on a cracked leather sofa, landline phone, cap (out/9_word_filter_couch_v2.jpg; MAHepv52L04). IG: "On the phone with the aunties. Nobody is safe."
 film.py = editorial finish (grain + light vignette, no bar).
+
+## v6 (24 Dec, owner edits)
+- 5 IF LOST duffle: print re-centred between the straps, on the bag axis (-2 deg). Bar: "even the bag has abandonment issues" 🧳🥲
+- 6 SORRY PRINCESS (left man only, Beetroot sw back, W 255 top 950 cx 615): "Red flag, river view."
+- 8 OLD PEOPLE hoodie Purple, woman mid 30s on the tiny bike (W 220 top 880 cx 1090): "Mid-life crisis, but make it cute."
