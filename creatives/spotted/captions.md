@@ -14,3 +14,11 @@ Print = real artwork via ../series-posts/comp.py (print_realism, SS=2); snap.py 
 7. PARANOID hoodie Iron Grey, flash photo in an empty metro carriage: "he's 100% sure the whole carriage is following him" (out/7_paranoid_metro_v1.jpg)
 8. ITALIEN hoodie Purple eating koshary outside a downtown shop: "asked the koshary guy for it al dente" (out/8_italien_koshary_v1.jpg)
 9. WORD FILTER sw Offwhite at a shocked family dinner: "someone asked her when she's getting married" (out/9_word_filter_dinner_v1.jpg)
+
+## v5 (24 Dec, owner: keep the duffle, new line on it; rest in the refs' shot style = editorial film/flash, no caption bars)
+5. Duffle unchanged, new bar line: "even the bag has abandonment issues" 🧳🥲 (out/5_if_lost_carousel_v2.jpg)
+6. SORRY PRINCESS sw Beetroot + MUSIC BY FORCE sw Dark Green back prints, night flash on the Nile Corniche railing (out/6_backs_corniche_v2.jpg; scene MAHepvmMpaQ). IG: "Two red flags, one view."
+7. PARANOID hoodie Iron Grey, B&W collage with a flat yellow #FBCD06 lamp beam like an interrogation light (out/7_paranoid_lamp_v2.jpg; MAHepmHJjZo). IG: "Under investigation. By himself."
+8. ITALIEN hoodie Purple on a tiny kid's bike with a basket + blanket (E.T. nod), low angle Cairo street at golden hour (out/8_italien_bike_v2.jpg; MAHephPAipg). IG: "Phone home? He'd rather order pasta."
+9. WORD FILTER sw Offwhite, flash shot on a cracked leather sofa, landline phone, cap (out/9_word_filter_couch_v2.jpg; MAHepv52L04). IG: "On the phone with the aunties. Nobody is safe."
+film.py = editorial finish (grain + light vignette, no bar).
