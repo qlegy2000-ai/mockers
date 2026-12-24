@@ -28,3 +28,4 @@ film.py = editorial finish (grain + light vignette, no bar).
 - 6 SORRY PRINCESS (left man only, Beetroot sw back, W 255 top 950 cx 615): "Red flag, river view."
 - 8 OLD PEOPLE hoodie Purple, woman mid 30s on the tiny bike (W 220 top 880 cx 1090): "Mid-life crisis, but make it cute."
 - 8 REEL v4 (owner 24 Dec): no palm trees, blue-hour light, 9:16 = out/8_old_people_bike_reel_1080x1920.jpg (scene Canva MAHeqLPrIrI, scratch page 85; print W 250 top 1455 = hood V 1310 + ~0.15 x gw, cx 1088)
+- REELS 24 Dec (owner: low resolution, make reel size, funnier bag line): 5 out/5_if_lost_carousel_reel.jpg (new sharp 9:16 scene Canva MAHeqOJpugA, base/carousel_reel.png 2160x3840, print W 505 cx 1259 cy 1928 -3 deg between straps 930/1588; bar 0.20 "it's my wife's bag. still deciding if i pick it up" 🧳😶); 6 out/6_sorry_princess_corniche_reel.jpg (scene MAHeqAOD23Q, W 345 top 1320 cx 920 = same torso ratios as v3). snap.py REEL=1 = 1080x1920, no blur, light grain.
