@@ -3,87 +3,110 @@
   "main": {
    "type": "mk-bulk-orders",
    "blocks": {
-    "tote": {
-     "type": "item",
-     "settings": {
-      "label": "Black Tote Bag",
-      "note": "100% cotton gabardine, deep black",
-      "product": "old-people-tote-bag",
-      "media_pos": 1,
-      "moq": 25
-     }
-    },
-    "hat": {
-     "type": "item",
-     "settings": {
-      "label": "Double-Sided Bucket Hat",
-      "note": "Reversible, two looks in one",
-      "product": "bad-influence-bucket-hats",
-      "media_pos": 2,
-      "moq": 20
-     }
-    },
-    "rf": {
-     "type": "item",
-     "settings": {
-      "label": "Regular Fit T-Shirt",
-      "note": "Classic everyday fit",
-      "product": "people-in-a-bag-regular-fit-t-shirt",
-      "media_pos": 2,
-      "moq": 25
-     }
-    },
     "hv": {
      "type": "item",
      "settings": {
-      "label": "Oversized Heavy Premium T-Shirt",
-      "note": "Thick, boxy, premium cotton",
-      "product": "people-in-a-bag-oversized-heavy-premium-tshirt",
-      "media_pos": 2,
-      "moq": 25
+      "label": "Oversized Heavy Premium T-shirt",
+      "note": "94% Egyptian cotton|Structured, high-end heavyweight feel|Holds its shape wash after wash|Premium base for print or embroidery",
+      "moq": 20,
+      "moq_mode": "per_colour",
+      "image_url": "https://cdn.shopify.com/s/files/1/0586/9777/7194/files/b2b_heavy_white.jpg?v=1798211641",
+      "media_pos": 1
      }
     },
     "ls": {
      "type": "item",
      "settings": {
-      "label": "Oversized Light-Soft T-Shirt",
-      "note": "Light, soft, relaxed oversized",
-      "product": "people-in-a-bag-oversized-light-soft-tshirt",
-      "media_pos": 2,
-      "moq": 25
+      "label": "Oversized Light-Soft T-shirt",
+      "note": "98% Egyptian cotton|Soft, light and breathable|Relaxed oversized drape|Easy everyday wear, all year",
+      "moq": 20,
+      "moq_mode": "per_colour",
+      "image_url": "https://cdn.shopify.com/s/files/1/0586/9777/7194/files/b2b_lightsoft_black.jpg?v=1798211647",
+      "media_pos": 1
+     }
+    },
+    "rf": {
+     "type": "item",
+     "settings": {
+      "label": "Regular Fit T-shirt",
+      "note": "98% Egyptian cotton|Classic clean fit|Soft and breathable|Great for teams, events and uniforms",
+      "moq": 20,
+      "moq_mode": "per_colour",
+      "image_url": "https://cdn.shopify.com/s/files/1/0586/9777/7194/files/b2b_regular_white.jpg?v=1798211650",
+      "media_pos": 1
      }
     },
     "hd": {
      "type": "item",
      "settings": {
       "label": "Oversized Hoodie",
-      "note": "Heavy fleece, no drawstrings",
-      "product": "people-in-a-bag-hoodie",
-      "media_pos": 1,
-      "moq": 15
+      "note": "Heavy, warm fleece|Relaxed oversized fit|Clean hood, no drawstrings|Kangaroo pocket",
+      "moq": 15,
+      "moq_mode": "per_colour",
+      "image_url": "https://cdn.shopify.com/s/files/1/0586/9777/7194/files/b2b_hoodie_black.jpg?v=1798211644",
+      "media_pos": 1
      }
     },
     "sw": {
      "type": "item",
      "settings": {
       "label": "Oversized Sweatshirt",
-      "note": "Heavy fleece crewneck",
-      "product": "people-in-a-bag-sweatshirt",
-      "media_pos": 1,
-      "moq": 15
+      "note": "Heavy, warm fleece|Relaxed oversized fit|Ribbed cuffs and hem|Clean crew neck",
+      "moq": 15,
+      "moq_mode": "per_colour",
+      "image_url": "https://cdn.shopify.com/s/files/1/0586/9777/7194/files/b2b_sweatshirt_black.jpg?v=1798211653",
+      "media_pos": 1
+     }
+    },
+    "tote": {
+     "type": "item",
+     "settings": {
+      "label": "Tote Bag",
+      "note": "100% cotton gabardine|Deep black, premium finish|For work, college, gym and travel",
+      "moq": 25,
+      "moq_mode": "per_colour",
+      "image_url": "https://cdn.shopify.com/s/files/1/0586/9777/7194/files/b2b_tote_black.jpg?v=1798211656",
+      "media_pos": 1
+     }
+    },
+    "hat": {
+     "type": "item",
+     "settings": {
+      "label": "Double-Face Bucket Hat",
+      "note": "Reversible: two looks in one|Mix colours in one order",
+      "moq": 50,
+      "moq_mode": "total",
+      "image_url": "https://cdn.shopify.com/s/files/1/0586/9777/7194/files/b2b_hat_blackwhite.jpg?v=1798212815",
+      "media_pos": 1
+     }
+    },
+    "flask": {
+     "type": "item",
+     "settings": {
+      "label": "Matte Black Thermal Flask",
+      "note": "Stainless steel, insulated|Keeps drinks hot or cold|Matte black finish|Mix colours in one order",
+      "moq": 35,
+      "moq_mode": "total",
+      "image_url": "https://cdn.shopify.com/s/files/1/0586/9777/7194/files/b2b_flask_black.jpg?v=1798212812",
+      "media_pos": 1
      }
     }
    },
    "block_order": [
-    "tote",
-    "hat",
-    "rf",
     "hv",
     "ls",
+    "rf",
     "hd",
-    "sw"
+    "sw",
+    "tote",
+    "hat",
+    "flask"
    ],
-   "settings": {}
+   "settings": {
+    "points": "Your logo or artwork|DTF, embroidery, UV or digital print|Made to order in Egypt|Delivery all over Egypt",
+    "colour_note": "Shown in black and white. All item colours are available upon request: tell us the colours and quantity per colour in the notes below.",
+    "lead": "<p>Plain premium blanks for your team, event or brand, printed your way. Pick the items and quantities below and we'll send you a quote within 24 hours.</p>"
+   }
   }
  },
  "order": [

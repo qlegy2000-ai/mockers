@@ -18,7 +18,7 @@
 .mk-b2b__img img{width:100%;height:100%;object-fit:cover;display:block}
 .mk-b2b__body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
 .mk-b2b__name{font-family:Fredoka,sans-serif;font-size:18px;font-weight:600}
-.mk-b2b__note{font-size:13px;color:#a9a49a;line-height:1.4}
+.mk-b2b__note{font-size:13px;color:#a9a49a;line-height:1.45;margin:0;padding-left:16px}.mk-b2b__colnote{background:#1c1c1c;border-left:3px solid #FBCD06;border-radius:8px;padding:10px 14px;font-size:14px;margin:-18px 0 30px}
 .mk-b2b__moq{font-size:13px;color:#FBCD06;font-weight:600}
 .mk-b2b__qty{display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:8px}
 .mk-b2b__qty button{flex:0 0 38px;width:38px;padding:0;height:38px;border-radius:10px;border:1px solid #444;background:#121212;color:#fff;font-size:20px;cursor:pointer}
@@ -54,18 +54,19 @@
     {%- for b in section.blocks -%}
       {%- assign p = b.settings.product -%}
       {%- assign idx = b.settings.media_pos | minus: 1 -%}
-      <div class="mk-b2b__item" data-moq="{{ b.settings.moq }}" data-name="{{ b.settings.label | escape }}" {{ b.shopify_attributes }}>
-        <div class="mk-b2b__img">{%- if p and p.media.size > 0 -%}{%- assign m = p.media[idx] | default: p.media[0] -%}<img src="{{ m.preview_image | image_url: width: 600 }}" alt="{{ b.settings.label | escape }}" loading="lazy">{%- endif -%}</div>
+      <div class="mk-b2b__item" data-moq="{{ b.settings.moq }}" data-name="{{ b.settings.label | escape }}" data-mode="{{ b.settings.moq_mode }}" {{ b.shopify_attributes }}>
+        <div class="mk-b2b__img">{%- if b.settings.image_url != blank -%}<img src="{{ b.settings.image_url }}" alt="{{ b.settings.label | escape }}" loading="lazy">{%- elsif p and p.media.size > 0 -%}{%- assign m = p.media[idx] | default: p.media[0] -%}<img src="{{ m.preview_image | image_url: width: 600 }}" alt="{{ b.settings.label | escape }}" loading="lazy">{%- endif -%}</div>
         <div class="mk-b2b__body">
           <div class="mk-b2b__name">{{ b.settings.label }}</div>
-          <div class="mk-b2b__note">{{ b.settings.note }}</div>
-          <div class="mk-b2b__moq">Minimum {{ b.settings.moq }} pcs</div>
+          {%- assign nts = b.settings.note | split: '|' -%}<ul class="mk-b2b__note">{% for n in nts %}<li>{{ n | strip }}</li>{% endfor %}</ul>
+          <div class="mk-b2b__moq">Minimum {{ b.settings.moq }} pcs {% if b.settings.moq_mode == 'per_colour' %}per colour{% else %}(colours can be mixed){% endif %}</div>
           <div class="mk-b2b__qty"><button type="button" data-d="-1" aria-label="less">−</button><input type="number" inputmode="numeric" min="0" step="1" value="0" name="contact[Qty - {{ b.settings.label | escape }}]" aria-label="{{ b.settings.label | escape }} quantity"><button type="button" data-d="1" aria-label="more">+</button></div>
           <div class="mk-b2b__err"></div>
         </div>
       </div>
     {%- endfor -%}
     </div>
+    <div class="mk-b2b__colnote">{{ section.settings.colour_note }}</div>
 
     <h2>2. Tell us about you</h2>
     <div class="mk-b2b__fields">
@@ -73,9 +74,9 @@
       <div><label for="b2b-cp">Contact person *</label><input id="b2b-cp" name="contact[Contact person]" required autocomplete="name"></div>
       <div><label for="b2b-em">Email *</label><input id="b2b-em" type="email" name="contact[email]" required autocomplete="email"></div>
       <div><label for="b2b-ph">Phone / WhatsApp *</label><input id="b2b-ph" type="tel" name="contact[Phone]" required autocomplete="tel"></div>
-      <div><label for="b2b-pr">Print</label><select id="b2b-pr" name="contact[Print]"><option>Mockers designs</option><option>Our company logo / artwork</option><option>Both</option><option>Not sure yet</option></select></div>
+      <div><label for="b2b-pr">Printing method *</label><select id="b2b-pr" name="contact[Printing method]" required><option value="" disabled selected>Choose your printing</option><option>DTF</option><option>Embroidery</option><option>UV</option><option>Digital</option></select></div>
       <div><label for="b2b-dt">Needed by</label><input id="b2b-dt" type="date" name="contact[Needed by]"></div>
-      <div class="full"><label for="b2b-nt">Colours, sizes, designs, anything else</label><textarea id="b2b-nt" name="contact[body]" placeholder="e.g. 40 black hoodies with our logo, sizes M-XL, for a team offsite"></textarea></div>
+      <div class="full"><label for="b2b-nt">Colours (qty per colour), sizes, artwork</label><textarea id="b2b-nt" name="contact[body]" placeholder="Colours and quantity per colour, sizes, logo / artwork, anything else. e.g. 20 black + 20 white Heavy tees, sizes M-XL"></textarea></div>
     </div>
     <div class="mk-b2b__sum" id="mk-b2b-sum">No items yet: add a quantity above.</div>
     <input type="hidden" name="contact[Order summary]" id="mk-b2b-sumf">
@@ -87,7 +88,7 @@
   var f=document.getElementById('mk-b2b-form'); if(!f) return;
   var items=[].slice.call(f.querySelectorAll('.mk-b2b__item'));
   function check(it){var q=parseInt(it.querySelector('input').value,10)||0,m=parseInt(it.dataset.moq,10)||0,e=it.querySelector('.mk-b2b__err');
-    it.classList.toggle('is-on',q>=m&&q>0);var bad=q>0&&q<m;it.classList.toggle('is-bad',bad);e.textContent=bad?('Minimum is '+m+' pcs'):'';return {q:q,bad:bad};}
+    it.classList.toggle('is-on',q>=m&&q>0);var bad=q>0&&q<m;it.classList.toggle('is-bad',bad);e.textContent=bad?('Minimum is '+m+' pcs'+(it.dataset.mode==='per_colour'?' per colour':'')):'';return {q:q,bad:bad};}
   function sum(){var l=[],t=0;items.forEach(function(it){var r=check(it);if(r.q>0){l.push(it.dataset.name+': '+r.q);t+=r.q;}});
     var s=document.getElementById('mk-b2b-sum');s.innerHTML=l.length?(l.join('<br>')+'<br><b>Total: '+t+' pcs</b>'):'No items yet: add a quantity above.';
     document.getElementById('mk-b2b-sumf').value=l.join(' | ')+(l.length?' | Total '+t:'');}
@@ -105,14 +106,17 @@
 {"name":"M to Be bulk orders","settings":[
 {"type":"text","id":"kicker","label":"Kicker","default":"M to Be · Mockers to Be"},
 {"type":"text","id":"title","label":"Title","default":"Bulk orders"},
-{"type":"richtext","id":"lead","label":"Intro","default":"<p>Team merch, events, gifts, uniforms that people actually want to wear. Pick the items and quantities below and we'll send you a quote within 24 hours.</p>"},
-{"type":"text","id":"points","label":"Points (split with |)","default":"Our designs or your logo|Made to order in Egypt|Mix sizes & colours|Delivery all over Egypt"},
+{"type":"richtext","id":"lead","label":"Intro","default":"<p>Plain premium blanks for your team, event or brand, printed your way. Pick the items and quantities below and we'll send you a quote within 24 hours.</p>"},
+{"type":"text","id":"points","label":"Points (split with |)","default":"Your logo or artwork|DTF, embroidery, UV or digital print|Made to order in Egypt|Delivery all over Egypt"},
+{"type":"text","id":"colour_note","label":"Colour note","default":"Shown in black and white. All item colours are available upon request: tell us the colours and quantity per colour in the notes below."},
 {"type":"text","id":"button","label":"Button","default":"Request a quote"},
 {"type":"text","id":"ok_title","label":"Success title","default":"Got it. Your team is about to look better."},
 {"type":"text","id":"ok_text","label":"Success text","default":"We'll reply with a quote within 24 hours."}],
 "blocks":[{"type":"item","name":"Item","settings":[
 {"type":"text","id":"label","label":"Item name"},
-{"type":"text","id":"note","label":"Short note"},
+{"type":"text","id":"note","label":"Selling points (split with |)"},
+{"type":"select","id":"moq_mode","label":"MOQ counts","options":[{"value":"per_colour","label":"Per colour"},{"value":"total","label":"Total (mixed colours)"}],"default":"per_colour"},
+{"type":"text","id":"image_url","label":"Photo URL (overrides product photo)"},
 {"type":"number","id":"moq","label":"Minimum order quantity","default":20},
 {"type":"product","id":"product","label":"Product for the photo"},
 {"type":"range","id":"media_pos","label":"Photo number","min":1,"max":5,"step":1,"default":1}]}],
