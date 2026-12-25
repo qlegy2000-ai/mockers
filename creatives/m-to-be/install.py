@@ -15,7 +15,7 @@ if '--menu' not in sys.argv:
     print(gql(M, {"t": t, "f": files}))
     if not ex:
         print(gql('mutation($p:PageCreateInput!){ pageCreate(page:$p){ page{ id handle } userErrors{ field message } } }',
-              {"p": {"title": "M to Be | Bulk Orders", "handle": "m-to-be", "templateSuffix": "m-to-be", "isPublished": True, "body": ""}}))
+              {"p": {"title": "MtoB | Bulk Orders", "handle": "m-to-be", "templateSuffix": "m-to-be", "isPublished": True, "body": ""}}))
 else:
     m = [x for x in gql('{ menus(first:20){ nodes{ id handle title items{ title url type resourceId items{ title url type resourceId } } } } }')["menus"]["nodes"] if x["handle"] == "main-menu"][0]
     assert not any(i["title"].startswith("M to Be") for i in m["items"])
