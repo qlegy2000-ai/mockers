@@ -1,0 +1,120 @@
+{%- comment -%} M to Be (Mockers to Be): bulk / corporate order form. Sends a Shopify contact email. MOQ per item = block setting. {%- endcomment -%}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+.mk-b2b{background:#121212;color:#f4f1ea;padding:56px 18px 72px;font-family:inherit}
+.mk-b2b *{box-sizing:border-box}
+.mk-b2b__in{max-width:1080px;margin:0 auto}
+.mk-b2b h1{font-family:Fredoka,sans-serif;color:#FBCD06;font-size:clamp(38px,7vw,68px);line-height:1;margin:0 0 6px;letter-spacing:.5px}
+.mk-b2b__kick{font-family:Fredoka,sans-serif;font-size:15px;letter-spacing:3px;text-transform:uppercase;color:#bdb8ad;margin:0 0 18px}
+.mk-b2b__lead{font-size:17px;line-height:1.55;max-width:680px;margin:0 0 10px}
+.mk-b2b__pts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 34px;padding:0;list-style:none}
+.mk-b2b__pts li{border:1px solid #3a3a3a;border-radius:999px;padding:7px 14px;font-size:14px}
+.mk-b2b h2{font-family:Fredoka,sans-serif;font-size:24px;color:#FBCD06;margin:0 0 14px}
+.mk-b2b__grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-bottom:34px}
+.mk-b2b__item{background:#1c1c1c;border:1px solid #2c2c2c;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s}
+.mk-b2b__item.is-on{border-color:#FBCD06}
+.mk-b2b__item.is-bad{border-color:#e5484d}
+.mk-b2b__img{aspect-ratio:4/5;background:#222;overflow:hidden}
+.mk-b2b__img img{width:100%;height:100%;object-fit:cover;display:block}
+.mk-b2b__body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.mk-b2b__name{font-family:Fredoka,sans-serif;font-size:18px;font-weight:600}
+.mk-b2b__note{font-size:13px;color:#a9a49a;line-height:1.4}
+.mk-b2b__moq{font-size:13px;color:#FBCD06;font-weight:600}
+.mk-b2b__qty{display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:8px}
+.mk-b2b__qty button{flex:0 0 38px;width:38px;padding:0;height:38px;border-radius:10px;border:1px solid #444;background:#121212;color:#fff;font-size:20px;cursor:pointer}
+.mk-b2b__qty input{width:100%;height:38px;border-radius:10px;border:1px solid #444;background:#121212;color:#fff;text-align:center;font-size:16px}
+.mk-b2b__err{font-size:12px;color:#ff7b7f;min-height:15px}
+.mk-b2b__fields{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}
+.mk-b2b__fields .full{grid-column:1/-1}
+.mk-b2b label{display:block;font-size:13px;color:#bdb8ad;margin-bottom:6px}
+.mk-b2b__fields input,.mk-b2b__fields select,.mk-b2b__fields textarea{width:100%;background:#1c1c1c;border:1px solid #3a3a3a;border-radius:10px;color:#fff;padding:12px;font-size:16px;font-family:inherit}
+.mk-b2b__fields textarea{min-height:110px;resize:vertical}
+.mk-b2b__sum{background:#1c1c1c;border-radius:12px;padding:14px;margin:6px 0 16px;font-size:15px;line-height:1.6}
+.mk-b2b__send{width:100%;background:#FBCD06;color:#121212;border:0;border-radius:12px;padding:16px;font-family:Fredoka,sans-serif;font-size:20px;font-weight:700;cursor:pointer}
+.mk-b2b__ok{background:#1c1c1c;border:1px solid #FBCD06;border-radius:14px;padding:22px;font-size:17px;margin-bottom:26px}
+.mk-b2b__ok strong{font-family:Fredoka,sans-serif;color:#FBCD06;font-size:22px;display:block;margin-bottom:6px}
+.mk-b2b__bad{color:#ff7b7f;margin-bottom:12px}
+@media(max-width:640px){.mk-b2b__fields{grid-template-columns:1fr}.mk-b2b__grid{grid-template-columns:1fr 1fr;gap:10px}.mk-b2b__name{font-size:15px}.mk-b2b__note{display:none}}
+</style>
+<div class="mk-b2b"><div class="mk-b2b__in">
+  <p class="mk-b2b__kick">{{ section.settings.kicker }}</p>
+  <h1>{{ section.settings.title }}</h1>
+  <div class="mk-b2b__lead">{{ section.settings.lead }}</div>
+  {%- assign pts = section.settings.points | split: '|' -%}<ul class="mk-b2b__pts">{% for p in pts %}<li>{{ p | strip }}</li>{% endfor %}</ul>
+
+  {%- form 'contact', id: 'mk-b2b-form', class: 'mk-b2b__form' -%}
+    {%- if form.posted_successfully? -%}
+      <div class="mk-b2b__ok"><strong>{{ section.settings.ok_title }}</strong>{{ section.settings.ok_text }}</div>
+    {%- endif -%}
+    {%- if form.errors -%}<div class="mk-b2b__bad">{{ form.errors | default_errors }}</div>{%- endif -%}
+    <input type="hidden" name="contact[Form]" value="M to Be bulk order">
+
+    <h2>1. Pick your items</h2>
+    <div class="mk-b2b__grid">
+    {%- for b in section.blocks -%}
+      {%- assign p = b.settings.product -%}
+      {%- assign idx = b.settings.media_pos | minus: 1 -%}
+      <div class="mk-b2b__item" data-moq="{{ b.settings.moq }}" data-name="{{ b.settings.label | escape }}" {{ b.shopify_attributes }}>
+        <div class="mk-b2b__img">{%- if p and p.media.size > 0 -%}{%- assign m = p.media[idx] | default: p.media[0] -%}<img src="{{ m.preview_image | image_url: width: 600 }}" alt="{{ b.settings.label | escape }}" loading="lazy">{%- endif -%}</div>
+        <div class="mk-b2b__body">
+          <div class="mk-b2b__name">{{ b.settings.label }}</div>
+          <div class="mk-b2b__note">{{ b.settings.note }}</div>
+          <div class="mk-b2b__moq">Minimum {{ b.settings.moq }} pcs</div>
+          <div class="mk-b2b__qty"><button type="button" data-d="-1" aria-label="less">−</button><input type="number" inputmode="numeric" min="0" step="1" value="0" name="contact[Qty - {{ b.settings.label | escape }}]" aria-label="{{ b.settings.label | escape }} quantity"><button type="button" data-d="1" aria-label="more">+</button></div>
+          <div class="mk-b2b__err"></div>
+        </div>
+      </div>
+    {%- endfor -%}
+    </div>
+
+    <h2>2. Tell us about you</h2>
+    <div class="mk-b2b__fields">
+      <div><label for="b2b-co">Company name *</label><input id="b2b-co" name="contact[Company name]" required autocomplete="organization"></div>
+      <div><label for="b2b-cp">Contact person *</label><input id="b2b-cp" name="contact[Contact person]" required autocomplete="name"></div>
+      <div><label for="b2b-em">Email *</label><input id="b2b-em" type="email" name="contact[email]" required autocomplete="email"></div>
+      <div><label for="b2b-ph">Phone / WhatsApp *</label><input id="b2b-ph" type="tel" name="contact[Phone]" required autocomplete="tel"></div>
+      <div><label for="b2b-pr">Print</label><select id="b2b-pr" name="contact[Print]"><option>Mockers designs</option><option>Our company logo / artwork</option><option>Both</option><option>Not sure yet</option></select></div>
+      <div><label for="b2b-dt">Needed by</label><input id="b2b-dt" type="date" name="contact[Needed by]"></div>
+      <div class="full"><label for="b2b-nt">Colours, sizes, designs, anything else</label><textarea id="b2b-nt" name="contact[body]" placeholder="e.g. 40 black hoodies with our logo, sizes M-XL, for a team offsite"></textarea></div>
+    </div>
+    <div class="mk-b2b__sum" id="mk-b2b-sum">No items yet: add a quantity above.</div>
+    <input type="hidden" name="contact[Order summary]" id="mk-b2b-sumf">
+    <button class="mk-b2b__send" type="submit">{{ section.settings.button }}</button>
+  {%- endform -%}
+</div></div>
+<script>
+(function(){
+  var f=document.getElementById('mk-b2b-form'); if(!f) return;
+  var items=[].slice.call(f.querySelectorAll('.mk-b2b__item'));
+  function check(it){var q=parseInt(it.querySelector('input').value,10)||0,m=parseInt(it.dataset.moq,10)||0,e=it.querySelector('.mk-b2b__err');
+    it.classList.toggle('is-on',q>=m&&q>0);var bad=q>0&&q<m;it.classList.toggle('is-bad',bad);e.textContent=bad?('Minimum is '+m+' pcs'):'';return {q:q,bad:bad};}
+  function sum(){var l=[],t=0;items.forEach(function(it){var r=check(it);if(r.q>0){l.push(it.dataset.name+': '+r.q);t+=r.q;}});
+    var s=document.getElementById('mk-b2b-sum');s.innerHTML=l.length?(l.join('<br>')+'<br><b>Total: '+t+' pcs</b>'):'No items yet: add a quantity above.';
+    document.getElementById('mk-b2b-sumf').value=l.join(' | ')+(l.length?' | Total '+t:'');}
+  items.forEach(function(it){var i=it.querySelector('input');
+    it.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){var q=parseInt(i.value,10)||0,m=parseInt(it.dataset.moq,10)||1,d=+b.dataset.d;
+      q=d>0?(q<m?m:q+1):(q<=m?0:q-1);i.value=q;sum();});});
+    i.addEventListener('input',sum);});
+  f.addEventListener('submit',function(ev){sum();var any=false,bad=null;items.forEach(function(it){var r=check(it);if(r.q>0)any=true;if(r.bad&&!bad)bad=it;});
+    if(!any){ev.preventDefault();alert('Add a quantity for at least one item.');items[0].scrollIntoView({behavior:'smooth',block:'center'});return;}
+    if(bad){ev.preventDefault();bad.scrollIntoView({behavior:'smooth',block:'center'});}});
+  sum();
+})();
+</script>
+{% schema %}
+{"name":"M to Be bulk orders","settings":[
+{"type":"text","id":"kicker","label":"Kicker","default":"M to Be · Mockers to Be"},
+{"type":"text","id":"title","label":"Title","default":"Bulk orders"},
+{"type":"richtext","id":"lead","label":"Intro","default":"<p>Team merch, events, gifts, uniforms that people actually want to wear. Pick the items and quantities below and we'll send you a quote within 24 hours.</p>"},
+{"type":"text","id":"points","label":"Points (split with |)","default":"Our designs or your logo|Made to order in Egypt|Mix sizes & colours|Delivery all over Egypt"},
+{"type":"text","id":"button","label":"Button","default":"Request a quote"},
+{"type":"text","id":"ok_title","label":"Success title","default":"Got it. Your team is about to look better."},
+{"type":"text","id":"ok_text","label":"Success text","default":"We'll reply with a quote within 24 hours."}],
+"blocks":[{"type":"item","name":"Item","settings":[
+{"type":"text","id":"label","label":"Item name"},
+{"type":"text","id":"note","label":"Short note"},
+{"type":"number","id":"moq","label":"Minimum order quantity","default":20},
+{"type":"product","id":"product","label":"Product for the photo"},
+{"type":"range","id":"media_pos","label":"Photo number","min":1,"max":5,"step":1,"default":1}]}],
+"presets":[{"name":"M to Be bulk orders"}]}
+{% endschema %}

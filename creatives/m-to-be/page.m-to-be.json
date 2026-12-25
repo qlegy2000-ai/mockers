@@ -1,0 +1,92 @@
+{
+ "sections": {
+  "main": {
+   "type": "mk-bulk-orders",
+   "blocks": {
+    "tote": {
+     "type": "item",
+     "settings": {
+      "label": "Black Tote Bag",
+      "note": "100% cotton gabardine, deep black",
+      "product": "old-people-tote-bag",
+      "media_pos": 1,
+      "moq": 25
+     }
+    },
+    "hat": {
+     "type": "item",
+     "settings": {
+      "label": "Double-Sided Bucket Hat",
+      "note": "Reversible, two looks in one",
+      "product": "bad-influence-bucket-hats",
+      "media_pos": 2,
+      "moq": 20
+     }
+    },
+    "rf": {
+     "type": "item",
+     "settings": {
+      "label": "Regular Fit T-Shirt",
+      "note": "Classic everyday fit",
+      "product": "people-in-a-bag-regular-fit-t-shirt",
+      "media_pos": 2,
+      "moq": 25
+     }
+    },
+    "hv": {
+     "type": "item",
+     "settings": {
+      "label": "Oversized Heavy Premium T-Shirt",
+      "note": "Thick, boxy, premium cotton",
+      "product": "people-in-a-bag-oversized-heavy-premium-tshirt",
+      "media_pos": 2,
+      "moq": 25
+     }
+    },
+    "ls": {
+     "type": "item",
+     "settings": {
+      "label": "Oversized Light-Soft T-Shirt",
+      "note": "Light, soft, relaxed oversized",
+      "product": "people-in-a-bag-oversized-light-soft-tshirt",
+      "media_pos": 2,
+      "moq": 25
+     }
+    },
+    "hd": {
+     "type": "item",
+     "settings": {
+      "label": "Oversized Hoodie",
+      "note": "Heavy fleece, no drawstrings",
+      "product": "people-in-a-bag-hoodie",
+      "media_pos": 1,
+      "moq": 15
+     }
+    },
+    "sw": {
+     "type": "item",
+     "settings": {
+      "label": "Oversized Sweatshirt",
+      "note": "Heavy fleece crewneck",
+      "product": "people-in-a-bag-sweatshirt",
+      "media_pos": 1,
+      "moq": 15
+     }
+    }
+   },
+   "block_order": [
+    "tote",
+    "hat",
+    "rf",
+    "hv",
+    "ls",
+    "hd",
+    "sw"
+   ],
+   "settings": {}
+  }
+ },
+ "order": [
+  "main"
+ ]
+}
