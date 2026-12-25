@@ -1,9 +1,9 @@
-"""25 Dec (owner 'link name is MtoB Bulk orders'): rename the main-menu item. Dry run by default; --run applies."""
+"""25 Dec (owner 'link name is MtoB Bulk orders; later M2B Bulk orders'): rename the main-menu item. Dry run by default; --run applies."""
 import sys, json
 sys.path.insert(0, '/home/user/mockers')
 from shopify_upload_file import gql
 RUN = '--run' in sys.argv
-NEW = "MtoB Bulk orders"
+NEW = "M2B Bulk orders"
 m = gql('{ menus(first:10, query:"handle:main-menu"){ nodes{ id handle title items{ id title url type resourceId tags items{ id title url type resourceId tags items{ id title url type resourceId tags } } } } } }')["menus"]["nodes"]
 m = [x for x in m if x["handle"] == "main-menu"][0]
 def clean(it):
