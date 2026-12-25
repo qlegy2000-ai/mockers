@@ -217,3 +217,4 @@ Role: performance marketing manager for MOCKERS. Goal = profitable Shopify sales
 - **25 Dec (owner 'Outside make it M2B instead of MtoB'):** main-menu link now 'M2B Bulk orders' (rename_link.py; sub-menus intact). Inside the page unchanged: 'MtoB · Mockers to Business', title 'MtoB | Bulk Orders'.
 - **25 Dec (owner 'Change MTOB to M2B'):** page now M2B everywhere: kicker 'M2B · Mockers to Business', page/tab title 'M2B | Bulk Orders', menu 'M2B Bulk orders'. No 'MtoB' left on the live page (curl check).
 - **25 Dec M2B form test (owner 'Send test request'): NOT sent.** From this container Shopify's contact form needs hCaptcha (js.hcaptcha.com blocked by the network) and a direct POST to /contact returns 403 (bot protection). Form fields + MOQ checks work in the browser; owner to send one real test from a phone.
+- **25 Dec: M2B form VERIFIED by owner** (real test from phone: email arrived with all fields). Page done; MOQs are the owner's real numbers.
