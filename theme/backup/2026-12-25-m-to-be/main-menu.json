@@ -1,0 +1,92 @@
+{
+ "id": "gid://shopify/Menu/188790898730",
+ "handle": "main-menu",
+ "title": "Main menu",
+ "items": [
+  {
+   "title": "All Designs",
+   "url": "/collections/all-designs",
+   "type": "COLLECTION",
+   "resourceId": "gid://shopify/Collection/490842751145",
+   "items": []
+  },
+  {
+   "title": "Tees",
+   "url": "/collections/regular-fit-t-shirt",
+   "type": "COLLECTION",
+   "resourceId": "gid://shopify/Collection/490842554537",
+   "items": [
+    {
+     "title": "Regular T-Shirt",
+     "url": "/collections/regular-fit-t-shirt",
+     "type": "COLLECTION",
+     "resourceId": "gid://shopify/Collection/490842554537"
+    },
+    {
+     "title": "Oversized Light-Soft T-Shirt",
+     "url": "/collections/oversized-light-soft",
+     "type": "COLLECTION",
+     "resourceId": "gid://shopify/Collection/490842652841"
+    },
+    {
+     "title": "Oversized Heavy Premium T-Shirt",
+     "url": "/collections/oversized-heavy-premium",
+     "type": "COLLECTION",
+     "resourceId": "gid://shopify/Collection/490842620073"
+    }
+   ]
+  },
+  {
+   "title": "Oversized Hoodies",
+   "url": "/collections/hoodie",
+   "type": "COLLECTION",
+   "resourceId": "gid://shopify/Collection/490842489001",
+   "items": []
+  },
+  {
+   "title": "Oversized Sweatshirts",
+   "url": "/collections/sweatshirt",
+   "type": "COLLECTION",
+   "resourceId": "gid://shopify/Collection/490842521769",
+   "items": []
+  },
+  {
+   "title": "Accessories",
+   "url": "/collections/accessories",
+   "type": "COLLECTION",
+   "resourceId": "gid://shopify/Collection/309581709354",
+   "items": [
+    {
+     "title": "Thermal Flasks",
+     "url": "/collections/thermal-flasks",
+     "type": "COLLECTION",
+     "resourceId": "gid://shopify/Collection/311371235370"
+    },
+    {
+     "title": "Beach Towels",
+     "url": "/collections/beach-towels",
+     "type": "COLLECTION",
+     "resourceId": "gid://shopify/Collection/311371333674"
+    },
+    {
+     "title": "Bucket Hats",
+     "url": "/collections/double-side-bucket-hats",
+     "type": "COLLECTION",
+     "resourceId": "gid://shopify/Collection/311371169834"
+    },
+    {
+     "title": "Duffle Bags",
+     "url": "/collections/duffle-bags",
+     "type": "COLLECTION",
+     "resourceId": "gid://shopify/Collection/491731714217"
+    },
+    {
+     "title": "Tote Bags",
+     "url": "/collections/tote-bags",
+     "type": "COLLECTION",
+     "resourceId": "gid://shopify/Collection/493266075817"
+    }
+   ]
+  }
+ ]
+}

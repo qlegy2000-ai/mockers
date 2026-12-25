@@ -1,0 +1,53 @@
+{% comment %}
+  19 Dec 2026 (owner OK "Apply cart fixes"):
+  1) Hide the FoxKit "Frequently bought with" popup that covered the cart drawer (no checkout button).
+  2) Product pages: no size pre-selected (0 of 48 orders were XS, but XS was the default).
+     The buyer must tap a size before Add to cart works. Rollback: remove the render line in layout/theme.liquid.
+{% endcomment %}
+<style>
+  .foxkit-pre-purchase{display:none!important}
+  .mk-size-need{outline:2px solid #e02424;outline-offset:6px;border-radius:6px}
+  .mk-size-msg{color:#e02424;font-weight:600;margin:6px 0 0;font-size:14px}
+</style>
+{%- if template.name == 'product' -%}
+<script>
+(function(){
+  if (/[?&]variant=/.test(location.search)) return;
+  var chosen = false;
+  function sizeInputs(){ return document.querySelectorAll('input[type=radio][name="Size"]'); }
+  function labelFor(inp){ return inp.id ? document.querySelector('label[for="'+inp.id+'"]') : null; }
+  function clearSize(){
+    var ins = sizeInputs(); if (!ins.length) { chosen = true; return; }
+    if (chosen) return;
+    ins.forEach(function(i){ i.checked = false; });
+    var vb = document.querySelector('variant-button[data-option-name="Size"]');
+    if (vb) { var sel = vb.querySelector('.option-label--selected'); if (sel) sel.textContent = 'choose your size'; }
+  }
+  function group(){ var i = sizeInputs()[0]; return i ? (i.closest('.m-product-option') || i.parentElement) : null; }
+  function warn(){
+    var g = group(); if (!g) return;
+    g.classList.add('mk-size-need');
+    if (!g.querySelector('.mk-size-msg')) { var m = document.createElement('p'); m.className = 'mk-size-msg'; m.textContent = 'Pick your size first'; g.appendChild(m); }
+    g.scrollIntoView({behavior:'smooth', block:'center'});
+  }
+  document.addEventListener('change', function(e){
+    var t = e.target;
+    if ((t.name === 'Size') || (t.tagName === 'SELECT' && t.closest('.m-sticky-addtocart, [class*=sticky]'))) {
+      chosen = true; var g = group(); if (g) { g.classList.remove('mk-size-need'); var m = g.querySelector('.mk-size-msg'); if (m) m.remove(); }
+    }
+  }, true);
+  document.addEventListener('click', function(e){
+    if (chosen) return;
+    var b = e.target.closest('button[name="add"], .m-add-to-cart');
+    if (!b || b.closest('.foxkit-modal')) return;
+    e.preventDefault(); e.stopImmediatePropagation(); warn();
+  }, true);
+  document.addEventListener('submit', function(e){
+    if (chosen) return;
+    if (e.target.matches('form[action*="/cart/add"]') && !e.target.closest('.foxkit-modal')) { e.preventDefault(); e.stopImmediatePropagation(); warn(); }
+  }, true);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', clearSize); else clearSize();
+  window.addEventListener('load', clearSize);
+})();
+</script>
+{%- endif -%}
